@@ -1,0 +1,289 @@
+{
+  "status": "passed",
+  "setup": {
+    "stationaryHiddenRing": true,
+    "observationNoise": 0,
+    "stay": 0.1,
+    "moveTotal": 0.9,
+    "maxWordLengthChecked": 8
+  },
+  "clusteredLabels": "000111",
+  "clusteredFormula": {
+    "C1": "(1+2s)/3",
+    "C2": "(1+2s^2)/3 - (2/3)b^2",
+    "inversion": "s=(3*C1-1)/2; |b|=sqrt((1+2*s^2-3*C2)/2)"
+  },
+  "clusteredResults": [
+    {
+      "absBias": 0,
+      "p": 0.45,
+      "q": 0.45,
+      "c1": 0.39999999999999997,
+      "c2": 0.33999999999999986,
+      "recoveredStay": 0.09999999999999998,
+      "recoveredAbsBias": 0,
+      "maxDLength8": 0
+    },
+    {
+      "absBias": 0.2,
+      "p": 0.55,
+      "q": 0.35,
+      "c1": 0.39999999999999997,
+      "c2": 0.31333333333333335,
+      "recoveredStay": 0.09999999999999998,
+      "recoveredAbsBias": 0.19999999999999996,
+      "maxDLength8": 0
+    },
+    {
+      "absBias": 0.4,
+      "p": 0.65,
+      "q": 0.25,
+      "c1": 0.39999999999999997,
+      "c2": 0.23333333333333328,
+      "recoveredStay": 0.09999999999999998,
+      "recoveredAbsBias": 0.40000000000000013,
+      "maxDLength8": 0
+    },
+    {
+      "absBias": 0.6,
+      "p": 0.75,
+      "q": 0.15000000000000002,
+      "c1": 0.39999999999999997,
+      "c2": 0.09999999999999998,
+      "recoveredStay": 0.09999999999999998,
+      "recoveredAbsBias": 0.6000000000000001,
+      "maxDLength8": 0
+    },
+    {
+      "absBias": 0.8,
+      "p": 0.8500000000000001,
+      "q": 0.04999999999999999,
+      "c1": 0.39999999999999997,
+      "c2": -0.08666666666666667,
+      "recoveredStay": 0.09999999999999998,
+      "recoveredAbsBias": 0.8,
+      "maxDLength8": 0
+    }
+  ],
+  "alternatingLabels": "010101",
+  "alternatingFormula": {
+    "C1": "2s-1",
+    "C2": "(2s-1)^2",
+    "note": "All word distributions depend on p+q and s, not on p-q."
+  },
+  "alternatingResults": [
+    {
+      "absBias": 0,
+      "p": 0.45,
+      "q": 0.45,
+      "c1": -0.7999999999999998,
+      "c2": 0.6400000000000001,
+      "dProfile": [
+        {
+          "length": 1,
+          "D": 0
+        },
+        {
+          "length": 2,
+          "D": 0
+        },
+        {
+          "length": 3,
+          "D": 0
+        },
+        {
+          "length": 4,
+          "D": 0
+        },
+        {
+          "length": 5,
+          "D": 0
+        },
+        {
+          "length": 6,
+          "D": 0
+        },
+        {
+          "length": 7,
+          "D": 0
+        },
+        {
+          "length": 8,
+          "D": 0
+        }
+      ]
+    },
+    {
+      "absBias": 0.2,
+      "p": 0.55,
+      "q": 0.35,
+      "c1": -0.7999999999999998,
+      "c2": 0.6400000000000001,
+      "dProfile": [
+        {
+          "length": 1,
+          "D": 0
+        },
+        {
+          "length": 2,
+          "D": 0
+        },
+        {
+          "length": 3,
+          "D": 0
+        },
+        {
+          "length": 4,
+          "D": 0
+        },
+        {
+          "length": 5,
+          "D": 0
+        },
+        {
+          "length": 6,
+          "D": 0
+        },
+        {
+          "length": 7,
+          "D": 0
+        },
+        {
+          "length": 8,
+          "D": 0
+        }
+      ]
+    },
+    {
+      "absBias": 0.4,
+      "p": 0.65,
+      "q": 0.25,
+      "c1": -0.7999999999999998,
+      "c2": 0.6400000000000001,
+      "dProfile": [
+        {
+          "length": 1,
+          "D": 0
+        },
+        {
+          "length": 2,
+          "D": 0
+        },
+        {
+          "length": 3,
+          "D": 0
+        },
+        {
+          "length": 4,
+          "D": 0
+        },
+        {
+          "length": 5,
+          "D": 0
+        },
+        {
+          "length": 6,
+          "D": 0
+        },
+        {
+          "length": 7,
+          "D": 0
+        },
+        {
+          "length": 8,
+          "D": 0
+        }
+      ]
+    },
+    {
+      "absBias": 0.6,
+      "p": 0.75,
+      "q": 0.15000000000000002,
+      "c1": -0.7999999999999998,
+      "c2": 0.6399999999999998,
+      "dProfile": [
+        {
+          "length": 1,
+          "D": 0
+        },
+        {
+          "length": 2,
+          "D": 0
+        },
+        {
+          "length": 3,
+          "D": 0
+        },
+        {
+          "length": 4,
+          "D": 0
+        },
+        {
+          "length": 5,
+          "D": 0
+        },
+        {
+          "length": 6,
+          "D": 0
+        },
+        {
+          "length": 7,
+          "D": 0
+        },
+        {
+          "length": 8,
+          "D": 0
+        }
+      ]
+    },
+    {
+      "absBias": 0.8,
+      "p": 0.8500000000000001,
+      "q": 0.04999999999999999,
+      "c1": -0.7999999999999998,
+      "c2": 0.64,
+      "dProfile": [
+        {
+          "length": 1,
+          "D": 0
+        },
+        {
+          "length": 2,
+          "D": 0
+        },
+        {
+          "length": 3,
+          "D": 0
+        },
+        {
+          "length": 4,
+          "D": 0
+        },
+        {
+          "length": 5,
+          "D": 0
+        },
+        {
+          "length": 6,
+          "D": 0
+        },
+        {
+          "length": 7,
+          "D": 0
+        },
+        {
+          "length": 8,
+          "D": 0
+        }
+      ]
+    }
+  ],
+  "maxAlternatingDistributionDifferenceThroughL8": 1.3877787807814457e-16,
+  "checks": [
+    "autocorrelation formulas against exact enumerated block distributions",
+    "invert C1,C2 to recover stay and absolute directional bias for 000111",
+    "D_L=0 for both achiral and alternating observations through L=8",
+    "all 010101 word distributions are identical across tested biases through L=8"
+  ],
+  "caveat": "Identification of |p-q| requires the known six-site homogeneous ring, the fixed 000111 labeling, stationarity, and known noiseless emissions; correlation values alone do not identify model architecture or direction sign."
+}

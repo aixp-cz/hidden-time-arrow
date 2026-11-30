@@ -1,0 +1,2643 @@
+{
+  "method": "direct enumeration of every fair iid binary source string of length L+2; no latent-state recurrence",
+  "filter": {
+    "inputWidth": 3,
+    "alignment": "causal sliding window, output at t uses X[t], X[t+1], X[t+2]"
+  },
+  "maxObservedLength": 7,
+  "sourceIsFairIid": true,
+  "example": {
+    "rule": 6,
+    "truthTable": "00000110 (bit i is f(binary triple i))",
+    "definition": "output 1 iff the current triple is 001 or 010",
+    "causalAlignment": "Y[t] = f(X[t-2], X[t-1], X[t]); local array entry i is output time i+2",
+    "sourceWordsEnumerated": 64,
+    "distribution": [
+      {
+        "word": "0000",
+        "count": 21,
+        "denominator": 64
+      },
+      {
+        "word": "0001",
+        "count": 7,
+        "denominator": 64
+      },
+      {
+        "word": "0010",
+        "count": 5,
+        "denominator": 64
+      },
+      {
+        "word": "0011",
+        "count": 3,
+        "denominator": 64
+      },
+      {
+        "word": "0100",
+        "count": 6,
+        "denominator": 64
+      },
+      {
+        "word": "0101",
+        "count": 2,
+        "denominator": 64
+      },
+      {
+        "word": "0110",
+        "count": 4,
+        "denominator": 64
+      },
+      {
+        "word": "0111",
+        "count": 0,
+        "denominator": 64
+      },
+      {
+        "word": "1000",
+        "count": 7,
+        "denominator": 64
+      },
+      {
+        "word": "1001",
+        "count": 1,
+        "denominator": 64
+      },
+      {
+        "word": "1010",
+        "count": 3,
+        "denominator": 64
+      },
+      {
+        "word": "1011",
+        "count": 1,
+        "denominator": 64
+      },
+      {
+        "word": "1100",
+        "count": 2,
+        "denominator": 64
+      },
+      {
+        "word": "1101",
+        "count": 2,
+        "denominator": 64
+      },
+      {
+        "word": "1110",
+        "count": 0,
+        "denominator": 64
+      },
+      {
+        "word": "1111",
+        "count": 0,
+        "denominator": 64
+      }
+    ],
+    "divergenceNatsAtLengthFour": 0.026349983649534815,
+    "closedFormDivergence": "ln(27/5)/64",
+    "reversalL1Distance": 0.125,
+    "bayesOrientationAverageAccuracy": 0.53125,
+    "bayesTask": "classify whether one stationary four-output-bit block came from forward or reversed time, with equal prior probabilities and the known filter",
+    "singleWordPosteriorExample": {
+      "event": "0010 versus its reversal 0100",
+      "forwardPosterior": "5/11"
+    }
+  },
+  "allRuleSummary": {
+    "ruleCount": 256,
+    "irreversibleAtLengthFour": 84,
+    "onsetHistogram": {
+      "4": 84,
+      "5": 12,
+      "6": 4,
+      "none-through-7": 156
+    },
+    "reversalEquivariantRuleCount": 64,
+    "reversalEquivariantFailureCount": 0,
+    "complementPairMismatchCount": 0,
+    "certifiedFullyReversibleRuleCount": 156,
+    "unclassifiedBeyondMaxLength": 0
+  },
+  "completenessCertificate": {
+    "contextStates": 4,
+    "combinedReversalRepresentationDimension": 8,
+    "witnessLengthBound": 7,
+    "statement": "For an 8-dimensional linear representation, a nonzero rational series has a nonzero word of length at most 7. Since every binary output word through length 7 was checked, rules with no witness are reversal-symmetric at every length.",
+    "proofSketch": "The row vectors reachable from the initial row span a space of dimension at most 8. If the output difference vanishes for all words of lengths 0 through 7, each basis vector in the stabilized reachable span is annihilated by the final column, so the represented series is identically zero."
+  },
+  "widthTwoCompleteScan": {
+    "contextStates": 2,
+    "combinedReversalRepresentationDimension": 4,
+    "checkedInputStringsThroughObservedLength": 3,
+    "ruleCount": 16,
+    "onsetHistogram": {
+      "none-through-3": 16
+    },
+    "allFullyReversibleByDimensionBound": true,
+    "rules": [
+      {
+        "rule": 0,
+        "firstPositiveLength": null,
+        "zeroThroughLength": 3
+      },
+      {
+        "rule": 1,
+        "firstPositiveLength": null,
+        "zeroThroughLength": 3
+      },
+      {
+        "rule": 2,
+        "firstPositiveLength": null,
+        "zeroThroughLength": 3
+      },
+      {
+        "rule": 3,
+        "firstPositiveLength": null,
+        "zeroThroughLength": 3
+      },
+      {
+        "rule": 4,
+        "firstPositiveLength": null,
+        "zeroThroughLength": 3
+      },
+      {
+        "rule": 5,
+        "firstPositiveLength": null,
+        "zeroThroughLength": 3
+      },
+      {
+        "rule": 6,
+        "firstPositiveLength": null,
+        "zeroThroughLength": 3
+      },
+      {
+        "rule": 7,
+        "firstPositiveLength": null,
+        "zeroThroughLength": 3
+      },
+      {
+        "rule": 8,
+        "firstPositiveLength": null,
+        "zeroThroughLength": 3
+      },
+      {
+        "rule": 9,
+        "firstPositiveLength": null,
+        "zeroThroughLength": 3
+      },
+      {
+        "rule": 10,
+        "firstPositiveLength": null,
+        "zeroThroughLength": 3
+      },
+      {
+        "rule": 11,
+        "firstPositiveLength": null,
+        "zeroThroughLength": 3
+      },
+      {
+        "rule": 12,
+        "firstPositiveLength": null,
+        "zeroThroughLength": 3
+      },
+      {
+        "rule": 13,
+        "firstPositiveLength": null,
+        "zeroThroughLength": 3
+      },
+      {
+        "rule": 14,
+        "firstPositiveLength": null,
+        "zeroThroughLength": 3
+      },
+      {
+        "rule": 15,
+        "firstPositiveLength": null,
+        "zeroThroughLength": 3
+      }
+    ]
+  },
+  "controls": {
+    "reversalEquivariantRules": [
+      0,
+      1,
+      4,
+      5,
+      18,
+      19,
+      22,
+      23,
+      32,
+      33,
+      36,
+      37,
+      50,
+      51,
+      54,
+      55,
+      72,
+      73,
+      76,
+      77,
+      90,
+      91,
+      94,
+      95,
+      104,
+      105,
+      108,
+      109,
+      122,
+      123,
+      126,
+      127,
+      128,
+      129,
+      132,
+      133,
+      146,
+      147,
+      150,
+      151,
+      160,
+      161,
+      164,
+      165,
+      178,
+      179,
+      182,
+      183,
+      200,
+      201,
+      204,
+      205,
+      218,
+      219,
+      222,
+      223,
+      232,
+      233,
+      236,
+      237,
+      250,
+      251,
+      254,
+      255
+    ],
+    "memorylessTruthTables": [
+      0,
+      255,
+      15,
+      240,
+      51,
+      204,
+      85,
+      170
+    ],
+    "memorylessOnsets": [
+      {
+        "rule": 0,
+        "firstPositiveLength": null,
+        "zeroThroughLength": 7,
+        "witness": null
+      },
+      {
+        "rule": 255,
+        "firstPositiveLength": null,
+        "zeroThroughLength": 7,
+        "witness": null
+      },
+      {
+        "rule": 15,
+        "firstPositiveLength": null,
+        "zeroThroughLength": 7,
+        "witness": null
+      },
+      {
+        "rule": 240,
+        "firstPositiveLength": null,
+        "zeroThroughLength": 7,
+        "witness": null
+      },
+      {
+        "rule": 51,
+        "firstPositiveLength": null,
+        "zeroThroughLength": 7,
+        "witness": null
+      },
+      {
+        "rule": 204,
+        "firstPositiveLength": null,
+        "zeroThroughLength": 7,
+        "witness": null
+      },
+      {
+        "rule": 85,
+        "firstPositiveLength": null,
+        "zeroThroughLength": 7,
+        "witness": null
+      },
+      {
+        "rule": 170,
+        "firstPositiveLength": null,
+        "zeroThroughLength": 7,
+        "witness": null
+      }
+    ]
+  },
+  "rules": [
+    {
+      "rule": 0,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 1,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 2,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 3,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 4,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 5,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 6,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 5,
+        "reverseCount": 6,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 7,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 8,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 9,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 8,
+        "reverseCount": 9,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 10,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 11,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 12,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 13,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 9,
+        "reverseCount": 10,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 14,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 4,
+        "reverseCount": 5,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 15,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 16,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 17,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 18,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 19,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 20,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 6,
+        "reverseCount": 5,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 21,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 22,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 23,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 24,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 25,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 7,
+        "reverseCount": 8,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 26,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 7,
+        "reverseCount": 6,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 27,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 4,
+        "reverseCount": 3,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 28,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 29,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 4,
+        "reverseCount": 6,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 30,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 31,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 32,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 33,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 34,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 35,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 8,
+        "reverseCount": 9,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 36,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 37,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 38,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 5,
+        "reverseCount": 6,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 39,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 3,
+        "reverseCount": 4,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 40,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 6,
+        "reverseCount": 5,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 41,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 5,
+      "witness": {
+        "word": "00010",
+        "reverse": "01000",
+        "count": 8,
+        "reverseCount": 7,
+        "denominator": 128
+      }
+    },
+    {
+      "rule": 42,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 5,
+        "reverseCount": 4,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 43,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 5,
+      "witness": {
+        "word": "00010",
+        "reverse": "01000",
+        "count": 2,
+        "reverseCount": 0,
+        "denominator": 128
+      }
+    },
+    {
+      "rule": 44,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 6,
+        "reverseCount": 5,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 45,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 46,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 47,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 48,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 49,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 9,
+        "reverseCount": 8,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 50,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 51,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 52,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 6,
+        "reverseCount": 5,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 53,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 4,
+        "reverseCount": 3,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 54,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 55,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 56,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 57,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 6,
+      "witness": {
+        "word": "000100",
+        "reverse": "001000",
+        "count": 1,
+        "reverseCount": 0,
+        "denominator": 256
+      }
+    },
+    {
+      "rule": 58,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 3,
+        "reverseCount": 2,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 59,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 1,
+        "reverseCount": 0,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 60,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 61,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 1,
+        "reverseCount": 2,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 62,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 63,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 64,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 65,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 9,
+        "reverseCount": 8,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 66,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 67,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 8,
+        "reverseCount": 7,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 68,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 69,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 10,
+        "reverseCount": 9,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 70,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 71,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 6,
+        "reverseCount": 4,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 72,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 73,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 74,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 6,
+        "reverseCount": 7,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 75,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 76,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 77,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 78,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 2,
+        "reverseCount": 3,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 79,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 2,
+        "reverseCount": 1,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 80,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 81,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 82,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 6,
+        "reverseCount": 7,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 83,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 3,
+        "reverseCount": 4,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 84,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 5,
+        "reverseCount": 4,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 85,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 86,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 87,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 88,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 7,
+        "reverseCount": 6,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 89,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 90,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 91,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 92,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 3,
+        "reverseCount": 2,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 93,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 1,
+        "reverseCount": 2,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 94,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 95,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 96,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 5,
+        "reverseCount": 6,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 97,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 5,
+      "witness": {
+        "word": "00010",
+        "reverse": "01000",
+        "count": 7,
+        "reverseCount": 8,
+        "denominator": 128
+      }
+    },
+    {
+      "rule": 98,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 99,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 6,
+      "witness": {
+        "word": "000100",
+        "reverse": "001000",
+        "count": 0,
+        "reverseCount": 1,
+        "denominator": 256
+      }
+    },
+    {
+      "rule": 100,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 5,
+        "reverseCount": 6,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 101,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 102,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 103,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 2,
+        "reverseCount": 1,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 104,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 105,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 106,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 107,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 5,
+      "witness": {
+        "word": "00010",
+        "reverse": "01000",
+        "count": 1,
+        "reverseCount": 0,
+        "denominator": 128
+      }
+    },
+    {
+      "rule": 108,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 109,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 110,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 111,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 1,
+        "reverseCount": 0,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 112,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 4,
+        "reverseCount": 5,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 113,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 5,
+      "witness": {
+        "word": "00010",
+        "reverse": "01000",
+        "count": 0,
+        "reverseCount": 2,
+        "denominator": 128
+      }
+    },
+    {
+      "rule": 114,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 2,
+        "reverseCount": 3,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 115,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 0,
+        "reverseCount": 1,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 116,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 117,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 118,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 119,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 120,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 121,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 5,
+      "witness": {
+        "word": "00010",
+        "reverse": "01000",
+        "count": 0,
+        "reverseCount": 1,
+        "denominator": 128
+      }
+    },
+    {
+      "rule": 122,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 123,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 124,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 125,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 0,
+        "reverseCount": 1,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 126,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 127,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 128,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 129,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 130,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 9,
+        "reverseCount": 8,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 131,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 132,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 133,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 134,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 5,
+      "witness": {
+        "word": "00010",
+        "reverse": "01000",
+        "count": 7,
+        "reverseCount": 8,
+        "denominator": 128
+      }
+    },
+    {
+      "rule": 135,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 136,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 137,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 138,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 139,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 140,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 9,
+        "reverseCount": 8,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 141,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 7,
+        "reverseCount": 6,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 142,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 5,
+      "witness": {
+        "word": "00010",
+        "reverse": "01000",
+        "count": 0,
+        "reverseCount": 2,
+        "denominator": 128
+      }
+    },
+    {
+      "rule": 143,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 3,
+        "reverseCount": 2,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 144,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 8,
+        "reverseCount": 9,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 145,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 146,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 147,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 148,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 5,
+      "witness": {
+        "word": "00010",
+        "reverse": "01000",
+        "count": 8,
+        "reverseCount": 7,
+        "denominator": 128
+      }
+    },
+    {
+      "rule": 149,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 150,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 151,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 152,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 7,
+        "reverseCount": 8,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 153,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 154,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 155,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 2,
+        "reverseCount": 1,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 156,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 6,
+      "witness": {
+        "word": "000100",
+        "reverse": "001000",
+        "count": 1,
+        "reverseCount": 0,
+        "denominator": 256
+      }
+    },
+    {
+      "rule": 157,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 158,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 5,
+      "witness": {
+        "word": "00010",
+        "reverse": "01000",
+        "count": 0,
+        "reverseCount": 1,
+        "denominator": 128
+      }
+    },
+    {
+      "rule": 159,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 2,
+        "reverseCount": 1,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 160,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 161,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 162,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 10,
+        "reverseCount": 9,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 163,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 6,
+        "reverseCount": 7,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 164,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 165,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 166,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 167,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 2,
+        "reverseCount": 3,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 168,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 169,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 170,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 171,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 2,
+        "reverseCount": 3,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 172,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 4,
+        "reverseCount": 3,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 173,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 3,
+        "reverseCount": 2,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 174,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 175,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 176,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 9,
+        "reverseCount": 10,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 177,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 7,
+        "reverseCount": 6,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 178,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 179,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 180,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 181,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 3,
+        "reverseCount": 2,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 182,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 183,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 184,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 4,
+        "reverseCount": 6,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 185,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 186,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 1,
+        "reverseCount": 2,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 187,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 188,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 1,
+        "reverseCount": 2,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 189,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 190,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 0,
+        "reverseCount": 1,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 191,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 192,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 193,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 194,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 8,
+        "reverseCount": 7,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 195,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 196,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 8,
+        "reverseCount": 9,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 197,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 6,
+        "reverseCount": 7,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 198,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 6,
+      "witness": {
+        "word": "000100",
+        "reverse": "001000",
+        "count": 0,
+        "reverseCount": 1,
+        "denominator": 256
+      }
+    },
+    {
+      "rule": 199,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 200,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 201,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 202,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 3,
+        "reverseCount": 4,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 203,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 1,
+        "reverseCount": 2,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 204,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 205,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 206,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 0,
+        "reverseCount": 1,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 207,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 208,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 209,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 210,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 211,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 1,
+        "reverseCount": 2,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 212,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 5,
+      "witness": {
+        "word": "00010",
+        "reverse": "01000",
+        "count": 2,
+        "reverseCount": 0,
+        "denominator": 128
+      }
+    },
+    {
+      "rule": 213,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 2,
+        "reverseCount": 3,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 214,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 5,
+      "witness": {
+        "word": "00010",
+        "reverse": "01000",
+        "count": 1,
+        "reverseCount": 0,
+        "denominator": 128
+      }
+    },
+    {
+      "rule": 215,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 1,
+        "reverseCount": 2,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 216,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 4,
+        "reverseCount": 3,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 217,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 2,
+        "reverseCount": 1,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 218,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 219,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 220,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 1,
+        "reverseCount": 0,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 221,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 222,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 223,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 224,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 225,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 226,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 6,
+        "reverseCount": 4,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 227,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 228,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 3,
+        "reverseCount": 4,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 229,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 2,
+        "reverseCount": 3,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 230,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 2,
+        "reverseCount": 1,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 231,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 232,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 233,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 234,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 235,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 1,
+        "reverseCount": 2,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 236,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 237,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 238,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 239,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 240,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 241,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 3,
+        "reverseCount": 2,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 242,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 2,
+        "reverseCount": 1,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 243,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 244,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 245,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 246,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 1,
+        "reverseCount": 0,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 247,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 248,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 249,
+      "reversalEquivariant": false,
+      "firstPositiveLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "count": 2,
+        "reverseCount": 1,
+        "denominator": 64
+      }
+    },
+    {
+      "rule": 250,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 251,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 252,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 253,
+      "reversalEquivariant": false,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 254,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    },
+    {
+      "rule": 255,
+      "reversalEquivariant": true,
+      "firstPositiveLength": null,
+      "zeroThroughLength": 7,
+      "witness": null
+    }
+  ]
+}

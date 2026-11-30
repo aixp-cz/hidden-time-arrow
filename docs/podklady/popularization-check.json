@@ -1,0 +1,338 @@
+{
+  "status": "passed",
+  "scope": "Numerical and saved-claim audit plus deterministic DOM-stub smoke; no browser rendering or visual inspection.",
+  "article": "docs/index.html",
+  "inlineScriptId": "popular-model",
+  "comparedCases": 33,
+  "tolerance": 2e-13,
+  "maxProbabilityError": 0,
+  "comparisons": [
+    {
+      "length": 1,
+      "noise": 0,
+      "wordCount": 2,
+      "maxProbabilityError": 0,
+      "rawD": 0,
+      "accuracy": 0.5
+    },
+    {
+      "length": 2,
+      "noise": 0,
+      "wordCount": 4,
+      "maxProbabilityError": 0,
+      "rawD": 0,
+      "accuracy": 0.5
+    },
+    {
+      "length": 3,
+      "noise": 0,
+      "wordCount": 8,
+      "maxProbabilityError": 0,
+      "rawD": 0,
+      "accuracy": 0.5
+    },
+    {
+      "length": 4,
+      "noise": 0,
+      "wordCount": 16,
+      "maxProbabilityError": 0,
+      "rawD": 0.11988711366283569,
+      "accuracy": 0.5863333333333334
+    },
+    {
+      "length": 5,
+      "noise": 0,
+      "wordCount": 32,
+      "maxProbabilityError": 0,
+      "rawD": 0.23858203949950002,
+      "accuracy": 0.6295
+    },
+    {
+      "length": 6,
+      "noise": 0,
+      "wordCount": 64,
+      "maxProbabilityError": 0,
+      "rawD": 0.3514652922800362,
+      "accuracy": 0.6735008333333334
+    },
+    {
+      "length": 7,
+      "noise": 0,
+      "wordCount": 128,
+      "maxProbabilityError": 0,
+      "rawD": 0.4637469592835068,
+      "accuracy": 0.6927619166666668
+    },
+    {
+      "length": 8,
+      "noise": 0,
+      "wordCount": 256,
+      "maxProbabilityError": 0,
+      "rawD": 0.5835898077037436,
+      "accuracy": 0.7155395895833336
+    },
+    {
+      "length": 9,
+      "noise": 0,
+      "wordCount": 512,
+      "maxProbabilityError": 0,
+      "rawD": 0.7040924167446415,
+      "accuracy": 0.7280729933333335
+    },
+    {
+      "length": 10,
+      "noise": 0,
+      "wordCount": 1024,
+      "maxProbabilityError": 0,
+      "rawD": 0.8245541291848746,
+      "accuracy": 0.7451995884088541
+    },
+    {
+      "length": 1,
+      "noise": 0.1,
+      "wordCount": 2,
+      "maxProbabilityError": 0,
+      "rawD": 0,
+      "accuracy": 0.5
+    },
+    {
+      "length": 2,
+      "noise": 0.1,
+      "wordCount": 4,
+      "maxProbabilityError": 0,
+      "rawD": 0,
+      "accuracy": 0.5
+    },
+    {
+      "length": 3,
+      "noise": 0.1,
+      "wordCount": 8,
+      "maxProbabilityError": 0,
+      "rawD": 0,
+      "accuracy": 0.5
+    },
+    {
+      "length": 4,
+      "noise": 0.1,
+      "wordCount": 16,
+      "maxProbabilityError": 0,
+      "rawD": 0.02983745090950124,
+      "accuracy": 0.5442026666666667
+    },
+    {
+      "length": 5,
+      "noise": 0.1,
+      "wordCount": 32,
+      "maxProbabilityError": 0,
+      "rawD": 0.05925430327190833,
+      "accuracy": 0.566304
+    },
+    {
+      "length": 6,
+      "noise": 0.1,
+      "wordCount": 64,
+      "maxProbabilityError": 0,
+      "rawD": 0.0893306725768893,
+      "accuracy": 0.5864357973333334
+    },
+    {
+      "length": 7,
+      "noise": 0.1,
+      "wordCount": 128,
+      "maxProbabilityError": 0,
+      "rawD": 0.11899931380614855,
+      "accuracy": 0.5977051886933333
+    },
+    {
+      "length": 8,
+      "noise": 0.1,
+      "wordCount": 256,
+      "maxProbabilityError": 0,
+      "rawD": 0.14955152239985373,
+      "accuracy": 0.6098014490104533
+    },
+    {
+      "length": 9,
+      "noise": 0.1,
+      "wordCount": 512,
+      "maxProbabilityError": 0,
+      "rawD": 0.18037205108815954,
+      "accuracy": 0.6169691013124159
+    },
+    {
+      "length": 10,
+      "noise": 0.1,
+      "wordCount": 1024,
+      "maxProbabilityError": 0,
+      "rawD": 0.21132307030625716,
+      "accuracy": 0.6271129720258788
+    },
+    {
+      "length": 1,
+      "noise": 0.5,
+      "wordCount": 2,
+      "maxProbabilityError": 0,
+      "rawD": 0,
+      "accuracy": 0.5
+    },
+    {
+      "length": 2,
+      "noise": 0.5,
+      "wordCount": 4,
+      "maxProbabilityError": 0,
+      "rawD": 0,
+      "accuracy": 0.5
+    },
+    {
+      "length": 3,
+      "noise": 0.5,
+      "wordCount": 8,
+      "maxProbabilityError": 0,
+      "rawD": 0,
+      "accuracy": 0.5
+    },
+    {
+      "length": 4,
+      "noise": 0.5,
+      "wordCount": 16,
+      "maxProbabilityError": 0,
+      "rawD": 0,
+      "accuracy": 0.5
+    },
+    {
+      "length": 5,
+      "noise": 0.5,
+      "wordCount": 32,
+      "maxProbabilityError": 0,
+      "rawD": 0,
+      "accuracy": 0.5
+    },
+    {
+      "length": 6,
+      "noise": 0.5,
+      "wordCount": 64,
+      "maxProbabilityError": 0,
+      "rawD": 0,
+      "accuracy": 0.5
+    },
+    {
+      "length": 7,
+      "noise": 0.5,
+      "wordCount": 128,
+      "maxProbabilityError": 0,
+      "rawD": 0,
+      "accuracy": 0.5
+    },
+    {
+      "length": 8,
+      "noise": 0.5,
+      "wordCount": 256,
+      "maxProbabilityError": 0,
+      "rawD": 0,
+      "accuracy": 0.5
+    },
+    {
+      "length": 9,
+      "noise": 0.5,
+      "wordCount": 512,
+      "maxProbabilityError": 0,
+      "rawD": 0,
+      "accuracy": 0.5
+    },
+    {
+      "length": 10,
+      "noise": 0.5,
+      "wordCount": 1024,
+      "maxProbabilityError": 0,
+      "rawD": 0,
+      "accuracy": 0.5
+    },
+    {
+      "length": 2,
+      "noise": 0.25,
+      "wordCount": 4,
+      "maxProbabilityError": 0,
+      "rawD": 0,
+      "accuracy": 0.5
+    },
+    {
+      "length": 7,
+      "noise": 0.33,
+      "wordCount": 128,
+      "maxProbabilityError": 0,
+      "rawD": 0.0007842338362006149,
+      "accuracy": 0.5077833307495515
+    },
+    {
+      "length": 10,
+      "noise": 0.49,
+      "wordCount": 1024,
+      "maxProbabilityError": 0,
+      "rawD": 6.266873592716888e-11,
+      "accuracy": 0.5000021304216314
+    }
+  ],
+  "savedClaimAudit": {
+    "balancedNecklacesSizes4to30": 7161408,
+    "scannedAtSizes26to30": 7003488,
+    "priorExactChecks": 368,
+    "allLengthAchiralCertificates": 56,
+    "testCasesPassed": 29,
+    "sensorSourceWords": 64,
+    "sensorCounts0010_0100": [
+      5,
+      6
+    ],
+    "powerNoise04Windows": 2069152,
+    "powerNoise049Windows": 2054572579310,
+    "powerValuesAreNormalApproximation": true
+  },
+  "articleClaims": [
+    {
+      "claim": "balanced necklace catalogue has stated finite scope",
+      "passed": true
+    },
+    {
+      "claim": "short-word claim is scoped to stationary binary observation",
+      "passed": true
+    },
+    {
+      "claim": "58.6% is an equal-prior known-model one-block average",
+      "passed": true
+    },
+    {
+      "claim": "sensor witness probabilities are 5/64 and 6/64",
+      "passed": true
+    },
+    {
+      "claim": "40% noise planning number is model-specific and a normal approximation",
+      "passed": true
+    },
+    {
+      "claim": "empirical asymmetry is not stated as proof of irreversibility",
+      "passed": true
+    },
+    {
+      "claim": "no physical heat inference is made",
+      "passed": true
+    }
+  ],
+  "uiSmoke": {
+    "mode": "deterministic minimal DOM stub; not a browser render or visual inspection",
+    "initialAccuracyText": "58,6 %",
+    "inputListenersRegistered": true,
+    "updatedLength": 7,
+    "updatedNoise": 0.2,
+    "updatedAccuracyText": "54,2 %",
+    "updatedDivergenceText": "0,0222",
+    "outputMatchesCalculator": true
+  },
+  "warnings": [
+    "7,161,408 is a balanced-necklace geometry catalogue, not 7,161,408 complete temporal distributions.",
+    "The 56 achiral cases have all-length certificates; do not describe other cases as exhaustively classified unless separately certified.",
+    "The 2.05e12-window high-noise figure is a normal approximation, not observed Monte Carlo.",
+    "58.633% is equal-prior known-model accuracy averaged over one block, not confidence in the direction of one observed word.",
+    "The stationary binary no-go statement concerns consecutive words, not arbitrary nonstationary finite streams.",
+    "No physical heat or thermodynamic entropy claim follows without a physical realization."
+  ]
+}

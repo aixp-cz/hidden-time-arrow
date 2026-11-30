@@ -1,0 +1,200 @@
+{
+  "method": "exhaustive length-four binary-word probabilities from the forward algorithm",
+  "labels": "001011",
+  "transition": {
+    "p": 0.65,
+    "q": 0.25,
+    "stay": 0.1
+  },
+  "hypothesis": "The signed reversal-sensitive probability difference P(0010)-P(0100) attenuates by (1-2*noise)^3.",
+  "records": [
+    {
+      "noise": 0,
+      "p0010": 0.0890625,
+      "p0100": 0.04589583333333334,
+      "delta0010Minus0100": 0.043166666666666666,
+      "predictedDeltaByCubicLaw": 0.043166666666666666,
+      "d4Nats": 0.11988711366283569,
+      "d4DividedByAttenuationSixth": 0.11988711366283569
+    },
+    {
+      "noise": 0.025,
+      "p0010": 0.08611374798177082,
+      "p0100": 0.04910372714843749,
+      "delta0010Minus0100": 0.03701002083333333,
+      "predictedDeltaByCubicLaw": 0.03701002083333333,
+      "d4Nats": 0.08623991078944371,
+      "d4DividedByAttenuationSixth": 0.11731854464632938
+    },
+    {
+      "noise": 0.05,
+      "p0010": 0.08334307187500002,
+      "p0100": 0.051874571875,
+      "delta0010Minus0100": 0.031468500000000024,
+      "predictedDeltaByCubicLaw": 0.0314685,
+      "d4Nats": 0.06143456025488819,
+      "d4DividedByAttenuationSixth": 0.1155999635987592
+    },
+    {
+      "noise": 0.075,
+      "p0010": 0.08075368027343752,
+      "p0100": 0.054243951106770855,
+      "delta0010Minus0100": 0.026509729166666662,
+      "predictedDeltaByCubicLaw": 0.026509729166666662,
+      "d4Nats": 0.043178187821021695,
+      "d4DividedByAttenuationSixth": 0.11448559797158483
+    },
+    {
+      "noise": 0.1,
+      "p0010": 0.07834773333333335,
+      "p0100": 0.0562464,
+      "delta0010Minus0100": 0.022101333333333348,
+      "predictedDeltaByCubicLaw": 0.022101333333333337,
+      "d4Nats": 0.029837450909501226,
+      "d4DividedByAttenuationSixth": 0.11382084239769445
+    },
+    {
+      "noise": 0.125,
+      "p0010": 0.07612634277343751,
+      "p0100": 0.057915405273437505,
+      "delta0010Minus0100": 0.018210937500000003,
+      "predictedDeltaByCubicLaw": 0.0182109375,
+      "d4Nats": 0.02020070284807063,
+      "d4DividedByAttenuationSixth": 0.11350079405445446
+    },
+    {
+      "noise": 0.15,
+      "p0010": 0.07408957187500001,
+      "p0100": 0.05928340520833334,
+      "delta0010Minus0100": 0.014806166666666669,
+      "predictedDeltaByCubicLaw": 0.014806166666666662,
+      "d4Nats": 0.013347226416419503,
+      "d4DividedByAttenuationSixth": 0.11344955262194756
+    },
+    {
+      "noise": 0.175,
+      "p0010": 0.07223643548177082,
+      "p0100": 0.060381789648437496,
+      "delta0010Minus0100": 0.011854645833333323,
+      "predictedDeltaByCubicLaw": 0.011854645833333333,
+      "d4Nats": 0.008568257634566803,
+      "d4DividedByAttenuationSixth": 0.11360890572058585
+    },
+    {
+      "noise": 0.2,
+      "p0010": 0.07056490000000001,
+      "p0100": 0.0612409,
+      "delta0010Minus0100": 0.009324000000000013,
+      "predictedDeltaByCubicLaw": 0.009323999999999999,
+      "d4Nats": 0.005315599603336963,
+      "d4DividedByAttenuationSixth": 0.1139317473280385
+    },
+    {
+      "noise": 0.225,
+      "p0010": 0.0690718833984375,
+      "p0100": 0.061890029231770845,
+      "delta0010Minus0100": 0.007181854166666661,
+      "predictedDeltaByCubicLaw": 0.007181854166666669,
+      "d4Nats": 0.0031660592248591852,
+      "d4DividedByAttenuationSixth": 0.1143781051801139
+    },
+    {
+      "noise": 0.25,
+      "p0010": 0.06775325520833334,
+      "p0100": 0.062357421875000006,
+      "delta0010Minus0100": 0.005395833333333329,
+      "predictedDeltaByCubicLaw": 0.005395833333333333,
+      "d4Nats": 0.0017955112326651485,
+      "d4DividedByAttenuationSixth": 0.1149127188905695
+    },
+    {
+      "noise": 0.275,
+      "p0010": 0.0666038365234375,
+      "p0100": 0.0626702740234375,
+      "delta0010Minus0100": 0.003933562500000001,
+      "predictedDeltaByCubicLaw": 0.003933562499999999,
+      "d4Nats": 0.0009591148250946444,
+      "d4DividedByAttenuationSixth": 0.11550360022289825
+    },
+    {
+      "noise": 0.3,
+      "p0010": 0.06561739999999999,
+      "p0100": 0.06285473333333333,
+      "delta0010Minus0100": 0.0027626666666666633,
+      "predictedDeltaByCubicLaw": 0.002762666666666667,
+      "d4Nats": 0.0004756326284332955,
+      "d4DividedByAttenuationSixth": 0.1161212471760975
+    },
+    {
+      "noise": 0.325,
+      "p0010": 0.06478666985677084,
+      "p0100": 0.06293589902343753,
+      "delta0010Minus0100": 0.0018507708333333067,
+      "predictedDeltaByCubicLaw": 0.0018507708333333327,
+      "d4Nats": 0.00021459601736717598,
+      "d4DividedByAttenuationSixth": 0.11673830726567389
+    },
+    {
+      "noise": 0.35,
+      "p0010": 0.064103321875,
+      "p0100": 0.06293782187500001,
+      "delta0010Minus0100": 0.001165499999999986,
+      "predictedDeltaByCubicLaw": 0.0011655000000000005,
+      "d4Nats": 0.00008553324301833215,
+      "d4DividedByAttenuationSixth": 0.11732955146547609
+    },
+    {
+      "noise": 0.375,
+      "p0010": 0.06355798339843752,
+      "p0100": 0.06288350423177085,
+      "delta0010Minus0100": 0.0006744791666666722,
+      "predictedDeltaByCubicLaw": 0.0006744791666666667,
+      "d4Nats": 0.000028777357630515906,
+      "d4DividedByAttenuationSixth": 0.11787205685459315
+    },
+    {
+      "noise": 0.4,
+      "p0010": 0.06314023333333332,
+      "p0100": 0.0627949,
+      "delta0010Minus0100": 0.0003453333333333225,
+      "predictedDeltaByCubicLaw": 0.0003453333333333331,
+      "d4Nats": 0.000007574113120316341,
+      "d4DividedByAttenuationSixth": 0.11834551750494297
+    },
+    {
+      "noise": 0.425,
+      "p0010": 0.06283860214843748,
+      "p0100": 0.06269291464843749,
+      "delta0010Minus0100": 0.0001456874999999913,
+      "predictedDeltaByCubicLaw": 0.00014568750000000006,
+      "d4Nats": 0.0000013524387193936216,
+      "d4DividedByAttenuationSixth": 0.11873261734045501
+    },
+    {
+      "noise": 0.45,
+      "p0010": 0.06264057187500002,
+      "p0100": 0.06259740520833336,
+      "delta0010Minus0100": 0.00004316666666666358,
+      "predictedDeltaByCubicLaw": 0.00004316666666666664,
+      "d4Nats": 1.1901940983402562e-7,
+      "d4DividedByAttenuationSixth": 0.11901940983402577
+    },
+    {
+      "noise": 0.475,
+      "p0010": 0.06253257610677083,
+      "p0100": 0.06252718027343751,
+      "delta0010Minus0100": 0.000005395833333324274,
+      "predictedDeltaByCubicLaw": 0.000005395833333333347,
+      "d4Nats": 1.86243218139869e-9,
+      "d4DividedByAttenuationSixth": 0.11919565960951553
+    },
+    {
+      "noise": 0.5,
+      "p0010": 0.0625,
+      "p0100": 0.0625,
+      "delta0010Minus0100": 0,
+      "predictedDeltaByCubicLaw": 0,
+      "d4Nats": 0
+    }
+  ]
+}

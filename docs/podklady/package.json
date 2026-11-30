@@ -1,0 +1,16 @@
+{
+  "name": "biased-ring-hidden-markov-experiment",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "validate": "node scripts/validate.mjs",
+    "enumerate": "node scripts/enumerate.mjs",
+    "memory": "node scripts/memory.mjs",
+    "geometry": "node scripts/geometry-scan.mjs",
+    "sensor": "node scripts/sensor.mjs",
+    "power": "node scripts/power.mjs",
+    "build:browser": "node scripts/build-browser-core.mjs",
+    "certify": "node scripts/certify.mjs"
+  }
+}

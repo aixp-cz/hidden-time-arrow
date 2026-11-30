@@ -1,0 +1,324 @@
+{
+  "status": "passed",
+  "verifiedAt": "2026-11-30T05:54:57.183Z",
+  "articleSha256": "7662c703731fb1eadb7aa06b45e266e659420ffc5529779e37a2ba0078f3ad53",
+  "localLinkTargetCount": 30,
+  "allLocalTargetsReturn200": true,
+  "docsOnlyServer": true,
+  "htmlPages": [
+    {
+      "page": "index.html",
+      "homeFirst": true,
+      "modelAndDate": true,
+      "analytics": true
+    },
+    {
+      "page": "labs.html",
+      "homeFirst": true,
+      "modelAndDate": true,
+      "analytics": true
+    },
+    {
+      "page": "podklady/docs/labs.html",
+      "homeFirst": true,
+      "modelAndDate": true,
+      "analytics": true
+    }
+  ],
+  "nojekyllBytes": 0,
+  "hero": {
+    "path": "assets/time-arrow-hero.png",
+    "bytes": 3177851,
+    "mime": "image/png"
+  },
+  "browser": {
+    "verified": false,
+    "reason": "Computer Use native pipe unavailable (os error 2); desktop/mobile rendering not inspected. No bypass attempted."
+  },
+  "model": {
+    "main": "Codex, based on GPT-6",
+    "mainExactId": "not supplied",
+    "subagents": "gpt-6-luna",
+    "subagentExactBuild": "unknown",
+    "illustration": "ImageGen, exact model unknown"
+  },
+  "checks": [
+    {
+      "target": "index.html",
+      "from": [
+        "labs.html",
+        "podklady/docs/labs.html",
+        "podklady/REPORT.md",
+        "podklady/REPRODUKCE.md"
+      ],
+      "status": 200,
+      "mime": "text/html; charset=utf-8"
+    },
+    {
+      "target": "labs.html",
+      "from": [
+        "index.html",
+        "index.html",
+        "podklady/REPRODUKCE.md"
+      ],
+      "status": 200,
+      "mime": "text/html; charset=utf-8"
+    },
+    {
+      "target": "assets/time-arrow-hero.png",
+      "from": [
+        "index.html"
+      ],
+      "status": 200,
+      "mime": "image/png"
+    },
+    {
+      "target": "podklady/REPORT.md",
+      "from": [
+        "index.html",
+        "podklady/REPRODUKCE.md"
+      ],
+      "status": 200,
+      "mime": "application/octet-stream"
+    },
+    {
+      "target": "podklady/JOURNAL.md",
+      "from": [
+        "index.html",
+        "podklady/REPORT.md",
+        "podklady/REPRODUKCE.md"
+      ],
+      "status": 200,
+      "mime": "application/octet-stream"
+    },
+    {
+      "target": "podklady/MATHEMATICS.md",
+      "from": [
+        "index.html",
+        "podklady/REPORT.md",
+        "podklady/REPRODUKCE.md"
+      ],
+      "status": 200,
+      "mime": "application/octet-stream"
+    },
+    {
+      "target": "podklady/core-baseline.json",
+      "from": [
+        "index.html"
+      ],
+      "status": 200,
+      "mime": "application/octet-stream"
+    },
+    {
+      "target": "podklady/sensor.json",
+      "from": [
+        "index.html",
+        "podklady/SENSOR_MEMORY.md"
+      ],
+      "status": 200,
+      "mime": "application/octet-stream"
+    },
+    {
+      "target": "podklady/geometry-scan.json",
+      "from": [
+        "index.html"
+      ],
+      "status": 200,
+      "mime": "application/octet-stream"
+    },
+    {
+      "target": "podklady/power.json",
+      "from": [
+        "index.html",
+        "podklady/POWER.md"
+      ],
+      "status": 200,
+      "mime": "application/octet-stream"
+    },
+    {
+      "target": "podklady/test-suite.json",
+      "from": [
+        "index.html",
+        "podklady/REPORT.md"
+      ],
+      "status": 200,
+      "mime": "application/octet-stream"
+    },
+    {
+      "target": "podklady/ILUSTRACE.md",
+      "from": [
+        "index.html"
+      ],
+      "status": 200,
+      "mime": "application/octet-stream"
+    },
+    {
+      "target": "podklady/final-verification.json",
+      "from": [
+        "index.html",
+        "podklady/REPORT.md"
+      ],
+      "status": 200,
+      "mime": "application/octet-stream"
+    },
+    {
+      "target": "style.css",
+      "from": [
+        "labs.html"
+      ],
+      "status": 200,
+      "mime": "text/css; charset=utf-8"
+    },
+    {
+      "target": "core.js",
+      "from": [
+        "labs.html"
+      ],
+      "status": 200,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "target": "app.js",
+      "from": [
+        "labs.html"
+      ],
+      "status": 200,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "target": "podklady/model-knowledge.json",
+      "from": [
+        "MODEL_KNOWLEDGE.md",
+        "podklady/MODEL_KNOWLEDGE.md"
+      ],
+      "status": 200,
+      "mime": "application/octet-stream"
+    },
+    {
+      "target": "podklady/scripts/model-knowledge.mjs",
+      "from": [
+        "MODEL_KNOWLEDGE.md",
+        "podklady/MODEL_KNOWLEDGE.md"
+      ],
+      "status": 200,
+      "mime": "application/octet-stream"
+    },
+    {
+      "target": "podklady/docs/style.css",
+      "from": [
+        "podklady/docs/labs.html"
+      ],
+      "status": 200,
+      "mime": "text/css; charset=utf-8"
+    },
+    {
+      "target": "podklady/docs/core.js",
+      "from": [
+        "podklady/docs/labs.html"
+      ],
+      "status": 200,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "target": "podklady/docs/app.js",
+      "from": [
+        "podklady/docs/labs.html"
+      ],
+      "status": 200,
+      "mime": "text/javascript; charset=utf-8"
+    },
+    {
+      "target": "podklady/four-run-family.json",
+      "from": [
+        "podklady/MATHEMATICS.md"
+      ],
+      "status": 200,
+      "mime": "application/octet-stream"
+    },
+    {
+      "target": "podklady/FINITE_DATA.md",
+      "from": [
+        "podklady/REPORT.md",
+        "podklady/REPRODUKCE.md"
+      ],
+      "status": 200,
+      "mime": "application/octet-stream"
+    },
+    {
+      "target": "podklady/POWER.md",
+      "from": [
+        "podklady/REPORT.md",
+        "podklady/REPRODUKCE.md"
+      ],
+      "status": 200,
+      "mime": "application/octet-stream"
+    },
+    {
+      "target": "podklady/SENSOR_MEMORY.md",
+      "from": [
+        "podklady/REPORT.md",
+        "podklady/REPRODUKCE.md"
+      ],
+      "status": 200,
+      "mime": "application/octet-stream"
+    },
+    {
+      "target": "podklady/MODEL_KNOWLEDGE.md",
+      "from": [
+        "podklady/REPORT.md",
+        "podklady/REPRODUKCE.md"
+      ],
+      "status": 200,
+      "mime": "application/octet-stream"
+    },
+    {
+      "target": "podklady/lab/reversal.mjs",
+      "from": [
+        "podklady/REPORT.md"
+      ],
+      "status": 200,
+      "mime": "application/octet-stream"
+    },
+    {
+      "target": "podklady/REPRODUKCE.md",
+      "from": [
+        "podklady/REPORT.md"
+      ],
+      "status": 200,
+      "mime": "application/octet-stream"
+    },
+    {
+      "target": "podklady/REVERSAL.md",
+      "from": [
+        "podklady/REPRODUKCE.md"
+      ],
+      "status": 200,
+      "mime": "application/octet-stream"
+    },
+    {
+      "target": "podklady/MANIFEST-snapshot-2026-11-30.json",
+      "from": [
+        "podklady/REPRODUKCE.md"
+      ],
+      "status": 200,
+      "mime": "application/octet-stream"
+    }
+  ],
+  "externalSourcesVerified": [
+    "https://aixp.cz",
+    "https://cs.wikipedia.org/wiki/Bit",
+    "https://cs.wikipedia.org/wiki/Pravd%C4%9Bpodobnost",
+    "https://cs.wikipedia.org/wiki/Markov%C5%AFv_%C5%99et%C4%9Bzec",
+    "https://cs.wikipedia.org/wiki/Stacion%C3%A1rn%C3%AD_n%C3%A1hodn%C3%BD_proces",
+    "https://cs.wikipedia.org/wiki/Kullbackova%E2%80%93Leiblerova_divergence",
+    "https://cs.wikipedia.org/wiki/%C5%A0ipka_%C4%8Dasu",
+    "https://arxiv.org/abs/1201.5613",
+    "https://arxiv.org/abs/2303.11868"
+  ],
+  "externalVerification": "Sources opened/read during research and popularization; aixp.cz additionally fetched via Node with HTTP 200.",
+  "modernWebGuidance": {
+    "cli": "Attempted but process creation denied; no guide IDs or guide-specific claims invented.",
+    "fallback": "Official MDN input type=range and prefers-reduced-motion documentation."
+  },
+  "ownPreviewServerStopped": true
+}

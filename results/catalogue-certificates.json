@@ -1,0 +1,400 @@
+{
+  "method": "Exact all-length reachable-space certificates for every achiral balanced necklace in the n=4..14 catalogue",
+  "checkedAt": "2026-11-30T05:27:46.766Z",
+  "cases": 56,
+  "certified": 56,
+  "records": [
+    {
+      "labels": "0011",
+      "states": 4,
+      "status": "certified",
+      "rank": 4,
+      "candidates": 9
+    },
+    {
+      "labels": "0101",
+      "states": 4,
+      "status": "certified",
+      "rank": 2,
+      "candidates": 5
+    },
+    {
+      "labels": "000111",
+      "states": 6,
+      "status": "certified",
+      "rank": 6,
+      "candidates": 13
+    },
+    {
+      "labels": "010101",
+      "states": 6,
+      "status": "certified",
+      "rank": 2,
+      "candidates": 5
+    },
+    {
+      "labels": "00001111",
+      "states": 8,
+      "status": "certified",
+      "rank": 8,
+      "candidates": 17
+    },
+    {
+      "labels": "00011011",
+      "states": 8,
+      "status": "certified",
+      "rank": 8,
+      "candidates": 17
+    },
+    {
+      "labels": "00100111",
+      "states": 8,
+      "status": "certified",
+      "rank": 8,
+      "candidates": 17
+    },
+    {
+      "labels": "00101101",
+      "states": 8,
+      "status": "certified",
+      "rank": 8,
+      "candidates": 17
+    },
+    {
+      "labels": "00110011",
+      "states": 8,
+      "status": "certified",
+      "rank": 4,
+      "candidates": 9
+    },
+    {
+      "labels": "01010101",
+      "states": 8,
+      "status": "certified",
+      "rank": 2,
+      "candidates": 5
+    },
+    {
+      "labels": "0000011111",
+      "states": 10,
+      "status": "certified",
+      "rank": 10,
+      "candidates": 21
+    },
+    {
+      "labels": "0001011101",
+      "states": 10,
+      "status": "certified",
+      "rank": 10,
+      "candidates": 21
+    },
+    {
+      "labels": "0001101011",
+      "states": 10,
+      "status": "certified",
+      "rank": 10,
+      "candidates": 21
+    },
+    {
+      "labels": "0010011011",
+      "states": 10,
+      "status": "certified",
+      "rank": 10,
+      "candidates": 21
+    },
+    {
+      "labels": "0010100111",
+      "states": 10,
+      "status": "certified",
+      "rank": 10,
+      "candidates": 21
+    },
+    {
+      "labels": "0101010101",
+      "states": 10,
+      "status": "certified",
+      "rank": 2,
+      "candidates": 5
+    },
+    {
+      "labels": "000000111111",
+      "states": 12,
+      "status": "certified",
+      "rank": 12,
+      "candidates": 25
+    },
+    {
+      "labels": "000001110111",
+      "states": 12,
+      "status": "certified",
+      "rank": 12,
+      "candidates": 25
+    },
+    {
+      "labels": "000010111101",
+      "states": 12,
+      "status": "certified",
+      "rank": 12,
+      "candidates": 25
+    },
+    {
+      "labels": "000011011011",
+      "states": 12,
+      "status": "certified",
+      "rank": 12,
+      "candidates": 25
+    },
+    {
+      "labels": "000011100111",
+      "states": 12,
+      "status": "certified",
+      "rank": 12,
+      "candidates": 25
+    },
+    {
+      "labels": "000100011111",
+      "states": 12,
+      "status": "certified",
+      "rank": 12,
+      "candidates": 25
+    },
+    {
+      "labels": "000101101101",
+      "states": 12,
+      "status": "certified",
+      "rank": 12,
+      "candidates": 25
+    },
+    {
+      "labels": "000110001111",
+      "states": 12,
+      "status": "certified",
+      "rank": 12,
+      "candidates": 25
+    },
+    {
+      "labels": "000110101011",
+      "states": 12,
+      "status": "certified",
+      "rank": 12,
+      "candidates": 25
+    },
+    {
+      "labels": "000111000111",
+      "states": 12,
+      "status": "certified",
+      "rank": 6,
+      "candidates": 13
+    },
+    {
+      "labels": "001001001111",
+      "states": 12,
+      "status": "certified",
+      "rank": 12,
+      "candidates": 25
+    },
+    {
+      "labels": "001001011101",
+      "states": 12,
+      "status": "certified",
+      "rank": 12,
+      "candidates": 25
+    },
+    {
+      "labels": "001001101011",
+      "states": 12,
+      "status": "certified",
+      "rank": 12,
+      "candidates": 25
+    },
+    {
+      "labels": "001010011011",
+      "states": 12,
+      "status": "certified",
+      "rank": 12,
+      "candidates": 25
+    },
+    {
+      "labels": "001010100111",
+      "states": 12,
+      "status": "certified",
+      "rank": 12,
+      "candidates": 25
+    },
+    {
+      "labels": "001010110101",
+      "states": 12,
+      "status": "certified",
+      "rank": 12,
+      "candidates": 25
+    },
+    {
+      "labels": "001011001101",
+      "states": 12,
+      "status": "certified",
+      "rank": 12,
+      "candidates": 25
+    },
+    {
+      "labels": "001011010011",
+      "states": 12,
+      "status": "certified",
+      "rank": 12,
+      "candidates": 25
+    },
+    {
+      "labels": "001100110011",
+      "states": 12,
+      "status": "certified",
+      "rank": 4,
+      "candidates": 9
+    },
+    {
+      "labels": "010101010101",
+      "states": 12,
+      "status": "certified",
+      "rank": 2,
+      "candidates": 5
+    },
+    {
+      "labels": "00000001111111",
+      "states": 14,
+      "status": "certified",
+      "rank": 14,
+      "candidates": 29
+    },
+    {
+      "labels": "00000101111101",
+      "states": 14,
+      "status": "certified",
+      "rank": 14,
+      "candidates": 29
+    },
+    {
+      "labels": "00000110111011",
+      "states": 14,
+      "status": "certified",
+      "rank": 14,
+      "candidates": 29
+    },
+    {
+      "labels": "00000111010111",
+      "states": 14,
+      "status": "certified",
+      "rank": 14,
+      "candidates": 29
+    },
+    {
+      "labels": "00010001110111",
+      "states": 14,
+      "status": "certified",
+      "rank": 14,
+      "candidates": 29
+    },
+    {
+      "labels": "00010011111001",
+      "states": 14,
+      "status": "certified",
+      "rank": 14,
+      "candidates": 29
+    },
+    {
+      "labels": "00010100011111",
+      "states": 14,
+      "status": "certified",
+      "rank": 14,
+      "candidates": 29
+    },
+    {
+      "labels": "00010101110101",
+      "states": 14,
+      "status": "certified",
+      "rank": 14,
+      "candidates": 29
+    },
+    {
+      "labels": "00010110101101",
+      "states": 14,
+      "status": "certified",
+      "rank": 14,
+      "candidates": 29
+    },
+    {
+      "labels": "00011001110011",
+      "states": 14,
+      "status": "certified",
+      "rank": 14,
+      "candidates": 29
+    },
+    {
+      "labels": "00011010101011",
+      "states": 14,
+      "status": "certified",
+      "rank": 14,
+      "candidates": 29
+    },
+    {
+      "labels": "00011011000111",
+      "states": 14,
+      "status": "certified",
+      "rank": 14,
+      "candidates": 29
+    },
+    {
+      "labels": "00011100100111",
+      "states": 14,
+      "status": "certified",
+      "rank": 14,
+      "candidates": 29
+    },
+    {
+      "labels": "00100101101101",
+      "states": 14,
+      "status": "certified",
+      "rank": 14,
+      "candidates": 29
+    },
+    {
+      "labels": "00100110101011",
+      "states": 14,
+      "status": "certified",
+      "rank": 14,
+      "candidates": 29
+    },
+    {
+      "labels": "00101001011101",
+      "states": 14,
+      "status": "certified",
+      "rank": 14,
+      "candidates": 29
+    },
+    {
+      "labels": "00101001101011",
+      "states": 14,
+      "status": "certified",
+      "rank": 14,
+      "candidates": 29
+    },
+    {
+      "labels": "00101010011011",
+      "states": 14,
+      "status": "certified",
+      "rank": 14,
+      "candidates": 29
+    },
+    {
+      "labels": "00101010100111",
+      "states": 14,
+      "status": "certified",
+      "rank": 14,
+      "candidates": 29
+    },
+    {
+      "labels": "01010101010101",
+      "states": 14,
+      "status": "certified",
+      "rank": 2,
+      "candidates": 5
+    }
+  ]
+}

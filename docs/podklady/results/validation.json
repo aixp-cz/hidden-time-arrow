@@ -1,0 +1,205 @@
+{
+  "status": "passed",
+  "independentPathEnumeration": [
+    {
+      "length": 1,
+      "words": 2,
+      "maxAbsoluteError": 0
+    },
+    {
+      "length": 2,
+      "words": 4,
+      "maxAbsoluteError": 2.7755575615628914e-17
+    },
+    {
+      "length": 3,
+      "words": 8,
+      "maxAbsoluteError": 5.551115123125783e-17
+    },
+    {
+      "length": 4,
+      "words": 16,
+      "maxAbsoluteError": 2.7755575615628914e-17
+    },
+    {
+      "length": 5,
+      "words": 32,
+      "maxAbsoluteError": 2.7755575615628914e-17
+    }
+  ],
+  "defaultProfile": [
+    {
+      "length": 1,
+      "raw": 0,
+      "perTransition": null
+    },
+    {
+      "length": 2,
+      "raw": 0,
+      "perTransition": 0
+    },
+    {
+      "length": 3,
+      "raw": 0,
+      "perTransition": 0
+    },
+    {
+      "length": 4,
+      "raw": 0.11988711366283569,
+      "perTransition": 0.03996237122094523
+    },
+    {
+      "length": 5,
+      "raw": 0.2385820394995,
+      "perTransition": 0.059645509874875
+    },
+    {
+      "length": 6,
+      "raw": 0.35146529228003615,
+      "perTransition": 0.07029305845600722
+    },
+    {
+      "length": 7,
+      "raw": 0.46374695928350673,
+      "perTransition": 0.07729115988058445
+    },
+    {
+      "length": 8,
+      "raw": 0.5835898077037435,
+      "perTransition": 0.0833699725291062
+    }
+  ],
+  "hiddenEntropyRate": 0.3822045780109746,
+  "noiseScaling": [
+    {
+      "epsilon": 0.1,
+      "maxAbsoluteError": 1.3877787807814457e-17
+    },
+    {
+      "epsilon": 0.2,
+      "maxAbsoluteError": 2.6020852139652106e-17
+    },
+    {
+      "epsilon": 0.4,
+      "maxAbsoluteError": 1.3877787807814457e-17
+    },
+    {
+      "epsilon": 0.49,
+      "maxAbsoluteError": 1.5235793380499914e-17
+    }
+  ],
+  "handPair": {
+    "forwardWord": "0010",
+    "reverseWord": "0100",
+    "pForward": 0.0890625,
+    "pReverse": 0.04589583333333334,
+    "pairedContribution": 0.028617947492207665,
+    "totalD4": 0.11988711366283569
+  },
+  "bayesReversalAccuracy": {
+    "D2": 0.5,
+    "D3": 0.5,
+    "D4": 0.5863333333333334,
+    "equilibriumD4": 0.5
+  },
+  "structuralOnsetAudit": [
+    {
+      "ringSize": 3,
+      "labelingsChecked": 8
+    },
+    {
+      "ringSize": 4,
+      "labelingsChecked": 16
+    },
+    {
+      "ringSize": 5,
+      "labelingsChecked": 32
+    },
+    {
+      "ringSize": 6,
+      "labelingsChecked": 64
+    },
+    {
+      "ringSize": 7,
+      "labelingsChecked": 128
+    },
+    {
+      "ringSize": 8,
+      "labelingsChecked": 256
+    }
+  ],
+  "noisyStructuralOnsetAudit": [
+    {
+      "ringSize": 3,
+      "labelingsChecked": 8
+    },
+    {
+      "ringSize": 4,
+      "labelingsChecked": 16
+    },
+    {
+      "ringSize": 5,
+      "labelingsChecked": 32
+    },
+    {
+      "ringSize": 6,
+      "labelingsChecked": 64
+    }
+  ],
+  "necklaceAudit": [
+    {
+      "length": 1,
+      "necklaceCount": 2,
+      "chiralCount": 0,
+      "chiral": []
+    },
+    {
+      "length": 2,
+      "necklaceCount": 3,
+      "chiralCount": 0,
+      "chiral": []
+    },
+    {
+      "length": 3,
+      "necklaceCount": 4,
+      "chiralCount": 0,
+      "chiral": []
+    },
+    {
+      "length": 4,
+      "necklaceCount": 6,
+      "chiralCount": 0,
+      "chiral": []
+    },
+    {
+      "length": 5,
+      "necklaceCount": 8,
+      "chiralCount": 0,
+      "chiral": []
+    },
+    {
+      "length": 6,
+      "necklaceCount": 14,
+      "chiralCount": 2,
+      "chiral": [
+        "001011",
+        "001101"
+      ]
+    }
+  ],
+  "checks": [
+    "all words L=1..5 against exhaustive hidden paths",
+    "normalization",
+    "nonnegative and nondecreasing raw D_L through L=8",
+    "D_L <= (L-1) hidden entropy rate",
+    "equilibrium reversibility",
+    "achiral necklaces 000111 and 010101",
+    "noise=0.5 uniform output",
+    "four-symbol differences scale as (1-2epsilon)^3 under iid flips",
+    "p/q swap equals temporal reversal",
+    "spatial label reversal preserves divergence",
+    "binary necklace chirality starts at length 6",
+    "structural onset matches first asymmetric cyclic factor for all 504 rings n=3..8 and 120 rings n=3..6 under noise=0.2",
+    "equal-prior reversal-classifier accuracy at L=2,3,4 and equilibrium"
+  ]
+}

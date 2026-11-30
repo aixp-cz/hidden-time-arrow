@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "method": "minimal in-memory DOM stub; no browser engine or DOM dependency",
+  "checks": [
+    "Initial rendering: chart, 8 word pairs, 6 ring nodes; SVG state indices hide/show through visibility attribute",
+    "Default model at L=4: Bayes accuracy 58.6%, raw D4≈0.119887 nats",
+    "10-state delayed pattern: chance at L=4, information appears by L=6",
+    "12-state delayed pattern: chance at L=6, information appears by L=7",
+    "Mirror-symmetric pattern remains exactly at chance",
+    "Fully noisy observation remains exactly at chance",
+    "Reverse bias updates transition probabilities and arrow direction",
+    "Range controls have labels, both motion controls expose pressed state, and graph calls L a window length",
+    "Reduced-motion preference disables the animation control"
+  ],
+  "defaultAccuracyAtLength4Percent": 58.6,
+  "rawD4Nats": 0.119887,
+  "executedAt": "2026-11-30T05:53:05.663Z"
+}

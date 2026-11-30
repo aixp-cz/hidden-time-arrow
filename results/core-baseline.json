@@ -1,0 +1,252 @@
+{
+  "method": "exhaustive binary-word enumeration with floating-point forward algorithm",
+  "parameters": {
+    "p": 0.65,
+    "q": 0.25,
+    "stay": 0.1,
+    "noise": 0,
+    "stationary": "uniform"
+  },
+  "reference": {
+    "labels": "001011",
+    "states": 6,
+    "achiral": false,
+    "firstPositiveLength": 4,
+    "profile": [
+      {
+        "length": 1,
+        "rawNats": 0
+      },
+      {
+        "length": 2,
+        "rawNats": 0,
+        "perTransitionNats": 0
+      },
+      {
+        "length": 3,
+        "rawNats": 0,
+        "perTransitionNats": 0
+      },
+      {
+        "length": 4,
+        "rawNats": 0.11988711366283569,
+        "perTransitionNats": 0.03996237122094523
+      },
+      {
+        "length": 5,
+        "rawNats": 0.2385820394995,
+        "perTransitionNats": 0.059645509874875
+      },
+      {
+        "length": 6,
+        "rawNats": 0.35146529228003615,
+        "perTransitionNats": 0.07029305845600722
+      },
+      {
+        "length": 7,
+        "rawNats": 0.46374695928350673,
+        "perTransitionNats": 0.07729115988058445
+      },
+      {
+        "length": 8,
+        "rawNats": 0.5835898077037435,
+        "perTransitionNats": 0.0833699725291062
+      }
+    ]
+  },
+  "hiddenEntropyRateNatsPerStep": 0.3822045780109746,
+  "controls": [
+    {
+      "name": "000111",
+      "labels": "000111",
+      "states": 6,
+      "achiral": true,
+      "firstPositiveLength": null,
+      "profile": [
+        {
+          "length": 1,
+          "rawNats": 0
+        },
+        {
+          "length": 2,
+          "rawNats": 0,
+          "perTransitionNats": 0
+        },
+        {
+          "length": 3,
+          "rawNats": 0,
+          "perTransitionNats": 0
+        },
+        {
+          "length": 4,
+          "rawNats": 0,
+          "perTransitionNats": 0
+        },
+        {
+          "length": 5,
+          "rawNats": 0,
+          "perTransitionNats": 0
+        },
+        {
+          "length": 6,
+          "rawNats": 0,
+          "perTransitionNats": 0
+        },
+        {
+          "length": 7,
+          "rawNats": 0,
+          "perTransitionNats": 0
+        },
+        {
+          "length": 8,
+          "rawNats": 0,
+          "perTransitionNats": 0
+        }
+      ]
+    },
+    {
+      "name": "010101",
+      "labels": "010101",
+      "states": 6,
+      "achiral": true,
+      "firstPositiveLength": null,
+      "profile": [
+        {
+          "length": 1,
+          "rawNats": 0
+        },
+        {
+          "length": 2,
+          "rawNats": 0,
+          "perTransitionNats": 0
+        },
+        {
+          "length": 3,
+          "rawNats": 0,
+          "perTransitionNats": 0
+        },
+        {
+          "length": 4,
+          "rawNats": 0,
+          "perTransitionNats": 0
+        },
+        {
+          "length": 5,
+          "rawNats": 0,
+          "perTransitionNats": 0
+        },
+        {
+          "length": 6,
+          "rawNats": 0,
+          "perTransitionNats": 0
+        },
+        {
+          "length": 7,
+          "rawNats": 0,
+          "perTransitionNats": 0
+        },
+        {
+          "length": 8,
+          "rawNats": 0,
+          "perTransitionNats": 0
+        }
+      ]
+    },
+    {
+      "name": "reverse-of-001011",
+      "labels": "001101",
+      "states": 6,
+      "achiral": false,
+      "firstPositiveLength": 4,
+      "profile": [
+        {
+          "length": 1,
+          "rawNats": 0
+        },
+        {
+          "length": 2,
+          "rawNats": 0,
+          "perTransitionNats": 0
+        },
+        {
+          "length": 3,
+          "rawNats": 0,
+          "perTransitionNats": 0
+        },
+        {
+          "length": 4,
+          "rawNats": 0.11988711366283568,
+          "perTransitionNats": 0.039962371220945224
+        },
+        {
+          "length": 5,
+          "rawNats": 0.2385820394995,
+          "perTransitionNats": 0.059645509874875
+        },
+        {
+          "length": 6,
+          "rawNats": 0.3514652922800362,
+          "perTransitionNats": 0.07029305845600724
+        },
+        {
+          "length": 7,
+          "rawNats": 0.4637469592835067,
+          "perTransitionNats": 0.07729115988058445
+        },
+        {
+          "length": 8,
+          "rawNats": 0.5835898077037436,
+          "perTransitionNats": 0.08336997252910623
+        }
+      ]
+    },
+    {
+      "name": "rotation-of-001011",
+      "labels": "101100",
+      "states": 6,
+      "achiral": false,
+      "firstPositiveLength": 4,
+      "profile": [
+        {
+          "length": 1,
+          "rawNats": 0
+        },
+        {
+          "length": 2,
+          "rawNats": 0,
+          "perTransitionNats": 0
+        },
+        {
+          "length": 3,
+          "rawNats": 0,
+          "perTransitionNats": 0
+        },
+        {
+          "length": 4,
+          "rawNats": 0.1198871136628357,
+          "perTransitionNats": 0.03996237122094524
+        },
+        {
+          "length": 5,
+          "rawNats": 0.23858203949950002,
+          "perTransitionNats": 0.059645509874875005
+        },
+        {
+          "length": 6,
+          "rawNats": 0.3514652922800361,
+          "perTransitionNats": 0.07029305845600722
+        },
+        {
+          "length": 7,
+          "rawNats": 0.46374695928350673,
+          "perTransitionNats": 0.07729115988058445
+        },
+        {
+          "length": 8,
+          "rawNats": 0.5835898077037435,
+          "perTransitionNats": 0.0833699725291062
+        }
+      ]
+    }
+  ]
+}

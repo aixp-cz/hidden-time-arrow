@@ -1,0 +1,4030 @@
+{
+  "method": "Exact BigInt reachable-row-space certification for reversal symmetry; all witness numerators and denominators are integers.",
+  "theorem": {
+    "combinedDimension": "2n for an n-state weighted linear representation",
+    "bound": "If the reversal-difference series is nonzero, a witness word has length at most 2n-1.",
+    "proofSketch": "The reachable row span starts with dimension at most one. It either stabilizes and is closed under both symbol matrices, or grows until full dimension; a nonzero final functional must be detected by a basis word before 2n.",
+    "reversalRepresentation": "P(wR)=eta^T M_w^T alpha^T; the combined block representation uses diag(M_b,M_b^T), initial row [alpha,eta^T], and final column [eta,-alpha^T]."
+  },
+  "protocolChecks": {
+    "allCertificatesHaveDimensionAndRank": true,
+    "protocolCertificatesChecked": 283,
+    "exactWitnessDifferences": true,
+    "commonDenominatorPerLength": true,
+    "shortestWitnessesComparedToDirectSensorEnumeration": true,
+    "maxObservedProbabilityErrorAcrossSmallRings": 2.220446049250313e-16,
+    "smallRingWordDistributionsChecked": 2520
+  },
+  "sensorExample": {
+    "input": "fair iid binary X; Y[t+2]=1 iff X[t..t+2] is 001 or 010 (truth table 6)",
+    "countsByWordLexicographicOrder": [
+      "21",
+      "7",
+      "5",
+      "3",
+      "6",
+      "2",
+      "4",
+      "0",
+      "7",
+      "1",
+      "3",
+      "1",
+      "2",
+      "2",
+      "0",
+      "0"
+    ],
+    "outputDistribution": [
+      {
+        "word": "0000",
+        "count": 21,
+        "denominator": 64
+      },
+      {
+        "word": "0001",
+        "count": 7,
+        "denominator": 64
+      },
+      {
+        "word": "0010",
+        "count": 5,
+        "denominator": 64
+      },
+      {
+        "word": "0011",
+        "count": 3,
+        "denominator": 64
+      },
+      {
+        "word": "0100",
+        "count": 6,
+        "denominator": 64
+      },
+      {
+        "word": "0101",
+        "count": 2,
+        "denominator": 64
+      },
+      {
+        "word": "0110",
+        "count": 4,
+        "denominator": 64
+      },
+      {
+        "word": "0111",
+        "count": 0,
+        "denominator": 64
+      },
+      {
+        "word": "1000",
+        "count": 7,
+        "denominator": 64
+      },
+      {
+        "word": "1001",
+        "count": 1,
+        "denominator": 64
+      },
+      {
+        "word": "1010",
+        "count": 3,
+        "denominator": 64
+      },
+      {
+        "word": "1011",
+        "count": 1,
+        "denominator": 64
+      },
+      {
+        "word": "1100",
+        "count": 2,
+        "denominator": 64
+      },
+      {
+        "word": "1101",
+        "count": 2,
+        "denominator": 64
+      },
+      {
+        "word": "1110",
+        "count": 0,
+        "denominator": 64
+      },
+      {
+        "word": "1111",
+        "count": 0,
+        "denominator": 64
+      }
+    ],
+    "witness": {
+      "word": "0010",
+      "reverse": "0100",
+      "forwardNumerator": "5",
+      "reverseNumerator": "6",
+      "differenceNumerator": "-1",
+      "denominator": "64"
+    },
+    "divergenceClosedForm": "ln(27/5)/64",
+    "bayesAccuracy": {
+      "numerator": "34",
+      "denominator": "64",
+      "value": 0.53125
+    },
+    "widthTwoFilters": {
+      "all16Certified": true,
+      "contextStates": 2,
+      "combinedDimension": 4,
+      "scannedRules": [
+        {
+          "rule": 0,
+          "status": "certified",
+          "dimension": 4,
+          "rank": 1,
+          "candidatesExamined": 3,
+          "basisWords": [
+            ""
+          ]
+        },
+        {
+          "rule": 1,
+          "status": "certified",
+          "dimension": 4,
+          "rank": 2,
+          "candidatesExamined": 5,
+          "basisWords": [
+            "",
+            "0"
+          ]
+        },
+        {
+          "rule": 2,
+          "status": "certified",
+          "dimension": 4,
+          "rank": 2,
+          "candidatesExamined": 5,
+          "basisWords": [
+            "",
+            "0"
+          ]
+        },
+        {
+          "rule": 3,
+          "status": "certified",
+          "dimension": 4,
+          "rank": 2,
+          "candidatesExamined": 5,
+          "basisWords": [
+            "",
+            "0"
+          ]
+        },
+        {
+          "rule": 4,
+          "status": "certified",
+          "dimension": 4,
+          "rank": 2,
+          "candidatesExamined": 5,
+          "basisWords": [
+            "",
+            "0"
+          ]
+        },
+        {
+          "rule": 5,
+          "status": "certified",
+          "dimension": 4,
+          "rank": 2,
+          "candidatesExamined": 5,
+          "basisWords": [
+            "",
+            "0"
+          ]
+        },
+        {
+          "rule": 6,
+          "status": "certified",
+          "dimension": 4,
+          "rank": 1,
+          "candidatesExamined": 3,
+          "basisWords": [
+            ""
+          ]
+        },
+        {
+          "rule": 7,
+          "status": "certified",
+          "dimension": 4,
+          "rank": 2,
+          "candidatesExamined": 5,
+          "basisWords": [
+            "",
+            "0"
+          ]
+        },
+        {
+          "rule": 8,
+          "status": "certified",
+          "dimension": 4,
+          "rank": 2,
+          "candidatesExamined": 5,
+          "basisWords": [
+            "",
+            "0"
+          ]
+        },
+        {
+          "rule": 9,
+          "status": "certified",
+          "dimension": 4,
+          "rank": 1,
+          "candidatesExamined": 3,
+          "basisWords": [
+            ""
+          ]
+        },
+        {
+          "rule": 10,
+          "status": "certified",
+          "dimension": 4,
+          "rank": 2,
+          "candidatesExamined": 5,
+          "basisWords": [
+            "",
+            "0"
+          ]
+        },
+        {
+          "rule": 11,
+          "status": "certified",
+          "dimension": 4,
+          "rank": 2,
+          "candidatesExamined": 5,
+          "basisWords": [
+            "",
+            "0"
+          ]
+        },
+        {
+          "rule": 12,
+          "status": "certified",
+          "dimension": 4,
+          "rank": 2,
+          "candidatesExamined": 5,
+          "basisWords": [
+            "",
+            "0"
+          ]
+        },
+        {
+          "rule": 13,
+          "status": "certified",
+          "dimension": 4,
+          "rank": 2,
+          "candidatesExamined": 5,
+          "basisWords": [
+            "",
+            "0"
+          ]
+        },
+        {
+          "rule": 14,
+          "status": "certified",
+          "dimension": 4,
+          "rank": 2,
+          "candidatesExamined": 5,
+          "basisWords": [
+            "",
+            "0"
+          ]
+        },
+        {
+          "rule": 15,
+          "status": "certified",
+          "dimension": 4,
+          "rank": 1,
+          "candidatesExamined": 3,
+          "basisWords": [
+            ""
+          ]
+        }
+      ],
+      "directScan": {
+        "contextStates": 2,
+        "combinedReversalRepresentationDimension": 4,
+        "checkedInputStringsThroughObservedLength": 3,
+        "ruleCount": 16,
+        "onsetHistogram": {
+          "none-through-3": 16
+        },
+        "allFullyReversibleByDimensionBound": true,
+        "rules": [
+          {
+            "rule": 0,
+            "firstPositiveLength": null,
+            "zeroThroughLength": 3
+          },
+          {
+            "rule": 1,
+            "firstPositiveLength": null,
+            "zeroThroughLength": 3
+          },
+          {
+            "rule": 2,
+            "firstPositiveLength": null,
+            "zeroThroughLength": 3
+          },
+          {
+            "rule": 3,
+            "firstPositiveLength": null,
+            "zeroThroughLength": 3
+          },
+          {
+            "rule": 4,
+            "firstPositiveLength": null,
+            "zeroThroughLength": 3
+          },
+          {
+            "rule": 5,
+            "firstPositiveLength": null,
+            "zeroThroughLength": 3
+          },
+          {
+            "rule": 6,
+            "firstPositiveLength": null,
+            "zeroThroughLength": 3
+          },
+          {
+            "rule": 7,
+            "firstPositiveLength": null,
+            "zeroThroughLength": 3
+          },
+          {
+            "rule": 8,
+            "firstPositiveLength": null,
+            "zeroThroughLength": 3
+          },
+          {
+            "rule": 9,
+            "firstPositiveLength": null,
+            "zeroThroughLength": 3
+          },
+          {
+            "rule": 10,
+            "firstPositiveLength": null,
+            "zeroThroughLength": 3
+          },
+          {
+            "rule": 11,
+            "firstPositiveLength": null,
+            "zeroThroughLength": 3
+          },
+          {
+            "rule": 12,
+            "firstPositiveLength": null,
+            "zeroThroughLength": 3
+          },
+          {
+            "rule": 13,
+            "firstPositiveLength": null,
+            "zeroThroughLength": 3
+          },
+          {
+            "rule": 14,
+            "firstPositiveLength": null,
+            "zeroThroughLength": 3
+          },
+          {
+            "rule": 15,
+            "firstPositiveLength": null,
+            "zeroThroughLength": 3
+          }
+        ]
+      }
+    },
+    "widthThreeFilters": {
+      "all256Scanned": true,
+      "onsetHistogram": {
+        "4": 84,
+        "5": 12,
+        "6": 4,
+        "certified-all-lengths": 156
+      },
+      "certifiedAllLengthCount": 156,
+      "directBruteForceCrossChecks": 256,
+      "rules": [
+        {
+          "rule": 0,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 1,
+          "candidatesExamined": 3,
+          "basisWords": [
+            ""
+          ]
+        },
+        {
+          "rule": 1,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 3,
+          "candidatesExamined": 7,
+          "basisWords": [
+            "",
+            "0",
+            "00"
+          ]
+        },
+        {
+          "rule": 2,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 3,
+          "candidatesExamined": 7,
+          "basisWords": [
+            "",
+            "0",
+            "00"
+          ]
+        },
+        {
+          "rule": 3,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 3,
+          "candidatesExamined": 7,
+          "basisWords": [
+            "",
+            "0",
+            "00"
+          ]
+        },
+        {
+          "rule": 4,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 3,
+          "candidatesExamined": 7,
+          "basisWords": [
+            "",
+            "0",
+            "00"
+          ]
+        },
+        {
+          "rule": 5,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "00",
+            "01"
+          ]
+        },
+        {
+          "rule": 6,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 12,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "5",
+            "reverseNumerator": "6",
+            "differenceNumerator": "-1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 7,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "00",
+            "0",
+            "01"
+          ]
+        },
+        {
+          "rule": 8,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 3,
+          "candidatesExamined": 7,
+          "basisWords": [
+            "",
+            "00",
+            "0"
+          ]
+        },
+        {
+          "rule": 9,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 12,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "8",
+            "reverseNumerator": "9",
+            "differenceNumerator": "-1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 10,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "00",
+            "01"
+          ]
+        },
+        {
+          "rule": 11,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "00",
+            "01"
+          ]
+        },
+        {
+          "rule": 12,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 3,
+          "candidatesExamined": 7,
+          "basisWords": [
+            "",
+            "0",
+            "00"
+          ]
+        },
+        {
+          "rule": 13,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 12,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "9",
+            "reverseNumerator": "10",
+            "differenceNumerator": "-1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 14,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 12,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "4",
+            "reverseNumerator": "5",
+            "differenceNumerator": "-1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 15,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "01",
+            "00"
+          ]
+        },
+        {
+          "rule": 16,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 3,
+          "candidatesExamined": 7,
+          "basisWords": [
+            "",
+            "0",
+            "00"
+          ]
+        },
+        {
+          "rule": 17,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 3,
+          "candidatesExamined": 7,
+          "basisWords": [
+            "",
+            "0",
+            "00"
+          ]
+        },
+        {
+          "rule": 18,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 3,
+          "candidatesExamined": 7,
+          "basisWords": [
+            "",
+            "00",
+            "0"
+          ]
+        },
+        {
+          "rule": 19,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 3,
+          "candidatesExamined": 7,
+          "basisWords": [
+            "",
+            "0",
+            "00"
+          ]
+        },
+        {
+          "rule": 20,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 12,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "6",
+            "reverseNumerator": "5",
+            "differenceNumerator": "1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 21,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "00",
+            "01"
+          ]
+        },
+        {
+          "rule": 22,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "000",
+            "00",
+            "0"
+          ]
+        },
+        {
+          "rule": 23,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "00",
+            "000"
+          ]
+        },
+        {
+          "rule": 24,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 2,
+          "candidatesExamined": 5,
+          "basisWords": [
+            "",
+            "0"
+          ]
+        },
+        {
+          "rule": 25,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 12,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "7",
+            "reverseNumerator": "8",
+            "differenceNumerator": "-1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 26,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 10,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "7",
+            "reverseNumerator": "6",
+            "differenceNumerator": "1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 27,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 7,
+          "candidatesExamined": 12,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "4",
+            "reverseNumerator": "3",
+            "differenceNumerator": "1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 28,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "01",
+            "00"
+          ]
+        },
+        {
+          "rule": 29,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 5,
+          "candidatesExamined": 10,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "4",
+            "reverseNumerator": "6",
+            "differenceNumerator": "-2",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 30,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "01",
+            "0",
+            "00"
+          ]
+        },
+        {
+          "rule": 31,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "01",
+            "00"
+          ]
+        },
+        {
+          "rule": 32,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 3,
+          "candidatesExamined": 7,
+          "basisWords": [
+            "",
+            "0",
+            "00"
+          ]
+        },
+        {
+          "rule": 33,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 3,
+          "candidatesExamined": 7,
+          "basisWords": [
+            "",
+            "00",
+            "0"
+          ]
+        },
+        {
+          "rule": 34,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 3,
+          "candidatesExamined": 7,
+          "basisWords": [
+            "",
+            "0",
+            "00"
+          ]
+        },
+        {
+          "rule": 35,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 5,
+          "candidatesExamined": 10,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "8",
+            "reverseNumerator": "9",
+            "differenceNumerator": "-1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 36,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 2,
+          "candidatesExamined": 5,
+          "basisWords": [
+            "",
+            "0"
+          ]
+        },
+        {
+          "rule": 37,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "000",
+            "00",
+            "0"
+          ]
+        },
+        {
+          "rule": 38,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 12,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "5",
+            "reverseNumerator": "6",
+            "differenceNumerator": "-1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 39,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 7,
+          "candidatesExamined": 12,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "3",
+            "reverseNumerator": "4",
+            "differenceNumerator": "-1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 40,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 12,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "6",
+            "reverseNumerator": "5",
+            "differenceNumerator": "1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 41,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 7,
+          "candidatesExamined": 14,
+          "witness": {
+            "word": "00010",
+            "reverse": "01000",
+            "forwardNumerator": "8",
+            "reverseNumerator": "7",
+            "differenceNumerator": "1",
+            "denominator": "128"
+          }
+        },
+        {
+          "rule": 42,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 12,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "5",
+            "reverseNumerator": "4",
+            "differenceNumerator": "1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 43,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 7,
+          "candidatesExamined": 14,
+          "witness": {
+            "word": "00010",
+            "reverse": "01000",
+            "forwardNumerator": "2",
+            "reverseNumerator": "0",
+            "differenceNumerator": "2",
+            "denominator": "128"
+          }
+        },
+        {
+          "rule": 44,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 12,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "6",
+            "reverseNumerator": "5",
+            "differenceNumerator": "1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 45,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "00",
+            "0",
+            "01"
+          ]
+        },
+        {
+          "rule": 46,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 3,
+          "candidatesExamined": 7,
+          "basisWords": [
+            "",
+            "0",
+            "00"
+          ]
+        },
+        {
+          "rule": 47,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "01",
+            "00"
+          ]
+        },
+        {
+          "rule": 48,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 3,
+          "candidatesExamined": 7,
+          "basisWords": [
+            "",
+            "0",
+            "00"
+          ]
+        },
+        {
+          "rule": 49,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 5,
+          "candidatesExamined": 10,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "9",
+            "reverseNumerator": "8",
+            "differenceNumerator": "1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 50,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 3,
+          "candidatesExamined": 7,
+          "basisWords": [
+            "",
+            "0",
+            "01"
+          ]
+        },
+        {
+          "rule": 51,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 2,
+          "candidatesExamined": 5,
+          "basisWords": [
+            "",
+            "0"
+          ]
+        },
+        {
+          "rule": 52,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 12,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "6",
+            "reverseNumerator": "5",
+            "differenceNumerator": "1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 53,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 7,
+          "candidatesExamined": 12,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "4",
+            "reverseNumerator": "3",
+            "differenceNumerator": "1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 54,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "00",
+            "001"
+          ]
+        },
+        {
+          "rule": 55,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 3,
+          "candidatesExamined": 7,
+          "basisWords": [
+            "",
+            "0",
+            "00"
+          ]
+        },
+        {
+          "rule": 56,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "01",
+            "00"
+          ]
+        },
+        {
+          "rule": 57,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 7,
+          "candidatesExamined": 14,
+          "witness": {
+            "word": "000100",
+            "reverse": "001000",
+            "forwardNumerator": "1",
+            "reverseNumerator": "0",
+            "differenceNumerator": "1",
+            "denominator": "256"
+          }
+        },
+        {
+          "rule": 58,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 10,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "3",
+            "reverseNumerator": "2",
+            "differenceNumerator": "1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 59,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 5,
+          "candidatesExamined": 10,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "1",
+            "reverseNumerator": "0",
+            "differenceNumerator": "1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 60,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 2,
+          "candidatesExamined": 5,
+          "basisWords": [
+            "",
+            "0"
+          ]
+        },
+        {
+          "rule": 61,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 10,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "1",
+            "reverseNumerator": "2",
+            "differenceNumerator": "-1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 62,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "01",
+            "010"
+          ]
+        },
+        {
+          "rule": 63,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 3,
+          "candidatesExamined": 7,
+          "basisWords": [
+            "",
+            "0",
+            "01"
+          ]
+        },
+        {
+          "rule": 64,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 3,
+          "candidatesExamined": 7,
+          "basisWords": [
+            "",
+            "0",
+            "00"
+          ]
+        },
+        {
+          "rule": 65,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 12,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "9",
+            "reverseNumerator": "8",
+            "differenceNumerator": "1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 66,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 2,
+          "candidatesExamined": 5,
+          "basisWords": [
+            "",
+            "0"
+          ]
+        },
+        {
+          "rule": 67,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 12,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "8",
+            "reverseNumerator": "7",
+            "differenceNumerator": "1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 68,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 3,
+          "candidatesExamined": 7,
+          "basisWords": [
+            "",
+            "0",
+            "00"
+          ]
+        },
+        {
+          "rule": 69,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 12,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "10",
+            "reverseNumerator": "9",
+            "differenceNumerator": "1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 70,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "00",
+            "01"
+          ]
+        },
+        {
+          "rule": 71,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 5,
+          "candidatesExamined": 10,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "6",
+            "reverseNumerator": "4",
+            "differenceNumerator": "2",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 72,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 3,
+          "candidatesExamined": 7,
+          "basisWords": [
+            "",
+            "0",
+            "00"
+          ]
+        },
+        {
+          "rule": 73,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "00",
+            "01"
+          ]
+        },
+        {
+          "rule": 74,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 10,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "6",
+            "reverseNumerator": "7",
+            "differenceNumerator": "-1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 75,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "00",
+            "01"
+          ]
+        },
+        {
+          "rule": 76,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 3,
+          "candidatesExamined": 7,
+          "basisWords": [
+            "",
+            "0",
+            "01"
+          ]
+        },
+        {
+          "rule": 77,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "00",
+            "000"
+          ]
+        },
+        {
+          "rule": 78,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 10,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "2",
+            "reverseNumerator": "3",
+            "differenceNumerator": "-1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 79,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 10,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "2",
+            "reverseNumerator": "1",
+            "differenceNumerator": "1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 80,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "00",
+            "01"
+          ]
+        },
+        {
+          "rule": 81,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "00",
+            "01"
+          ]
+        },
+        {
+          "rule": 82,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 10,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "6",
+            "reverseNumerator": "7",
+            "differenceNumerator": "-1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 83,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 7,
+          "candidatesExamined": 12,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "3",
+            "reverseNumerator": "4",
+            "differenceNumerator": "-1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 84,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 12,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "5",
+            "reverseNumerator": "4",
+            "differenceNumerator": "1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 85,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "01",
+            "00"
+          ]
+        },
+        {
+          "rule": 86,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "00",
+            "0",
+            "01"
+          ]
+        },
+        {
+          "rule": 87,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "01",
+            "00"
+          ]
+        },
+        {
+          "rule": 88,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 10,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "7",
+            "reverseNumerator": "6",
+            "differenceNumerator": "1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 89,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "00",
+            "01"
+          ]
+        },
+        {
+          "rule": 90,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 1,
+          "candidatesExamined": 3,
+          "basisWords": [
+            ""
+          ]
+        },
+        {
+          "rule": 91,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "01",
+            "010"
+          ]
+        },
+        {
+          "rule": 92,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 10,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "3",
+            "reverseNumerator": "2",
+            "differenceNumerator": "1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 93,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 10,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "1",
+            "reverseNumerator": "2",
+            "differenceNumerator": "-1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 94,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "00",
+            "0",
+            "01"
+          ]
+        },
+        {
+          "rule": 95,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "01",
+            "00"
+          ]
+        },
+        {
+          "rule": 96,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 12,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "5",
+            "reverseNumerator": "6",
+            "differenceNumerator": "-1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 97,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 7,
+          "candidatesExamined": 14,
+          "witness": {
+            "word": "00010",
+            "reverse": "01000",
+            "forwardNumerator": "7",
+            "reverseNumerator": "8",
+            "differenceNumerator": "-1",
+            "denominator": "128"
+          }
+        },
+        {
+          "rule": 98,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "00",
+            "01"
+          ]
+        },
+        {
+          "rule": 99,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 7,
+          "candidatesExamined": 14,
+          "witness": {
+            "word": "000100",
+            "reverse": "001000",
+            "forwardNumerator": "0",
+            "reverseNumerator": "1",
+            "differenceNumerator": "-1",
+            "denominator": "256"
+          }
+        },
+        {
+          "rule": 100,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 12,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "5",
+            "reverseNumerator": "6",
+            "differenceNumerator": "-1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 101,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "00",
+            "0",
+            "01"
+          ]
+        },
+        {
+          "rule": 102,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 2,
+          "candidatesExamined": 5,
+          "basisWords": [
+            "",
+            "0"
+          ]
+        },
+        {
+          "rule": 103,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 10,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "2",
+            "reverseNumerator": "1",
+            "differenceNumerator": "1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 104,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "00",
+            "000"
+          ]
+        },
+        {
+          "rule": 105,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 1,
+          "candidatesExamined": 3,
+          "basisWords": [
+            ""
+          ]
+        },
+        {
+          "rule": 106,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "00",
+            "01"
+          ]
+        },
+        {
+          "rule": 107,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 7,
+          "candidatesExamined": 14,
+          "witness": {
+            "word": "00010",
+            "reverse": "01000",
+            "forwardNumerator": "1",
+            "reverseNumerator": "0",
+            "differenceNumerator": "1",
+            "denominator": "128"
+          }
+        },
+        {
+          "rule": 108,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "00",
+            "001"
+          ]
+        },
+        {
+          "rule": 109,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "00",
+            "0",
+            "01"
+          ]
+        },
+        {
+          "rule": 110,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "01",
+            "010"
+          ]
+        },
+        {
+          "rule": 111,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 10,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "1",
+            "reverseNumerator": "0",
+            "differenceNumerator": "1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 112,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 12,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "4",
+            "reverseNumerator": "5",
+            "differenceNumerator": "-1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 113,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 7,
+          "candidatesExamined": 14,
+          "witness": {
+            "word": "00010",
+            "reverse": "01000",
+            "forwardNumerator": "0",
+            "reverseNumerator": "2",
+            "differenceNumerator": "-2",
+            "denominator": "128"
+          }
+        },
+        {
+          "rule": 114,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 10,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "2",
+            "reverseNumerator": "3",
+            "differenceNumerator": "-1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 115,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 5,
+          "candidatesExamined": 10,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "0",
+            "reverseNumerator": "1",
+            "differenceNumerator": "-1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 116,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 3,
+          "candidatesExamined": 7,
+          "basisWords": [
+            "",
+            "0",
+            "00"
+          ]
+        },
+        {
+          "rule": 117,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "01",
+            "00"
+          ]
+        },
+        {
+          "rule": 118,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "01",
+            "010"
+          ]
+        },
+        {
+          "rule": 119,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 3,
+          "candidatesExamined": 7,
+          "basisWords": [
+            "",
+            "01",
+            "0"
+          ]
+        },
+        {
+          "rule": 120,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "00",
+            "01"
+          ]
+        },
+        {
+          "rule": 121,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 7,
+          "candidatesExamined": 14,
+          "witness": {
+            "word": "00010",
+            "reverse": "01000",
+            "forwardNumerator": "0",
+            "reverseNumerator": "1",
+            "differenceNumerator": "-1",
+            "denominator": "128"
+          }
+        },
+        {
+          "rule": 122,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "00",
+            "01"
+          ]
+        },
+        {
+          "rule": 123,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 3,
+          "candidatesExamined": 7,
+          "basisWords": [
+            "",
+            "0",
+            "00"
+          ]
+        },
+        {
+          "rule": 124,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "01",
+            "010"
+          ]
+        },
+        {
+          "rule": 125,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 10,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "0",
+            "reverseNumerator": "1",
+            "differenceNumerator": "-1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 126,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 2,
+          "candidatesExamined": 5,
+          "basisWords": [
+            "",
+            "0"
+          ]
+        },
+        {
+          "rule": 127,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 3,
+          "candidatesExamined": 7,
+          "basisWords": [
+            "",
+            "01",
+            "0"
+          ]
+        },
+        {
+          "rule": 128,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 3,
+          "candidatesExamined": 7,
+          "basisWords": [
+            "",
+            "00",
+            "0"
+          ]
+        },
+        {
+          "rule": 129,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 2,
+          "candidatesExamined": 5,
+          "basisWords": [
+            "",
+            "0"
+          ]
+        },
+        {
+          "rule": 130,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 12,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "9",
+            "reverseNumerator": "8",
+            "differenceNumerator": "1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 131,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "00",
+            "000"
+          ]
+        },
+        {
+          "rule": 132,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 3,
+          "candidatesExamined": 7,
+          "basisWords": [
+            "",
+            "0",
+            "00"
+          ]
+        },
+        {
+          "rule": 133,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "01",
+            "00"
+          ]
+        },
+        {
+          "rule": 134,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 7,
+          "candidatesExamined": 14,
+          "witness": {
+            "word": "00010",
+            "reverse": "01000",
+            "forwardNumerator": "7",
+            "reverseNumerator": "8",
+            "differenceNumerator": "-1",
+            "denominator": "128"
+          }
+        },
+        {
+          "rule": 135,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "01",
+            "00"
+          ]
+        },
+        {
+          "rule": 136,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 3,
+          "candidatesExamined": 7,
+          "basisWords": [
+            "",
+            "00",
+            "0"
+          ]
+        },
+        {
+          "rule": 137,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "00",
+            "000"
+          ]
+        },
+        {
+          "rule": 138,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "00",
+            "01"
+          ]
+        },
+        {
+          "rule": 139,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 3,
+          "candidatesExamined": 7,
+          "basisWords": [
+            "",
+            "0",
+            "00"
+          ]
+        },
+        {
+          "rule": 140,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 5,
+          "candidatesExamined": 10,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "9",
+            "reverseNumerator": "8",
+            "differenceNumerator": "1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 141,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 12,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "7",
+            "reverseNumerator": "6",
+            "differenceNumerator": "1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 142,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 7,
+          "candidatesExamined": 14,
+          "witness": {
+            "word": "00010",
+            "reverse": "01000",
+            "forwardNumerator": "0",
+            "reverseNumerator": "2",
+            "differenceNumerator": "-2",
+            "denominator": "128"
+          }
+        },
+        {
+          "rule": 143,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 10,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "3",
+            "reverseNumerator": "2",
+            "differenceNumerator": "1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 144,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 12,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "8",
+            "reverseNumerator": "9",
+            "differenceNumerator": "-1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 145,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "00",
+            "000"
+          ]
+        },
+        {
+          "rule": 146,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "00",
+            "0",
+            "01"
+          ]
+        },
+        {
+          "rule": 147,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "00",
+            "000"
+          ]
+        },
+        {
+          "rule": 148,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 7,
+          "candidatesExamined": 14,
+          "witness": {
+            "word": "00010",
+            "reverse": "01000",
+            "forwardNumerator": "8",
+            "reverseNumerator": "7",
+            "differenceNumerator": "1",
+            "denominator": "128"
+          }
+        },
+        {
+          "rule": 149,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "00",
+            "01"
+          ]
+        },
+        {
+          "rule": 150,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 1,
+          "candidatesExamined": 3,
+          "basisWords": [
+            ""
+          ]
+        },
+        {
+          "rule": 151,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "01",
+            "010"
+          ]
+        },
+        {
+          "rule": 152,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 12,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "7",
+            "reverseNumerator": "8",
+            "differenceNumerator": "-1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 153,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 2,
+          "candidatesExamined": 5,
+          "basisWords": [
+            "",
+            "0"
+          ]
+        },
+        {
+          "rule": 154,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "00",
+            "0",
+            "01"
+          ]
+        },
+        {
+          "rule": 155,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 10,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "2",
+            "reverseNumerator": "1",
+            "differenceNumerator": "1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 156,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 7,
+          "candidatesExamined": 14,
+          "witness": {
+            "word": "000100",
+            "reverse": "001000",
+            "forwardNumerator": "1",
+            "reverseNumerator": "0",
+            "differenceNumerator": "1",
+            "denominator": "256"
+          }
+        },
+        {
+          "rule": 157,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "00",
+            "01"
+          ]
+        },
+        {
+          "rule": 158,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 7,
+          "candidatesExamined": 14,
+          "witness": {
+            "word": "00010",
+            "reverse": "01000",
+            "forwardNumerator": "0",
+            "reverseNumerator": "1",
+            "differenceNumerator": "-1",
+            "denominator": "128"
+          }
+        },
+        {
+          "rule": 159,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 10,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "2",
+            "reverseNumerator": "1",
+            "differenceNumerator": "1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 160,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "00",
+            "01"
+          ]
+        },
+        {
+          "rule": 161,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "00",
+            "0",
+            "01"
+          ]
+        },
+        {
+          "rule": 162,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 12,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "10",
+            "reverseNumerator": "9",
+            "differenceNumerator": "1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 163,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 12,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "6",
+            "reverseNumerator": "7",
+            "differenceNumerator": "-1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 164,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "00",
+            "000"
+          ]
+        },
+        {
+          "rule": 165,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 1,
+          "candidatesExamined": 3,
+          "basisWords": [
+            ""
+          ]
+        },
+        {
+          "rule": 166,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "00",
+            "01"
+          ]
+        },
+        {
+          "rule": 167,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 12,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "2",
+            "reverseNumerator": "3",
+            "differenceNumerator": "-1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 168,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "00",
+            "01"
+          ]
+        },
+        {
+          "rule": 169,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "00",
+            "0",
+            "01"
+          ]
+        },
+        {
+          "rule": 170,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "00",
+            "01"
+          ]
+        },
+        {
+          "rule": 171,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 10,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "2",
+            "reverseNumerator": "3",
+            "differenceNumerator": "-1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 172,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 7,
+          "candidatesExamined": 12,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "4",
+            "reverseNumerator": "3",
+            "differenceNumerator": "1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 173,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 12,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "3",
+            "reverseNumerator": "2",
+            "differenceNumerator": "1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 174,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "00",
+            "01"
+          ]
+        },
+        {
+          "rule": 175,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "00",
+            "01"
+          ]
+        },
+        {
+          "rule": 176,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 12,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "9",
+            "reverseNumerator": "10",
+            "differenceNumerator": "-1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 177,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 12,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "7",
+            "reverseNumerator": "6",
+            "differenceNumerator": "1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 178,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "00",
+            "000"
+          ]
+        },
+        {
+          "rule": 179,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 3,
+          "candidatesExamined": 7,
+          "basisWords": [
+            "",
+            "0",
+            "00"
+          ]
+        },
+        {
+          "rule": 180,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "01",
+            "00"
+          ]
+        },
+        {
+          "rule": 181,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 12,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "3",
+            "reverseNumerator": "2",
+            "differenceNumerator": "1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 182,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "01",
+            "00"
+          ]
+        },
+        {
+          "rule": 183,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 3,
+          "candidatesExamined": 7,
+          "basisWords": [
+            "",
+            "0",
+            "00"
+          ]
+        },
+        {
+          "rule": 184,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 5,
+          "candidatesExamined": 10,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "4",
+            "reverseNumerator": "6",
+            "differenceNumerator": "-2",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 185,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "00",
+            "01"
+          ]
+        },
+        {
+          "rule": 186,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 10,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "1",
+            "reverseNumerator": "2",
+            "differenceNumerator": "-1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 187,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 3,
+          "candidatesExamined": 7,
+          "basisWords": [
+            "",
+            "0",
+            "01"
+          ]
+        },
+        {
+          "rule": 188,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 10,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "1",
+            "reverseNumerator": "2",
+            "differenceNumerator": "-1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 189,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 2,
+          "candidatesExamined": 5,
+          "basisWords": [
+            "",
+            "0"
+          ]
+        },
+        {
+          "rule": 190,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 10,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "0",
+            "reverseNumerator": "1",
+            "differenceNumerator": "-1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 191,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 3,
+          "candidatesExamined": 7,
+          "basisWords": [
+            "",
+            "0",
+            "01"
+          ]
+        },
+        {
+          "rule": 192,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 3,
+          "candidatesExamined": 7,
+          "basisWords": [
+            "",
+            "0",
+            "00"
+          ]
+        },
+        {
+          "rule": 193,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "00",
+            "000"
+          ]
+        },
+        {
+          "rule": 194,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 12,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "8",
+            "reverseNumerator": "7",
+            "differenceNumerator": "1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 195,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 2,
+          "candidatesExamined": 5,
+          "basisWords": [
+            "",
+            "0"
+          ]
+        },
+        {
+          "rule": 196,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 5,
+          "candidatesExamined": 10,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "8",
+            "reverseNumerator": "9",
+            "differenceNumerator": "-1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 197,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 12,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "6",
+            "reverseNumerator": "7",
+            "differenceNumerator": "-1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 198,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 7,
+          "candidatesExamined": 14,
+          "witness": {
+            "word": "000100",
+            "reverse": "001000",
+            "forwardNumerator": "0",
+            "reverseNumerator": "1",
+            "differenceNumerator": "-1",
+            "denominator": "256"
+          }
+        },
+        {
+          "rule": 199,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "00",
+            "01"
+          ]
+        },
+        {
+          "rule": 200,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 3,
+          "candidatesExamined": 7,
+          "basisWords": [
+            "",
+            "0",
+            "00"
+          ]
+        },
+        {
+          "rule": 201,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "00",
+            "000"
+          ]
+        },
+        {
+          "rule": 202,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 7,
+          "candidatesExamined": 12,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "3",
+            "reverseNumerator": "4",
+            "differenceNumerator": "-1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 203,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 10,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "1",
+            "reverseNumerator": "2",
+            "differenceNumerator": "-1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 204,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 2,
+          "candidatesExamined": 5,
+          "basisWords": [
+            "",
+            "0"
+          ]
+        },
+        {
+          "rule": 205,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 3,
+          "candidatesExamined": 7,
+          "basisWords": [
+            "",
+            "0",
+            "00"
+          ]
+        },
+        {
+          "rule": 206,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 5,
+          "candidatesExamined": 10,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "0",
+            "reverseNumerator": "1",
+            "differenceNumerator": "-1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 207,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 3,
+          "candidatesExamined": 7,
+          "basisWords": [
+            "",
+            "0",
+            "01"
+          ]
+        },
+        {
+          "rule": 208,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "00",
+            "01"
+          ]
+        },
+        {
+          "rule": 209,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 3,
+          "candidatesExamined": 7,
+          "basisWords": [
+            "",
+            "0",
+            "00"
+          ]
+        },
+        {
+          "rule": 210,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "01",
+            "0",
+            "00"
+          ]
+        },
+        {
+          "rule": 211,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 10,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "1",
+            "reverseNumerator": "2",
+            "differenceNumerator": "-1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 212,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 7,
+          "candidatesExamined": 14,
+          "witness": {
+            "word": "00010",
+            "reverse": "01000",
+            "forwardNumerator": "2",
+            "reverseNumerator": "0",
+            "differenceNumerator": "2",
+            "denominator": "128"
+          }
+        },
+        {
+          "rule": 213,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 10,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "2",
+            "reverseNumerator": "3",
+            "differenceNumerator": "-1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 214,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 7,
+          "candidatesExamined": 14,
+          "witness": {
+            "word": "00010",
+            "reverse": "01000",
+            "forwardNumerator": "1",
+            "reverseNumerator": "0",
+            "differenceNumerator": "1",
+            "denominator": "128"
+          }
+        },
+        {
+          "rule": 215,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 10,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "1",
+            "reverseNumerator": "2",
+            "differenceNumerator": "-1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 216,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 7,
+          "candidatesExamined": 12,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "4",
+            "reverseNumerator": "3",
+            "differenceNumerator": "1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 217,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 10,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "2",
+            "reverseNumerator": "1",
+            "differenceNumerator": "1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 218,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "010",
+            "01",
+            "0"
+          ]
+        },
+        {
+          "rule": 219,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 2,
+          "candidatesExamined": 5,
+          "basisWords": [
+            "",
+            "0"
+          ]
+        },
+        {
+          "rule": 220,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 5,
+          "candidatesExamined": 10,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "1",
+            "reverseNumerator": "0",
+            "differenceNumerator": "1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 221,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 3,
+          "candidatesExamined": 7,
+          "basisWords": [
+            "",
+            "0",
+            "01"
+          ]
+        },
+        {
+          "rule": 222,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 3,
+          "candidatesExamined": 7,
+          "basisWords": [
+            "",
+            "00",
+            "0"
+          ]
+        },
+        {
+          "rule": 223,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 3,
+          "candidatesExamined": 7,
+          "basisWords": [
+            "",
+            "0",
+            "01"
+          ]
+        },
+        {
+          "rule": 224,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "00",
+            "01"
+          ]
+        },
+        {
+          "rule": 225,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "00",
+            "0",
+            "01"
+          ]
+        },
+        {
+          "rule": 226,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 5,
+          "candidatesExamined": 10,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "6",
+            "reverseNumerator": "4",
+            "differenceNumerator": "2",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 227,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "00",
+            "01"
+          ]
+        },
+        {
+          "rule": 228,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 7,
+          "candidatesExamined": 12,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "3",
+            "reverseNumerator": "4",
+            "differenceNumerator": "-1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 229,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 12,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "2",
+            "reverseNumerator": "3",
+            "differenceNumerator": "-1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 230,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 10,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "2",
+            "reverseNumerator": "1",
+            "differenceNumerator": "1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 231,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 2,
+          "candidatesExamined": 5,
+          "basisWords": [
+            "",
+            "0"
+          ]
+        },
+        {
+          "rule": 232,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "00",
+            "000"
+          ]
+        },
+        {
+          "rule": 233,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "010",
+            "01",
+            "0"
+          ]
+        },
+        {
+          "rule": 234,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "00",
+            "01"
+          ]
+        },
+        {
+          "rule": 235,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 10,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "1",
+            "reverseNumerator": "2",
+            "differenceNumerator": "-1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 236,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 3,
+          "candidatesExamined": 7,
+          "basisWords": [
+            "",
+            "0",
+            "00"
+          ]
+        },
+        {
+          "rule": 237,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 3,
+          "candidatesExamined": 7,
+          "basisWords": [
+            "",
+            "00",
+            "0"
+          ]
+        },
+        {
+          "rule": 238,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 3,
+          "candidatesExamined": 7,
+          "basisWords": [
+            "",
+            "0",
+            "01"
+          ]
+        },
+        {
+          "rule": 239,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 3,
+          "candidatesExamined": 7,
+          "basisWords": [
+            "",
+            "0",
+            "01"
+          ]
+        },
+        {
+          "rule": 240,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "00",
+            "01"
+          ]
+        },
+        {
+          "rule": 241,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 10,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "3",
+            "reverseNumerator": "2",
+            "differenceNumerator": "1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 242,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 10,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "2",
+            "reverseNumerator": "1",
+            "differenceNumerator": "1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 243,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 3,
+          "candidatesExamined": 7,
+          "basisWords": [
+            "",
+            "0",
+            "01"
+          ]
+        },
+        {
+          "rule": 244,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "01",
+            "00"
+          ]
+        },
+        {
+          "rule": 245,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "01",
+            "00"
+          ]
+        },
+        {
+          "rule": 246,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 10,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "1",
+            "reverseNumerator": "0",
+            "differenceNumerator": "1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 247,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 3,
+          "candidatesExamined": 7,
+          "basisWords": [
+            "",
+            "01",
+            "0"
+          ]
+        },
+        {
+          "rule": 248,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "01",
+            "0",
+            "00"
+          ]
+        },
+        {
+          "rule": 249,
+          "status": "witness",
+          "dimension": 8,
+          "rank": 6,
+          "candidatesExamined": 10,
+          "witness": {
+            "word": "0010",
+            "reverse": "0100",
+            "forwardNumerator": "2",
+            "reverseNumerator": "1",
+            "differenceNumerator": "1",
+            "denominator": "64"
+          }
+        },
+        {
+          "rule": 250,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 4,
+          "candidatesExamined": 9,
+          "basisWords": [
+            "",
+            "0",
+            "00",
+            "01"
+          ]
+        },
+        {
+          "rule": 251,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 3,
+          "candidatesExamined": 7,
+          "basisWords": [
+            "",
+            "0",
+            "01"
+          ]
+        },
+        {
+          "rule": 252,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 3,
+          "candidatesExamined": 7,
+          "basisWords": [
+            "",
+            "0",
+            "01"
+          ]
+        },
+        {
+          "rule": 253,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 3,
+          "candidatesExamined": 7,
+          "basisWords": [
+            "",
+            "0",
+            "01"
+          ]
+        },
+        {
+          "rule": 254,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 3,
+          "candidatesExamined": 7,
+          "basisWords": [
+            "",
+            "0",
+            "01"
+          ]
+        },
+        {
+          "rule": 255,
+          "status": "certified",
+          "dimension": 8,
+          "rank": 1,
+          "candidatesExamined": 3,
+          "basisWords": [
+            ""
+          ]
+        }
+      ]
+    }
+  },
+  "rings": {
+    "smallRingCoreCrossCheck": {
+      "labelsChecked": 504,
+      "states": "3..8",
+      "wordsPerLabeling": "all words length 1..5",
+      "maxAbsoluteProbabilityError": 2.220446049250313e-16
+    },
+    "exactDefaultAndLongWitnessCases": [
+      {
+        "name": "default-chiral",
+        "labels": "001011",
+        "expectedFirstPositiveLength": 4,
+        "status": "witness",
+        "dimension": 12,
+        "rank": 9,
+        "candidatesExamined": 12,
+        "witness": {
+          "word": "0010",
+          "reverse": "0100",
+          "forwardNumerator": "85500",
+          "reverseNumerator": "44060",
+          "differenceNumerator": "41440",
+          "denominator": "960000"
+        }
+      },
+      {
+        "name": "mirror-symmetric",
+        "labels": "000111",
+        "expectedFirstPositiveLength": null,
+        "status": "certified",
+        "dimension": 12,
+        "rank": 6,
+        "candidatesExamined": 13,
+        "basisWords": [
+          "",
+          "0",
+          "00",
+          "01",
+          "000",
+          "001"
+        ]
+      },
+      {
+        "name": "delayed-10-state",
+        "labels": "0001100111",
+        "expectedFirstPositiveLength": 6,
+        "status": "witness",
+        "dimension": 20,
+        "rank": 17,
+        "candidatesExamined": 28,
+        "witness": {
+          "word": "000110",
+          "reverse": "011000",
+          "forwardNumerator": "14561500",
+          "reverseNumerator": "7198140",
+          "differenceNumerator": "7363360",
+          "denominator": "640000000"
+        }
+      },
+      {
+        "name": "delayed-12-state",
+        "labels": "000110011011",
+        "expectedFirstPositiveLength": 7,
+        "status": "witness",
+        "dimension": 24,
+        "rank": 21,
+        "candidatesExamined": 36,
+        "witness": {
+          "word": "0001100",
+          "reverse": "0011000",
+          "forwardNumerator": "222045180",
+          "reverseNumerator": "125821500",
+          "differenceNumerator": "96223680",
+          "denominator": "15360000000"
+        }
+      },
+      {
+        "name": "24-state-extremal",
+        "labels": "000110001101100011011011",
+        "expectedFirstPositiveLength": 14,
+        "status": "witness",
+        "dimension": 48,
+        "rank": 43,
+        "candidatesExamined": 84,
+        "witness": {
+          "word": "00110001101100",
+          "reverse": "00110110001100",
+          "forwardNumerator": "10010948217261060",
+          "reverseNumerator": "3953470499478500",
+          "differenceNumerator": "6057477717782560",
+          "denominator": "39321600000000000000"
+        }
+      },
+      {
+        "name": "30-state-extremal",
+        "labels": "000000001111111000000011111111",
+        "expectedFirstPositiveLength": 16,
+        "status": "witness",
+        "dimension": 60,
+        "rank": 57,
+        "candidatesExamined": 108,
+        "witness": {
+          "word": "0000000011111110",
+          "reverse": "0111111100000000",
+          "forwardNumerator": "17624313986842463900",
+          "reverseNumerator": "16600596736912211260",
+          "differenceNumerator": "1023717249930252640",
+          "denominator": "19660800000000000000000"
+        }
+      }
+    ],
+    "exactRationalNoiseCases": [
+      {
+        "name": "default-20-percent-noise",
+        "labels": "001011",
+        "noise": "1/5",
+        "expectedFirstPositiveLength": 4,
+        "status": "witness",
+        "dimension": 12,
+        "rank": 10,
+        "candidatesExamined": 12,
+        "witness": {
+          "word": "0010",
+          "reverse": "0100",
+          "forwardNumerator": "42338940",
+          "reverseNumerator": "36744540",
+          "differenceNumerator": "5594400",
+          "denominator": "600000000"
+        }
+      },
+      {
+        "name": "delayed-10-20-percent-noise",
+        "labels": "0001100111",
+        "noise": "1/5",
+        "expectedFirstPositiveLength": 6,
+        "status": "witness",
+        "dimension": 20,
+        "rank": 18,
+        "candidatesExamined": 28,
+        "witness": {
+          "word": "000010",
+          "reverse": "010000",
+          "forwardNumerator": "167997987640",
+          "reverseNumerator": "164021773240",
+          "differenceNumerator": "3976214400",
+          "denominator": "10000000000000"
+        }
+      },
+      {
+        "name": "delayed-12-20-percent-noise",
+        "labels": "000110011011",
+        "noise": "1/5",
+        "expectedFirstPositiveLength": 7,
+        "status": "witness",
+        "dimension": 24,
+        "rank": 21,
+        "candidatesExamined": 38,
+        "witness": {
+          "word": "0000100",
+          "reverse": "0010000",
+          "forwardNumerator": "9667218873120",
+          "reverseNumerator": "9459375724320",
+          "differenceNumerator": "207843148800",
+          "denominator": "1200000000000000"
+        }
+      },
+      {
+        "name": "default-randomized-signal",
+        "labels": "001011",
+        "noise": "1/2",
+        "expectedFirstPositiveLength": null,
+        "status": "certified",
+        "dimension": 12,
+        "rank": 1,
+        "candidatesExamined": 3,
+        "basisWords": [
+          ""
+        ]
+      }
+    ]
+  }
+}

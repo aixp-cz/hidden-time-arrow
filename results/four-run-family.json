@@ -1,0 +1,105 @@
+{
+  "method": "Exact cyclic-factor counts plus BigInt single-word path weights; direct API analysis by root",
+  "parameters": {
+    "labels": "0^(b+1) 1^b 0^b 1^(b+1)",
+    "bFrom": 1,
+    "bThrough": 12,
+    "transitionWeights": [
+      13,
+      5,
+      2
+    ],
+    "transitionDenominator": 20
+  },
+  "claim": {
+    "firstAsymmetricLength": "2b+2",
+    "proof": "docs/MATHEMATICS.md — A more economical four-run construction",
+    "globalOptimalityClaimed": false
+  },
+  "records": [
+    {
+      "b": 1,
+      "n": 6,
+      "onset": 4,
+      "predicted": 4,
+      "exactDifferenceMatches": true
+    },
+    {
+      "b": 2,
+      "n": 10,
+      "onset": 6,
+      "predicted": 6,
+      "exactDifferenceMatches": true
+    },
+    {
+      "b": 3,
+      "n": 14,
+      "onset": 8,
+      "predicted": 8,
+      "exactDifferenceMatches": true
+    },
+    {
+      "b": 4,
+      "n": 18,
+      "onset": 10,
+      "predicted": 10,
+      "exactDifferenceMatches": true
+    },
+    {
+      "b": 5,
+      "n": 22,
+      "onset": 12,
+      "predicted": 12,
+      "exactDifferenceMatches": true
+    },
+    {
+      "b": 6,
+      "n": 26,
+      "onset": 14,
+      "predicted": 14,
+      "exactDifferenceMatches": true
+    },
+    {
+      "b": 7,
+      "n": 30,
+      "onset": 16,
+      "predicted": 16,
+      "exactDifferenceMatches": true
+    },
+    {
+      "b": 8,
+      "n": 34,
+      "onset": 18,
+      "predicted": 18,
+      "exactDifferenceMatches": true
+    },
+    {
+      "b": 9,
+      "n": 38,
+      "onset": 20,
+      "predicted": 20,
+      "exactDifferenceMatches": true
+    },
+    {
+      "b": 10,
+      "n": 42,
+      "onset": 22,
+      "predicted": 22,
+      "exactDifferenceMatches": true
+    },
+    {
+      "b": 11,
+      "n": 46,
+      "onset": 24,
+      "predicted": 24,
+      "exactDifferenceMatches": true
+    },
+    {
+      "b": 12,
+      "n": 50,
+      "onset": 26,
+      "predicted": 26,
+      "exactDifferenceMatches": true
+    }
+  ]
+}

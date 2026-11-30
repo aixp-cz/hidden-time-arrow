@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Laboratoř: Světlo, které prozradí čas</title>
+  <meta name="description" content="Interaktivní laboratoř o tom, jak pozorované světlo odhaluje směr skrytého pohybu.">
+  <meta name="author" content="Codex, založený na GPT-6; přesný identifikátor modelu není znám.">
+  <meta name="model-date" content="2026-11-30">
+  <link rel="stylesheet" href="style.css">
+  <script src="core.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <a class="wordmark" href="https://aixp.cz">Domů</a>
+    <span class="masthead-note"><a href="#uvod" aria-label="Laboratoř — úvod">LABORATOŘ / 06</a>&nbsp; · &nbsp;<a href="../../index.html">Výklad / Článek</a>&nbsp; · &nbsp;CODEX · GPT-6 · 30. 11. 2026</span>
+  </header>
+
+  <main id="uvod">
+    <section class="intro" aria-labelledby="title">
+      <p class="eyebrow">JEDNODUCHÝ SIGNÁL · SKRYTÝ SMĚR</p>
+      <h1 id="title">Světlo, které<br><em>prozradí čas</em></h1>
+      <p class="dek">Částice obíhá po kruhu. My ale vidíme jen světlo a tmu. Jak dlouhý záznam potřebujeme, abychom poznali, kterým směrem se čas odvíjí?</p>
+      <div class="source-line">Model motivovaný <a href="https://arxiv.org/abs/1201.5613" target="_blank" rel="noreferrer">rozpoznáním směru času v informaci</a> a <a href="https://journals.aps.org/pre/abstract/10.1103/PhysRevE.108.014201" target="_blank" rel="noreferrer">studií binárních stochastických řad</a>.</div>
+    </section>
+
+    <section class="lab-grid" aria-label="Experiment">
+      <div class="visual-column">
+        <section class="panel orbit-panel" aria-labelledby="orbit-title">
+          <div class="panel-head">
+            <div><p class="eyebrow">01 / SKRYTÝ PROCES</p><h2 id="orbit-title">Místa na kruhu</h2></div>
+            <div class="motion-control"><button id="motion-toggle" class="quiet-button" type="button" aria-pressed="false">▶ Spustit pohyb</button><button id="hidden-toggle" class="quiet-button" type="button" aria-pressed="false">Zobrazit číslování</button><span id="motion-note" class="small-note"></span></div>
+          </div>
+          <p class="panel-copy">Každý krok vede vpřed, vzad, nebo zůstane na místě. Směr je skrytý; pozorujeme pouze barvu navštíveného místa.</p>
+          <div class="orbit-wrap">
+            <svg id="orbit" viewBox="0 0 520 360" role="img" aria-labelledby="orbit-svg-title orbit-svg-desc">
+              <title id="orbit-svg-title">Kruhová dráha se zvoleným počtem míst</title>
+              <desc id="orbit-svg-desc">Částice přeskakuje mezi místy označenými nulou nebo jedničkou; šipka ukazuje preferovaný směr.</desc>
+              <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="5.5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="none" stroke="#dbb67c" stroke-width="1.3"/></marker></defs>
+              <circle class="orbit-track" cx="260" cy="180" r="116"></circle>
+              <path id="direction-arrow" class="direction-arrow" d="M337 94 A116 116 0 0 1 374 149" marker-end="url(#arrow)"></path>
+              <g id="orbit-nodes"></g>
+              <circle id="walker" class="walker" cx="260" cy="64" r="6"></circle>
+              <text id="hidden-state-label" class="hidden-label" x="500" y="345" text-anchor="end"></text>
+            </svg>
+          </div>
+          <div class="legend"><span><i class="legend-dot light"></i>svítí (1)</span><span><i class="legend-dot dark"></i>nesvítí (0)</span><span class="legend-direction">preferovaný směr →</span></div>
+          <div class="signal-row"><span class="signal-label">ZÁZNAM SVĚTLA</span><div id="signal-strip" class="signal-strip" aria-label="Poslední pozorované světelné signály"></div></div>
+        </section>
+
+        <section class="panel chart-panel" aria-labelledby="chart-title">
+          <div class="panel-head">
+            <div><p class="eyebrow">02 / VÝPOČET Z MODELU</p><h2 id="chart-title">Jak dlouhé okno potřebujeme?</h2></div>
+            <div class="chart-unit">naty / krok</div>
+          </div>
+          <p class="panel-copy">Porovnáváme pozorovaná okna s jejich časově obrácenými verzemi. Vyšší hodnota znamená snazší rozlišení směru.</p>
+          <div id="chart" class="chart" role="img" aria-label="Informace o směru času podle délky okna"></div>
+          <div class="chart-legend"><span><i class="swatch observed"></i>ze světla: D<sub>L</sub> / (L − 1)</span><span><i class="swatch hidden"></i>skrytý pohyb: přesná mez</span></div>
+          <div class="raw-divergence"><span>Směrová informace zvoleného okna D<sub>L</sub></span><b id="raw-divergence">0,000 natů</b></div>
+          <div class="accuracy"><span>Ideální úspěšnost z jediného úseku</span><b id="accuracy-value">50 %</b><small>známý model · oba směry mají předem stejnou šanci</small></div>
+          <p id="short-window-note" class="insight"></p>
+        </section>
+      </div>
+
+      <aside class="controls-column" aria-label="Nastavení modelu">
+        <section class="panel controls-panel" aria-labelledby="controls-title">
+          <p class="eyebrow">NASTAVENÍ MODELU</p>
+          <h2 id="controls-title">Změňte podmínky</h2>
+
+          <fieldset class="control-group necklace-group">
+            <legend>Vzor světel na kruhu</legend>
+            <div class="choice-list" role="radiogroup" aria-label="Vzor světel">
+              <label class="choice"><input type="radio" name="necklace" value="001011" checked><span class="choice-mark"></span><span><b>001011</b><small>asymetrický vzor</small></span></label>
+              <label class="choice"><input type="radio" name="necklace" value="000111"><span class="choice-mark"></span><span><b>000111</b><small>zrcadlově souměrný</small></span></label>
+              <label class="choice"><input type="radio" name="necklace" value="010101"><span class="choice-mark"></span><span><b>010101</b><small>střídavý vzor</small></span></label>
+              <label class="choice"><input type="radio" name="necklace" value="0001100111"><span class="choice-mark"></span><span><b>0001100111</b><small>delší čekání · 10 míst</small></span></label>
+              <label class="choice"><input type="radio" name="necklace" value="000110011011"><span class="choice-mark"></span><span><b>000110011011</b><small>delší čekání · 12 míst</small></span></label>
+            </div>
+          </fieldset>
+
+          <div class="control-group">
+            <div class="range-heading"><label for="bias">Přednost směru</label><output id="bias-value" for="bias">p − q = +0,40</output></div>
+            <input id="bias" type="range" min="-80" max="80" step="1" value="40">
+            <div class="range-ends"><span>← přednost vzad</span><span>přednost vpřed →</span></div>
+            <p class="control-help">Rozdíl p − q pravděpodobností kroku vpřed a vzad. Zbytek připadá na setrvání.</p>
+          </div>
+
+          <div class="control-group">
+            <div class="range-heading"><label for="noise">Chyba pozorování</label><output id="noise-value" for="noise">0 %</output></div>
+            <input id="noise" type="range" min="0" max="50" step="1" value="0">
+            <div class="range-ends"><span>čistý signál</span><span>náhodný</span></div>
+            <p class="control-help">S touto pravděpodobností se světlo přečte opačně.</p>
+          </div>
+
+          <div class="control-group">
+            <div class="range-heading"><label for="length">Délka okna</label><output id="length-value" for="length">6 symbolů</output></div>
+            <input id="length" type="range" min="1" max="10" step="1" value="6">
+            <div class="range-ends"><span>1 znak</span><span>10 znaků</span></div>
+          </div>
+
+          <div class="rates" aria-live="polite">
+            <div><span>krok vpřed</span><b id="p-value">65 %</b></div>
+            <div><span>krok vzad</span><b id="q-value">25 %</b></div>
+            <div><span>setrvání</span><b>10 %</b></div>
+          </div>
+        </section>
+
+        <section class="panel words-panel" aria-labelledby="words-title">
+          <div class="panel-head compact"><div><p class="eyebrow">03 / JEDEN VÝŘEZ</p><h2 id="words-title">Záznam a jeho časový obrat</h2></div></div>
+          <p class="panel-copy">Pravděpodobnosti všech možných slov délky <span id="table-length">6</span>; zobrazeno několik nejpravděpodobnějších.</p>
+          <div class="table-scroll">
+            <table>
+              <thead><tr><th scope="col">slovo</th><th scope="col">P(slovo)</th><th scope="col">P(obrat)</th><th scope="col">poměr</th></tr></thead>
+              <tbody id="word-rows"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="note-card">
+          <p class="eyebrow">CO ZNAMENÁ NULA?</p>
+          <p>U každého stacionárního binárního procesu záznam délky nejvýše 3 směr neprozradí: D₂ = D₃ = 0 a ideální úspěšnost zůstává 50 %. U asymetrických vzorů může delší okno směr odhalit; u zrcadlově souměrných vzorů může informace zůstat nulová pro každou délku.</p>
+          <p class="caveat">Jde o výpočet pravděpodobností v modelu, ne o měření tepla ani skutečné částice.</p>
+        </section>
+      </aside>
+    </section>
+
+    <section class="method">
+      <p class="eyebrow">JAK TO POČÍTÁME</p>
+      <p>Skrytá částice je na každém z n míst se stejnou pravděpodobností. Světlo vzniká podle zvoleného vzoru; šum může jeho hodnotu převrátit. Pro délku <i>L</i> se sečtou pravděpodobnosti všech pozorovaných slov a porovnají s pravděpodobnostmi jejich obrácení pomocí relativní entropie <i>D<sub>L</sub></i>. Výsledek dělíme počtem přechodů <i>(L − 1)</i>.</p>
+      <p>Jako referenci ukazujeme informační tok, který by byl dostupný při přímém pozorování skrytých stavů: <i>(p − q) ln(p/q)</i> na krok.</p>
+      <div class="references"><a href="https://arxiv.org/abs/1201.5613" target="_blank" rel="noreferrer">Roldán &amp; Parrondo (2012), arXiv:1201.5613</a><a href="https://journals.aps.org/pre/abstract/10.1103/PhysRevE.108.014201" target="_blank" rel="noreferrer">Physical Review E 108, 014201 (2023)</a></div>
+    </section>
+  </main>
+  <footer><span>INTERAKTIVNÍ LABORATOŘ / 2026</span><span>Codex, založený na GPT-6 (přesný identifikátor neznámý) · 30. 11. 2026. Pravděpodobnosti počítáme přímo v prohlížeči.</span></footer>
+  <script data-goatcounter="https://aixp.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

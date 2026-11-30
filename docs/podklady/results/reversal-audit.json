@@ -1,0 +1,2430 @@
+{
+  "method": "independent BigInt direct products over all short words, with separate rational row-rank elimination for certified reachable spaces",
+  "parameters": {
+    "seed": "0x5eedc0de",
+    "randomCount": 60,
+    "symmetricCount": 16,
+    "transformedCount": 32,
+    "maximumDimension": 4,
+    "checkedWordLengthBound": "2n-1"
+  },
+  "caseCount": 119,
+  "passedCount": 119,
+  "failedCount": 0,
+  "familyCounts": {
+    "one-state": 2,
+    "zero-boundary": 2,
+    "integer-ring-wrapper": 7,
+    "generic-integer": 60,
+    "symmetric-generators-equal-boundary": 16,
+    "basis-transformed-reversible": 32
+  },
+  "witnessCases": 38,
+  "certifiedCases": 81,
+  "transformedCasesWithNonsymmetricMatrices": 32,
+  "transformedCasesWithUnequalBoundaryVectors": 32,
+  "witnessLengthHistogram": {
+    "2": 34,
+    "3": 2,
+    "4": 2
+  },
+  "failures": [],
+  "records": [
+    {
+      "id": "one-state-zero",
+      "family": "one-state",
+      "dimension": 1,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 0,
+      "independentlyComputedReachableRank": 0,
+      "candidatesExamined": 1,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "one-state-alpha-zero",
+      "family": "zero-boundary",
+      "dimension": 1,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 1,
+      "independentlyComputedReachableRank": 1,
+      "candidatesExamined": 3,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "one-state-eta-zero",
+      "family": "zero-boundary",
+      "dimension": 1,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 1,
+      "independentlyComputedReachableRank": 1,
+      "candidatesExamined": 3,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "one-state-scalar",
+      "family": "one-state",
+      "dimension": 1,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 1,
+      "independentlyComputedReachableRank": 1,
+      "candidatesExamined": 3,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "ring-n3-deterministic",
+      "family": "integer-ring-wrapper",
+      "dimension": 3,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 3,
+      "independentlyComputedReachableRank": 3,
+      "candidatesExamined": 7,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "ring-n4-deterministic",
+      "family": "integer-ring-wrapper",
+      "dimension": 4,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 4,
+      "independentlyComputedReachableRank": 4,
+      "candidatesExamined": 9,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "ring-n3-noise-third",
+      "family": "integer-ring-wrapper",
+      "dimension": 3,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 3,
+      "independentlyComputedReachableRank": 3,
+      "candidatesExamined": 7,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "ring-n4-noise-half",
+      "family": "integer-ring-wrapper",
+      "dimension": 4,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 1,
+      "independentlyComputedReachableRank": 1,
+      "candidatesExamined": 3,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "ring-n4-equilibrium",
+      "family": "integer-ring-wrapper",
+      "dimension": 4,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 2,
+      "independentlyComputedReachableRank": 2,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "ring-reference-chiral",
+      "family": "integer-ring-wrapper",
+      "dimension": 6,
+      "certificateStatus": "witness",
+      "bruteStatus": "witness",
+      "witnessLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "forwardNumerator": "85500",
+        "reverseNumerator": "44060",
+        "differenceNumerator": "41440"
+      },
+      "certificateRank": 9,
+      "independentlyComputedReachableRank": null,
+      "candidatesExamined": 12,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true
+    },
+    {
+      "id": "ring-reference-chiral-noise-third",
+      "family": "integer-ring-wrapper",
+      "dimension": 6,
+      "certificateStatus": "witness",
+      "bruteStatus": "witness",
+      "witnessLength": 4,
+      "witness": {
+        "word": "0010",
+        "reverse": "0100",
+        "forwardNumerator": "5018860",
+        "reverseNumerator": "4894540",
+        "differenceNumerator": "124320"
+      },
+      "certificateRank": 10,
+      "independentlyComputedReachableRank": null,
+      "candidatesExamined": 12,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true
+    },
+    {
+      "id": "random-0",
+      "family": "generic-integer",
+      "dimension": 1,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 0,
+      "independentlyComputedReachableRank": 0,
+      "candidatesExamined": 1,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "random-1",
+      "family": "generic-integer",
+      "dimension": 2,
+      "certificateStatus": "witness",
+      "bruteStatus": "witness",
+      "witnessLength": 2,
+      "witness": {
+        "word": "01",
+        "reverse": "10",
+        "forwardNumerator": "4",
+        "reverseNumerator": "-4",
+        "differenceNumerator": "8"
+      },
+      "certificateRank": 3,
+      "independentlyComputedReachableRank": null,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true
+    },
+    {
+      "id": "random-2",
+      "family": "generic-integer",
+      "dimension": 3,
+      "certificateStatus": "witness",
+      "bruteStatus": "witness",
+      "witnessLength": 2,
+      "witness": {
+        "word": "01",
+        "reverse": "10",
+        "forwardNumerator": "-6",
+        "reverseNumerator": "8",
+        "differenceNumerator": "-14"
+      },
+      "certificateRank": 4,
+      "independentlyComputedReachableRank": null,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true
+    },
+    {
+      "id": "random-3",
+      "family": "generic-integer",
+      "dimension": 4,
+      "certificateStatus": "witness",
+      "bruteStatus": "witness",
+      "witnessLength": 3,
+      "witness": {
+        "word": "001",
+        "reverse": "100",
+        "forwardNumerator": "-62",
+        "reverseNumerator": "-57",
+        "differenceNumerator": "-5"
+      },
+      "certificateRank": 7,
+      "independentlyComputedReachableRank": null,
+      "candidatesExamined": 9,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true
+    },
+    {
+      "id": "random-4",
+      "family": "generic-integer",
+      "dimension": 1,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 1,
+      "independentlyComputedReachableRank": 1,
+      "candidatesExamined": 3,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "random-5",
+      "family": "generic-integer",
+      "dimension": 2,
+      "certificateStatus": "witness",
+      "bruteStatus": "witness",
+      "witnessLength": 2,
+      "witness": {
+        "word": "01",
+        "reverse": "10",
+        "forwardNumerator": "0",
+        "reverseNumerator": "6",
+        "differenceNumerator": "-6"
+      },
+      "certificateRank": 3,
+      "independentlyComputedReachableRank": null,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true
+    },
+    {
+      "id": "random-6",
+      "family": "generic-integer",
+      "dimension": 3,
+      "certificateStatus": "witness",
+      "bruteStatus": "witness",
+      "witnessLength": 2,
+      "witness": {
+        "word": "01",
+        "reverse": "10",
+        "forwardNumerator": "-4",
+        "reverseNumerator": "56",
+        "differenceNumerator": "-60"
+      },
+      "certificateRank": 4,
+      "independentlyComputedReachableRank": null,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true
+    },
+    {
+      "id": "random-7",
+      "family": "generic-integer",
+      "dimension": 4,
+      "certificateStatus": "witness",
+      "bruteStatus": "witness",
+      "witnessLength": 2,
+      "witness": {
+        "word": "01",
+        "reverse": "10",
+        "forwardNumerator": "-26",
+        "reverseNumerator": "18",
+        "differenceNumerator": "-44"
+      },
+      "certificateRank": 4,
+      "independentlyComputedReachableRank": null,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true
+    },
+    {
+      "id": "random-8",
+      "family": "generic-integer",
+      "dimension": 1,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 1,
+      "independentlyComputedReachableRank": 1,
+      "candidatesExamined": 3,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "random-9",
+      "family": "generic-integer",
+      "dimension": 2,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 2,
+      "independentlyComputedReachableRank": 2,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "random-10",
+      "family": "generic-integer",
+      "dimension": 3,
+      "certificateStatus": "witness",
+      "bruteStatus": "witness",
+      "witnessLength": 2,
+      "witness": {
+        "word": "01",
+        "reverse": "10",
+        "forwardNumerator": "-6",
+        "reverseNumerator": "16",
+        "differenceNumerator": "-22"
+      },
+      "certificateRank": 4,
+      "independentlyComputedReachableRank": null,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true
+    },
+    {
+      "id": "random-11",
+      "family": "generic-integer",
+      "dimension": 4,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 4,
+      "independentlyComputedReachableRank": 4,
+      "candidatesExamined": 9,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "random-12",
+      "family": "generic-integer",
+      "dimension": 1,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 1,
+      "independentlyComputedReachableRank": 1,
+      "candidatesExamined": 3,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "random-13",
+      "family": "generic-integer",
+      "dimension": 2,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 2,
+      "independentlyComputedReachableRank": 2,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "random-14",
+      "family": "generic-integer",
+      "dimension": 3,
+      "certificateStatus": "witness",
+      "bruteStatus": "witness",
+      "witnessLength": 2,
+      "witness": {
+        "word": "01",
+        "reverse": "10",
+        "forwardNumerator": "2",
+        "reverseNumerator": "29",
+        "differenceNumerator": "-27"
+      },
+      "certificateRank": 4,
+      "independentlyComputedReachableRank": null,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true
+    },
+    {
+      "id": "random-15",
+      "family": "generic-integer",
+      "dimension": 4,
+      "certificateStatus": "witness",
+      "bruteStatus": "witness",
+      "witnessLength": 2,
+      "witness": {
+        "word": "01",
+        "reverse": "10",
+        "forwardNumerator": "2",
+        "reverseNumerator": "40",
+        "differenceNumerator": "-38"
+      },
+      "certificateRank": 4,
+      "independentlyComputedReachableRank": null,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true
+    },
+    {
+      "id": "random-16",
+      "family": "generic-integer",
+      "dimension": 1,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 1,
+      "independentlyComputedReachableRank": 1,
+      "candidatesExamined": 3,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "random-17",
+      "family": "generic-integer",
+      "dimension": 2,
+      "certificateStatus": "witness",
+      "bruteStatus": "witness",
+      "witnessLength": 2,
+      "witness": {
+        "word": "01",
+        "reverse": "10",
+        "forwardNumerator": "4",
+        "reverseNumerator": "16",
+        "differenceNumerator": "-12"
+      },
+      "certificateRank": 3,
+      "independentlyComputedReachableRank": null,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true
+    },
+    {
+      "id": "random-18",
+      "family": "generic-integer",
+      "dimension": 3,
+      "certificateStatus": "witness",
+      "bruteStatus": "witness",
+      "witnessLength": 2,
+      "witness": {
+        "word": "01",
+        "reverse": "10",
+        "forwardNumerator": "10",
+        "reverseNumerator": "-4",
+        "differenceNumerator": "14"
+      },
+      "certificateRank": 4,
+      "independentlyComputedReachableRank": null,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true
+    },
+    {
+      "id": "random-19",
+      "family": "generic-integer",
+      "dimension": 4,
+      "certificateStatus": "witness",
+      "bruteStatus": "witness",
+      "witnessLength": 2,
+      "witness": {
+        "word": "01",
+        "reverse": "10",
+        "forwardNumerator": "3",
+        "reverseNumerator": "11",
+        "differenceNumerator": "-8"
+      },
+      "certificateRank": 4,
+      "independentlyComputedReachableRank": null,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true
+    },
+    {
+      "id": "random-20",
+      "family": "generic-integer",
+      "dimension": 1,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 1,
+      "independentlyComputedReachableRank": 1,
+      "candidatesExamined": 3,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "random-21",
+      "family": "generic-integer",
+      "dimension": 2,
+      "certificateStatus": "witness",
+      "bruteStatus": "witness",
+      "witnessLength": 2,
+      "witness": {
+        "word": "01",
+        "reverse": "10",
+        "forwardNumerator": "-5",
+        "reverseNumerator": "-15",
+        "differenceNumerator": "10"
+      },
+      "certificateRank": 3,
+      "independentlyComputedReachableRank": null,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true
+    },
+    {
+      "id": "random-22",
+      "family": "generic-integer",
+      "dimension": 3,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 3,
+      "independentlyComputedReachableRank": 3,
+      "candidatesExamined": 7,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "random-23",
+      "family": "generic-integer",
+      "dimension": 4,
+      "certificateStatus": "witness",
+      "bruteStatus": "witness",
+      "witnessLength": 2,
+      "witness": {
+        "word": "01",
+        "reverse": "10",
+        "forwardNumerator": "-76",
+        "reverseNumerator": "77",
+        "differenceNumerator": "-153"
+      },
+      "certificateRank": 4,
+      "independentlyComputedReachableRank": null,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true
+    },
+    {
+      "id": "random-24",
+      "family": "generic-integer",
+      "dimension": 1,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 1,
+      "independentlyComputedReachableRank": 1,
+      "candidatesExamined": 3,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "random-25",
+      "family": "generic-integer",
+      "dimension": 2,
+      "certificateStatus": "witness",
+      "bruteStatus": "witness",
+      "witnessLength": 2,
+      "witness": {
+        "word": "01",
+        "reverse": "10",
+        "forwardNumerator": "0",
+        "reverseNumerator": "-10",
+        "differenceNumerator": "10"
+      },
+      "certificateRank": 3,
+      "independentlyComputedReachableRank": null,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true
+    },
+    {
+      "id": "random-26",
+      "family": "generic-integer",
+      "dimension": 3,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 3,
+      "independentlyComputedReachableRank": 3,
+      "candidatesExamined": 7,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "random-27",
+      "family": "generic-integer",
+      "dimension": 4,
+      "certificateStatus": "witness",
+      "bruteStatus": "witness",
+      "witnessLength": 2,
+      "witness": {
+        "word": "01",
+        "reverse": "10",
+        "forwardNumerator": "16",
+        "reverseNumerator": "-37",
+        "differenceNumerator": "53"
+      },
+      "certificateRank": 4,
+      "independentlyComputedReachableRank": null,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true
+    },
+    {
+      "id": "random-28",
+      "family": "generic-integer",
+      "dimension": 1,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 1,
+      "independentlyComputedReachableRank": 1,
+      "candidatesExamined": 3,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "random-29",
+      "family": "generic-integer",
+      "dimension": 2,
+      "certificateStatus": "witness",
+      "bruteStatus": "witness",
+      "witnessLength": 2,
+      "witness": {
+        "word": "01",
+        "reverse": "10",
+        "forwardNumerator": "4",
+        "reverseNumerator": "0",
+        "differenceNumerator": "4"
+      },
+      "certificateRank": 3,
+      "independentlyComputedReachableRank": null,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true
+    },
+    {
+      "id": "random-30",
+      "family": "generic-integer",
+      "dimension": 3,
+      "certificateStatus": "witness",
+      "bruteStatus": "witness",
+      "witnessLength": 2,
+      "witness": {
+        "word": "01",
+        "reverse": "10",
+        "forwardNumerator": "-5",
+        "reverseNumerator": "-2",
+        "differenceNumerator": "-3"
+      },
+      "certificateRank": 3,
+      "independentlyComputedReachableRank": null,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true
+    },
+    {
+      "id": "random-31",
+      "family": "generic-integer",
+      "dimension": 4,
+      "certificateStatus": "witness",
+      "bruteStatus": "witness",
+      "witnessLength": 2,
+      "witness": {
+        "word": "01",
+        "reverse": "10",
+        "forwardNumerator": "38",
+        "reverseNumerator": "-8",
+        "differenceNumerator": "46"
+      },
+      "certificateRank": 4,
+      "independentlyComputedReachableRank": null,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true
+    },
+    {
+      "id": "random-32",
+      "family": "generic-integer",
+      "dimension": 1,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 1,
+      "independentlyComputedReachableRank": 1,
+      "candidatesExamined": 3,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "random-33",
+      "family": "generic-integer",
+      "dimension": 2,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 2,
+      "independentlyComputedReachableRank": 2,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "random-34",
+      "family": "generic-integer",
+      "dimension": 3,
+      "certificateStatus": "witness",
+      "bruteStatus": "witness",
+      "witnessLength": 2,
+      "witness": {
+        "word": "01",
+        "reverse": "10",
+        "forwardNumerator": "2",
+        "reverseNumerator": "-2",
+        "differenceNumerator": "4"
+      },
+      "certificateRank": 4,
+      "independentlyComputedReachableRank": null,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true
+    },
+    {
+      "id": "random-35",
+      "family": "generic-integer",
+      "dimension": 4,
+      "certificateStatus": "witness",
+      "bruteStatus": "witness",
+      "witnessLength": 2,
+      "witness": {
+        "word": "01",
+        "reverse": "10",
+        "forwardNumerator": "18",
+        "reverseNumerator": "10",
+        "differenceNumerator": "8"
+      },
+      "certificateRank": 4,
+      "independentlyComputedReachableRank": null,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true
+    },
+    {
+      "id": "random-36",
+      "family": "generic-integer",
+      "dimension": 1,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 1,
+      "independentlyComputedReachableRank": 1,
+      "candidatesExamined": 3,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "random-37",
+      "family": "generic-integer",
+      "dimension": 2,
+      "certificateStatus": "witness",
+      "bruteStatus": "witness",
+      "witnessLength": 2,
+      "witness": {
+        "word": "01",
+        "reverse": "10",
+        "forwardNumerator": "4",
+        "reverseNumerator": "-16",
+        "differenceNumerator": "20"
+      },
+      "certificateRank": 3,
+      "independentlyComputedReachableRank": null,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true
+    },
+    {
+      "id": "random-38",
+      "family": "generic-integer",
+      "dimension": 3,
+      "certificateStatus": "witness",
+      "bruteStatus": "witness",
+      "witnessLength": 2,
+      "witness": {
+        "word": "01",
+        "reverse": "10",
+        "forwardNumerator": "-12",
+        "reverseNumerator": "8",
+        "differenceNumerator": "-20"
+      },
+      "certificateRank": 4,
+      "independentlyComputedReachableRank": null,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true
+    },
+    {
+      "id": "random-39",
+      "family": "generic-integer",
+      "dimension": 4,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 4,
+      "independentlyComputedReachableRank": 4,
+      "candidatesExamined": 9,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "random-40",
+      "family": "generic-integer",
+      "dimension": 1,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 1,
+      "independentlyComputedReachableRank": 1,
+      "candidatesExamined": 3,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "random-41",
+      "family": "generic-integer",
+      "dimension": 2,
+      "certificateStatus": "witness",
+      "bruteStatus": "witness",
+      "witnessLength": 2,
+      "witness": {
+        "word": "01",
+        "reverse": "10",
+        "forwardNumerator": "22",
+        "reverseNumerator": "-17",
+        "differenceNumerator": "39"
+      },
+      "certificateRank": 3,
+      "independentlyComputedReachableRank": null,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true
+    },
+    {
+      "id": "random-42",
+      "family": "generic-integer",
+      "dimension": 3,
+      "certificateStatus": "witness",
+      "bruteStatus": "witness",
+      "witnessLength": 3,
+      "witness": {
+        "word": "001",
+        "reverse": "100",
+        "forwardNumerator": "-68",
+        "reverseNumerator": "-96",
+        "differenceNumerator": "28"
+      },
+      "certificateRank": 5,
+      "independentlyComputedReachableRank": null,
+      "candidatesExamined": 9,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true
+    },
+    {
+      "id": "random-43",
+      "family": "generic-integer",
+      "dimension": 4,
+      "certificateStatus": "witness",
+      "bruteStatus": "witness",
+      "witnessLength": 2,
+      "witness": {
+        "word": "01",
+        "reverse": "10",
+        "forwardNumerator": "-4",
+        "reverseNumerator": "-7",
+        "differenceNumerator": "3"
+      },
+      "certificateRank": 4,
+      "independentlyComputedReachableRank": null,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true
+    },
+    {
+      "id": "random-44",
+      "family": "generic-integer",
+      "dimension": 1,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 1,
+      "independentlyComputedReachableRank": 1,
+      "candidatesExamined": 3,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "random-45",
+      "family": "generic-integer",
+      "dimension": 2,
+      "certificateStatus": "witness",
+      "bruteStatus": "witness",
+      "witnessLength": 2,
+      "witness": {
+        "word": "01",
+        "reverse": "10",
+        "forwardNumerator": "-12",
+        "reverseNumerator": "-8",
+        "differenceNumerator": "-4"
+      },
+      "certificateRank": 3,
+      "independentlyComputedReachableRank": null,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true
+    },
+    {
+      "id": "random-46",
+      "family": "generic-integer",
+      "dimension": 3,
+      "certificateStatus": "witness",
+      "bruteStatus": "witness",
+      "witnessLength": 2,
+      "witness": {
+        "word": "01",
+        "reverse": "10",
+        "forwardNumerator": "36",
+        "reverseNumerator": "11",
+        "differenceNumerator": "25"
+      },
+      "certificateRank": 4,
+      "independentlyComputedReachableRank": null,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true
+    },
+    {
+      "id": "random-47",
+      "family": "generic-integer",
+      "dimension": 4,
+      "certificateStatus": "witness",
+      "bruteStatus": "witness",
+      "witnessLength": 2,
+      "witness": {
+        "word": "01",
+        "reverse": "10",
+        "forwardNumerator": "-2",
+        "reverseNumerator": "-20",
+        "differenceNumerator": "18"
+      },
+      "certificateRank": 4,
+      "independentlyComputedReachableRank": null,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true
+    },
+    {
+      "id": "random-48",
+      "family": "generic-integer",
+      "dimension": 1,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 1,
+      "independentlyComputedReachableRank": 1,
+      "candidatesExamined": 3,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "random-49",
+      "family": "generic-integer",
+      "dimension": 2,
+      "certificateStatus": "witness",
+      "bruteStatus": "witness",
+      "witnessLength": 2,
+      "witness": {
+        "word": "01",
+        "reverse": "10",
+        "forwardNumerator": "10",
+        "reverseNumerator": "-8",
+        "differenceNumerator": "18"
+      },
+      "certificateRank": 3,
+      "independentlyComputedReachableRank": null,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true
+    },
+    {
+      "id": "random-50",
+      "family": "generic-integer",
+      "dimension": 3,
+      "certificateStatus": "witness",
+      "bruteStatus": "witness",
+      "witnessLength": 2,
+      "witness": {
+        "word": "01",
+        "reverse": "10",
+        "forwardNumerator": "-34",
+        "reverseNumerator": "-26",
+        "differenceNumerator": "-8"
+      },
+      "certificateRank": 4,
+      "independentlyComputedReachableRank": null,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true
+    },
+    {
+      "id": "random-51",
+      "family": "generic-integer",
+      "dimension": 4,
+      "certificateStatus": "witness",
+      "bruteStatus": "witness",
+      "witnessLength": 2,
+      "witness": {
+        "word": "01",
+        "reverse": "10",
+        "forwardNumerator": "-30",
+        "reverseNumerator": "-10",
+        "differenceNumerator": "-20"
+      },
+      "certificateRank": 4,
+      "independentlyComputedReachableRank": null,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true
+    },
+    {
+      "id": "random-52",
+      "family": "generic-integer",
+      "dimension": 1,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 1,
+      "independentlyComputedReachableRank": 1,
+      "candidatesExamined": 3,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "random-53",
+      "family": "generic-integer",
+      "dimension": 2,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 2,
+      "independentlyComputedReachableRank": 2,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "random-54",
+      "family": "generic-integer",
+      "dimension": 3,
+      "certificateStatus": "witness",
+      "bruteStatus": "witness",
+      "witnessLength": 2,
+      "witness": {
+        "word": "01",
+        "reverse": "10",
+        "forwardNumerator": "1",
+        "reverseNumerator": "5",
+        "differenceNumerator": "-4"
+      },
+      "certificateRank": 4,
+      "independentlyComputedReachableRank": null,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true
+    },
+    {
+      "id": "random-55",
+      "family": "generic-integer",
+      "dimension": 4,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 4,
+      "independentlyComputedReachableRank": 4,
+      "candidatesExamined": 9,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "random-56",
+      "family": "generic-integer",
+      "dimension": 1,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 1,
+      "independentlyComputedReachableRank": 1,
+      "candidatesExamined": 3,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "random-57",
+      "family": "generic-integer",
+      "dimension": 2,
+      "certificateStatus": "witness",
+      "bruteStatus": "witness",
+      "witnessLength": 2,
+      "witness": {
+        "word": "01",
+        "reverse": "10",
+        "forwardNumerator": "-21",
+        "reverseNumerator": "-15",
+        "differenceNumerator": "-6"
+      },
+      "certificateRank": 3,
+      "independentlyComputedReachableRank": null,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true
+    },
+    {
+      "id": "random-58",
+      "family": "generic-integer",
+      "dimension": 3,
+      "certificateStatus": "witness",
+      "bruteStatus": "witness",
+      "witnessLength": 2,
+      "witness": {
+        "word": "01",
+        "reverse": "10",
+        "forwardNumerator": "21",
+        "reverseNumerator": "11",
+        "differenceNumerator": "10"
+      },
+      "certificateRank": 4,
+      "independentlyComputedReachableRank": null,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true
+    },
+    {
+      "id": "random-59",
+      "family": "generic-integer",
+      "dimension": 4,
+      "certificateStatus": "witness",
+      "bruteStatus": "witness",
+      "witnessLength": 2,
+      "witness": {
+        "word": "01",
+        "reverse": "10",
+        "forwardNumerator": "10",
+        "reverseNumerator": "-12",
+        "differenceNumerator": "22"
+      },
+      "certificateRank": 4,
+      "independentlyComputedReachableRank": null,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true
+    },
+    {
+      "id": "symmetric-0",
+      "family": "symmetric-generators-equal-boundary",
+      "dimension": 1,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 1,
+      "independentlyComputedReachableRank": 1,
+      "candidatesExamined": 3,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "symmetric-1",
+      "family": "symmetric-generators-equal-boundary",
+      "dimension": 2,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 2,
+      "independentlyComputedReachableRank": 2,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "symmetric-2",
+      "family": "symmetric-generators-equal-boundary",
+      "dimension": 3,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 3,
+      "independentlyComputedReachableRank": 3,
+      "candidatesExamined": 7,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "symmetric-3",
+      "family": "symmetric-generators-equal-boundary",
+      "dimension": 4,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 4,
+      "independentlyComputedReachableRank": 4,
+      "candidatesExamined": 9,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "symmetric-4",
+      "family": "symmetric-generators-equal-boundary",
+      "dimension": 1,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 1,
+      "independentlyComputedReachableRank": 1,
+      "candidatesExamined": 3,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "symmetric-5",
+      "family": "symmetric-generators-equal-boundary",
+      "dimension": 2,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 2,
+      "independentlyComputedReachableRank": 2,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "symmetric-6",
+      "family": "symmetric-generators-equal-boundary",
+      "dimension": 3,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 3,
+      "independentlyComputedReachableRank": 3,
+      "candidatesExamined": 7,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "symmetric-7",
+      "family": "symmetric-generators-equal-boundary",
+      "dimension": 4,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 4,
+      "independentlyComputedReachableRank": 4,
+      "candidatesExamined": 9,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "symmetric-8",
+      "family": "symmetric-generators-equal-boundary",
+      "dimension": 1,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 1,
+      "independentlyComputedReachableRank": 1,
+      "candidatesExamined": 3,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "symmetric-9",
+      "family": "symmetric-generators-equal-boundary",
+      "dimension": 2,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 2,
+      "independentlyComputedReachableRank": 2,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "symmetric-10",
+      "family": "symmetric-generators-equal-boundary",
+      "dimension": 3,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 3,
+      "independentlyComputedReachableRank": 3,
+      "candidatesExamined": 7,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "symmetric-11",
+      "family": "symmetric-generators-equal-boundary",
+      "dimension": 4,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 4,
+      "independentlyComputedReachableRank": 4,
+      "candidatesExamined": 9,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "symmetric-12",
+      "family": "symmetric-generators-equal-boundary",
+      "dimension": 1,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 1,
+      "independentlyComputedReachableRank": 1,
+      "candidatesExamined": 3,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "symmetric-13",
+      "family": "symmetric-generators-equal-boundary",
+      "dimension": 2,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 2,
+      "independentlyComputedReachableRank": 2,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "symmetric-14",
+      "family": "symmetric-generators-equal-boundary",
+      "dimension": 3,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 3,
+      "independentlyComputedReachableRank": 3,
+      "candidatesExamined": 7,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "symmetric-15",
+      "family": "symmetric-generators-equal-boundary",
+      "dimension": 4,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 4,
+      "independentlyComputedReachableRank": 4,
+      "candidatesExamined": 9,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "unimodular-0",
+      "family": "basis-transformed-reversible",
+      "dimension": 2,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 2,
+      "independentlyComputedReachableRank": 2,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true,
+        "generallyNonsymmetricAfterTransform": true,
+        "boundariesUnequalAfterTransform": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "unimodular-1",
+      "family": "basis-transformed-reversible",
+      "dimension": 3,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 3,
+      "independentlyComputedReachableRank": 3,
+      "candidatesExamined": 7,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true,
+        "generallyNonsymmetricAfterTransform": true,
+        "boundariesUnequalAfterTransform": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "unimodular-2",
+      "family": "basis-transformed-reversible",
+      "dimension": 4,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 4,
+      "independentlyComputedReachableRank": 4,
+      "candidatesExamined": 9,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true,
+        "generallyNonsymmetricAfterTransform": true,
+        "boundariesUnequalAfterTransform": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "unimodular-3",
+      "family": "basis-transformed-reversible",
+      "dimension": 2,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 2,
+      "independentlyComputedReachableRank": 2,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true,
+        "generallyNonsymmetricAfterTransform": true,
+        "boundariesUnequalAfterTransform": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "unimodular-4",
+      "family": "basis-transformed-reversible",
+      "dimension": 3,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 3,
+      "independentlyComputedReachableRank": 3,
+      "candidatesExamined": 7,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true,
+        "generallyNonsymmetricAfterTransform": true,
+        "boundariesUnequalAfterTransform": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "unimodular-5",
+      "family": "basis-transformed-reversible",
+      "dimension": 4,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 4,
+      "independentlyComputedReachableRank": 4,
+      "candidatesExamined": 9,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true,
+        "generallyNonsymmetricAfterTransform": true,
+        "boundariesUnequalAfterTransform": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "unimodular-6",
+      "family": "basis-transformed-reversible",
+      "dimension": 2,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 2,
+      "independentlyComputedReachableRank": 2,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true,
+        "generallyNonsymmetricAfterTransform": true,
+        "boundariesUnequalAfterTransform": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "unimodular-7",
+      "family": "basis-transformed-reversible",
+      "dimension": 3,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 3,
+      "independentlyComputedReachableRank": 3,
+      "candidatesExamined": 7,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true,
+        "generallyNonsymmetricAfterTransform": true,
+        "boundariesUnequalAfterTransform": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "unimodular-8",
+      "family": "basis-transformed-reversible",
+      "dimension": 4,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 4,
+      "independentlyComputedReachableRank": 4,
+      "candidatesExamined": 9,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true,
+        "generallyNonsymmetricAfterTransform": true,
+        "boundariesUnequalAfterTransform": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "unimodular-9",
+      "family": "basis-transformed-reversible",
+      "dimension": 2,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 2,
+      "independentlyComputedReachableRank": 2,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true,
+        "generallyNonsymmetricAfterTransform": true,
+        "boundariesUnequalAfterTransform": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "unimodular-10",
+      "family": "basis-transformed-reversible",
+      "dimension": 3,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 3,
+      "independentlyComputedReachableRank": 3,
+      "candidatesExamined": 7,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true,
+        "generallyNonsymmetricAfterTransform": true,
+        "boundariesUnequalAfterTransform": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "unimodular-11",
+      "family": "basis-transformed-reversible",
+      "dimension": 4,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 4,
+      "independentlyComputedReachableRank": 4,
+      "candidatesExamined": 9,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true,
+        "generallyNonsymmetricAfterTransform": true,
+        "boundariesUnequalAfterTransform": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "unimodular-12",
+      "family": "basis-transformed-reversible",
+      "dimension": 2,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 2,
+      "independentlyComputedReachableRank": 2,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true,
+        "generallyNonsymmetricAfterTransform": true,
+        "boundariesUnequalAfterTransform": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "unimodular-13",
+      "family": "basis-transformed-reversible",
+      "dimension": 3,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 3,
+      "independentlyComputedReachableRank": 3,
+      "candidatesExamined": 7,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true,
+        "generallyNonsymmetricAfterTransform": true,
+        "boundariesUnequalAfterTransform": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "unimodular-14",
+      "family": "basis-transformed-reversible",
+      "dimension": 4,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 4,
+      "independentlyComputedReachableRank": 4,
+      "candidatesExamined": 9,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true,
+        "generallyNonsymmetricAfterTransform": true,
+        "boundariesUnequalAfterTransform": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "unimodular-15",
+      "family": "basis-transformed-reversible",
+      "dimension": 2,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 2,
+      "independentlyComputedReachableRank": 2,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true,
+        "generallyNonsymmetricAfterTransform": true,
+        "boundariesUnequalAfterTransform": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "unimodular-16",
+      "family": "basis-transformed-reversible",
+      "dimension": 3,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 3,
+      "independentlyComputedReachableRank": 3,
+      "candidatesExamined": 7,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true,
+        "generallyNonsymmetricAfterTransform": true,
+        "boundariesUnequalAfterTransform": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "unimodular-17",
+      "family": "basis-transformed-reversible",
+      "dimension": 4,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 4,
+      "independentlyComputedReachableRank": 4,
+      "candidatesExamined": 9,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true,
+        "generallyNonsymmetricAfterTransform": true,
+        "boundariesUnequalAfterTransform": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "unimodular-18",
+      "family": "basis-transformed-reversible",
+      "dimension": 2,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 2,
+      "independentlyComputedReachableRank": 2,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true,
+        "generallyNonsymmetricAfterTransform": true,
+        "boundariesUnequalAfterTransform": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "unimodular-19",
+      "family": "basis-transformed-reversible",
+      "dimension": 3,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 3,
+      "independentlyComputedReachableRank": 3,
+      "candidatesExamined": 7,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true,
+        "generallyNonsymmetricAfterTransform": true,
+        "boundariesUnequalAfterTransform": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "unimodular-20",
+      "family": "basis-transformed-reversible",
+      "dimension": 4,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 4,
+      "independentlyComputedReachableRank": 4,
+      "candidatesExamined": 9,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true,
+        "generallyNonsymmetricAfterTransform": true,
+        "boundariesUnequalAfterTransform": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "unimodular-21",
+      "family": "basis-transformed-reversible",
+      "dimension": 2,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 2,
+      "independentlyComputedReachableRank": 2,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true,
+        "generallyNonsymmetricAfterTransform": true,
+        "boundariesUnequalAfterTransform": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "unimodular-22",
+      "family": "basis-transformed-reversible",
+      "dimension": 3,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 3,
+      "independentlyComputedReachableRank": 3,
+      "candidatesExamined": 7,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true,
+        "generallyNonsymmetricAfterTransform": true,
+        "boundariesUnequalAfterTransform": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "unimodular-23",
+      "family": "basis-transformed-reversible",
+      "dimension": 4,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 4,
+      "independentlyComputedReachableRank": 4,
+      "candidatesExamined": 9,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true,
+        "generallyNonsymmetricAfterTransform": true,
+        "boundariesUnequalAfterTransform": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "unimodular-24",
+      "family": "basis-transformed-reversible",
+      "dimension": 2,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 2,
+      "independentlyComputedReachableRank": 2,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true,
+        "generallyNonsymmetricAfterTransform": true,
+        "boundariesUnequalAfterTransform": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "unimodular-25",
+      "family": "basis-transformed-reversible",
+      "dimension": 3,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 3,
+      "independentlyComputedReachableRank": 3,
+      "candidatesExamined": 7,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true,
+        "generallyNonsymmetricAfterTransform": true,
+        "boundariesUnequalAfterTransform": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "unimodular-26",
+      "family": "basis-transformed-reversible",
+      "dimension": 4,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 4,
+      "independentlyComputedReachableRank": 4,
+      "candidatesExamined": 9,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true,
+        "generallyNonsymmetricAfterTransform": true,
+        "boundariesUnequalAfterTransform": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "unimodular-27",
+      "family": "basis-transformed-reversible",
+      "dimension": 2,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 2,
+      "independentlyComputedReachableRank": 2,
+      "candidatesExamined": 5,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true,
+        "generallyNonsymmetricAfterTransform": true,
+        "boundariesUnequalAfterTransform": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "unimodular-28",
+      "family": "basis-transformed-reversible",
+      "dimension": 3,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 3,
+      "independentlyComputedReachableRank": 3,
+      "candidatesExamined": 7,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true,
+        "generallyNonsymmetricAfterTransform": true,
+        "boundariesUnequalAfterTransform": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "unimodular-29",
+      "family": "basis-transformed-reversible",
+      "dimension": 4,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 4,
+      "independentlyComputedReachableRank": 4,
+      "candidatesExamined": 9,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true,
+        "generallyNonsymmetricAfterTransform": true,
+        "boundariesUnequalAfterTransform": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "unimodular-30",
+      "family": "basis-transformed-reversible",
+      "dimension": 2,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 1,
+      "independentlyComputedReachableRank": 1,
+      "candidatesExamined": 3,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true,
+        "generallyNonsymmetricAfterTransform": true,
+        "boundariesUnequalAfterTransform": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    },
+    {
+      "id": "unimodular-31",
+      "family": "basis-transformed-reversible",
+      "dimension": 3,
+      "certificateStatus": "certified",
+      "bruteStatus": "certified",
+      "witnessLength": null,
+      "witness": null,
+      "certificateRank": 3,
+      "independentlyComputedReachableRank": 3,
+      "candidatesExamined": 7,
+      "checks": {
+        "statusMatches": true,
+        "witnessMatches": true,
+        "generallyNonsymmetricAfterTransform": true,
+        "boundariesUnequalAfterTransform": true
+      },
+      "passed": true,
+      "certifiedRankMatches": true
+    }
+  ]
+}

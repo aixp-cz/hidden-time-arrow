@@ -1,0 +1,127 @@
+{
+  "mode": "node:test API, isolation:none, fresh kernel; all declared synchronous test cases counted explicitly because the persistent host keeps the stream open",
+  "expectedCases": 29,
+  "passed": 29,
+  "failed": 0,
+  "outcomes": [
+    {
+      "name": "independent exhaustive validation suite",
+      "status": "passed"
+    },
+    {
+      "name": "four-block reversal differences scale cubically under iid bit flips",
+      "status": "passed"
+    },
+    {
+      "name": "KL and hidden-rate calculations stay finite when probability ratios overflow",
+      "status": "passed"
+    },
+    {
+      "name": "extreme-probability fixes retain true infinite support cases",
+      "status": "passed"
+    },
+    {
+      "name": "finds the shortest exact reversal witness in BFS order",
+      "status": "passed"
+    },
+    {
+      "name": "certifies a scalar iid representation by exact reachable-space closure",
+      "status": "passed"
+    },
+    {
+      "name": "rejects non-square or mismatched integer representations",
+      "status": "passed"
+    },
+    {
+      "name": "certifies the achiral six-state ring for all word lengths",
+      "status": "passed"
+    },
+    {
+      "name": "finds the four-symbol witness in the chiral ring with exact rational counts",
+      "status": "passed"
+    },
+    {
+      "name": "reproduces the fair iid three-input sensor counterexample exactly",
+      "status": "passed"
+    },
+    {
+      "name": "certifies all 16 two-input Boolean filters by the dimension bound",
+      "status": "passed"
+    },
+    {
+      "name": "handles unequal initial and final vectors with signed matrix entries",
+      "status": "passed"
+    },
+    {
+      "name": "certifies one-state commuting weighted series",
+      "status": "passed"
+    },
+    {
+      "name": "certifies zero initial or final boundary vectors",
+      "status": "passed"
+    },
+    {
+      "name": "does not mutate the caller's matrices",
+      "status": "passed"
+    },
+    {
+      "name": "exact ring automaton supports rational observation noise",
+      "status": "passed"
+    },
+    {
+      "name": "rejects invalid rational observation noise",
+      "status": "passed"
+    },
+    {
+      "name": "finds delayed exact ring witnesses at lengths 6, 7, 14, and 16",
+      "status": "passed"
+    },
+    {
+      "name": "countWords uses every overlapping block and the requested denominator",
+      "status": "passed"
+    },
+    {
+      "name": "missing reverse words are reported and raw KL may be infinite",
+      "status": "passed"
+    },
+    {
+      "name": "pseudocount zero reproduces the raw plug-in estimate",
+      "status": "passed"
+    },
+    {
+      "name": "signed 0010 versus 0100 witness uses overlapping length-four blocks",
+      "status": "passed"
+    },
+    {
+      "name": "fair iid witness autocovariances match exact enumeration",
+      "status": "passed"
+    },
+    {
+      "name": "seeded simulation is reproducible without asserting a random outcome",
+      "status": "passed"
+    },
+    {
+      "name": "open-record binary pair and triple count differences are boundary terms",
+      "status": "passed"
+    },
+    {
+      "name": "invalid estimator inputs fail clearly",
+      "status": "passed"
+    },
+    {
+      "name": "mutually absent reversal pairs contribute zero, not NaN",
+      "status": "passed"
+    },
+    {
+      "name": "known-ring time-symmetric correlations recover only bias magnitude",
+      "status": "passed"
+    },
+    {
+      "name": "calibration uses split seeds and the documented finite-sample threshold rank",
+      "status": "passed"
+    }
+  ],
+  "status": "passed",
+  "startedAt": "2026-11-30T05:18:51.967Z",
+  "completedAt": "2026-11-30T05:18:54.233Z"
+}

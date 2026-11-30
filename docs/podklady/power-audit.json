@@ -1,0 +1,579 @@
+{
+  "status": "completed",
+  "method": "independent 48-state augmented-chain construction plus seeded record simulation; witness counted directly from each record string",
+  "finiteCovarianceFormula": "[M*gamma0 + 2*sum_{k=1}^{M-1}(M-k)*gamma_k]/M^2",
+  "covarianceDerivation": "For edge reward X_t on augmented transition i→j, mu=sum_i,j pi_i P_ij R_ij; g_i=sum_j P_ij(R_ij-mu); gamma0=sum_i,j pi_i P_ij(R_ij-mu)^2; gamma_k=sum_i,j pi_i P_ij(R_ij-mu)(P^(k-1)g)_j for k>=1.",
+  "covarianceTailBoundDerivation": "For nonoverlap k>=4, condition on the hidden site at the end of the first four-bit window. Jensen bounds both centered reward functions in L2(pi) by sqrt(gamma0). The homogeneous circulant hidden transition is normal and contracts mean-zero modes by rho per intervening step, where rho=max_{ell!=0}|s+p*exp(i*theta_ell)+q*exp(-i*theta_ell)|. Thus |gamma_k|<=gamma0*rho^(k-3), and omitted long-run variance after K>=3 is at most 2*gamma0*rho^(K-2)/(1-rho). This model-specific bound is below floating-point roundoff at K=200/400; it does not make the computed sum exact.",
+  "powerApproximationCaveat": "All very-large sample counts in powerPlanningNormalApproximation, including ~2.05e12 windows at noise=.49, are normal-approximation calculations, not empirical Monte Carlo results.",
+  "monteCarloVarianceUncertainty": "For approximately Gaussian record means, relative SD of the sample-variance estimate is about sqrt(2/(R-1)); at R=2000 this is 3.16%.",
+  "configurations": [
+    {
+      "name": "biased-noise-0",
+      "parameters": {
+        "p": 0.65,
+        "q": 0.25,
+        "stay": 0.1,
+        "noise": 0
+      },
+      "recordLength": 1024,
+      "windowCount": 1021,
+      "seedRange": [
+        81000000,
+        81001999
+      ],
+      "stationaryCheck": {
+        "augmentedStates": 48,
+        "massSum": 1,
+        "maxTransitionRowSumError": 0,
+        "stationaryResidualInfinity": 1.3877787807814457e-17
+      },
+      "finiteWindowIdentityChecks": [
+        {
+          "windowCount": 1,
+          "wordLength": 4,
+          "exactWordMean": 0.043166666666666666,
+          "exactWordVariance": 0.13309497222222225,
+          "covarianceFormulaVariance": 0.1330949722222222,
+          "absoluteDifference": 5.551115123125783e-17
+        },
+        {
+          "windowCount": 2,
+          "wordLength": 5,
+          "exactWordMean": 0.04316666666666667,
+          "exactWordVariance": 0.055412680555555566,
+          "covarianceFormulaVariance": 0.055412680555555545,
+          "absoluteDifference": 2.0816681711721685e-17
+        },
+        {
+          "windowCount": 3,
+          "wordLength": 6,
+          "exactWordMean": 0.043166666666666666,
+          "exactWordVariance": 0.02976812037037038,
+          "covarianceFormulaVariance": 0.02976812037037036,
+          "absoluteDifference": 1.734723475976807e-17
+        },
+        {
+          "windowCount": 5,
+          "wordLength": 8,
+          "exactWordMean": 0.04316666666666668,
+          "exactWordVariance": 0.013730008680555551,
+          "covarianceFormulaVariance": 0.013730008680555555,
+          "absoluteDifference": 3.469446951953614e-18
+        },
+        {
+          "windowCount": 8,
+          "wordLength": 11,
+          "exactWordMean": 0.043166666666666666,
+          "exactWordVariance": 0.00689839864861585,
+          "covarianceFormulaVariance": 0.006898398648615857,
+          "absoluteDifference": 6.938893903907228e-18
+        },
+        {
+          "windowCount": 10,
+          "wordLength": 13,
+          "exactWordMean": 0.04316666666666667,
+          "exactWordVariance": 0.005123512537157899,
+          "covarianceFormulaVariance": 0.005123512537157915,
+          "absoluteDifference": 1.5612511283791264e-17
+        }
+      ],
+      "covariance": {
+        "mean": 0.04316666666666666,
+        "directFourBlockMean": 0.043166666666666666,
+        "gamma0": 0.1330949722222222,
+        "finiteWindowVariance": 0.00003519427026947471,
+        "longRunVarianceThrough200": 0.035780954861111144,
+        "longRunVarianceThrough400": 0.035780954861111144,
+        "absoluteDifference200vs400": 0,
+        "modelSpecificAbsoluteOmittedTailBoundAfter200": 8.629369677748445e-20,
+        "modelSpecificAbsoluteOmittedTailBoundAfter400": 3.5807703827447125e-39,
+        "fullFiniteLagCount": 1021,
+        "maxFourierModulus": {
+          "nonConstantModes": [
+            {
+              "mode": 1,
+              "modulus": 0.6500000000000001
+            },
+            {
+              "mode": 2,
+              "modulus": 0.49244289008980513
+            },
+            {
+              "mode": 3,
+              "modulus": 0.8
+            },
+            {
+              "mode": 4,
+              "modulus": 0.4924428900898055
+            },
+            {
+              "mode": 5,
+              "modulus": 0.6500000000000001
+            }
+          ],
+          "rho": 0.8
+        },
+        "maxObservedCovarianceBoundViolationFromLag4": 4.054985312596563e-34
+      },
+      "monteCarlo": {
+        "records": 2000,
+        "sampleMean": 0.043212536728697126,
+        "sampleVarianceOfRecordMeans": 0.00003362408573989436,
+        "theoreticalFiniteWindowVariance": 0.00003519427026947471,
+        "varianceRatio": 0.955385222720693,
+        "varianceRatioDeviationInApproximateMonteCarloSds": -1.4104903801537692,
+        "approximateRelativeMonteCarloSdOfSampleVariance": 0.03163068526170532,
+        "meanDifferenceInMonteCarloSe": 0.3457867460790497
+      },
+      "crossCheckAgainstEngine": {
+        "maxLag": 80,
+        "maxCovarianceDifference": 4.336808689942018e-19
+      },
+      "notes": "One independently seeded model run; finite-window variance uses exact covariance lags 0..M-1 from the independently rebuilt 48-state chain."
+    },
+    {
+      "name": "biased-noise-0.2",
+      "parameters": {
+        "p": 0.65,
+        "q": 0.25,
+        "stay": 0.1,
+        "noise": 0.2
+      },
+      "recordLength": 1024,
+      "windowCount": 1021,
+      "seedRange": [
+        82000000,
+        82001999
+      ],
+      "stationaryCheck": {
+        "augmentedStates": 48,
+        "massSum": 1.0000000000000002,
+        "maxTransitionRowSumError": 2.220446049250313e-16,
+        "stationaryResidualInfinity": 1.3877787807814457e-17
+      },
+      "finiteWindowIdentityChecks": [
+        {
+          "windowCount": 1,
+          "wordLength": 4,
+          "exactWordMean": 0.009324000000000013,
+          "exactWordVariance": 0.13171886302400002,
+          "covarianceFormulaVariance": 0.13171886302399996,
+          "absoluteDifference": 5.551115123125783e-17
+        },
+        {
+          "windowCount": 2,
+          "wordLength": 5,
+          "exactWordMean": 0.009324000000000002,
+          "exactWordVariance": 0.05142961802400001,
+          "covarianceFormulaVariance": 0.05142961802399998,
+          "absoluteDifference": 2.7755575615628914e-17
+        },
+        {
+          "windowCount": 3,
+          "wordLength": 6,
+          "exactWordMean": 0.009324000000000004,
+          "exactWordVariance": 0.02699872177955557,
+          "covarianceFormulaVariance": 0.026998721779555545,
+          "absoluteDifference": 2.42861286636753e-17
+        },
+        {
+          "windowCount": 5,
+          "wordLength": 8,
+          "exactWordMean": 0.00932400000000001,
+          "exactWordVariance": 0.012516878346408009,
+          "covarianceFormulaVariance": 0.012516878346407988,
+          "absoluteDifference": 2.0816681711721685e-17
+        },
+        {
+          "windowCount": 8,
+          "wordLength": 11,
+          "exactWordMean": 0.009324,
+          "exactWordVariance": 0.006484221706406653,
+          "covarianceFormulaVariance": 0.006484221706406639,
+          "absoluteDifference": 1.3877787807814457e-17
+        },
+        {
+          "windowCount": 10,
+          "wordLength": 13,
+          "exactWordMean": 0.009324000000000013,
+          "exactWordVariance": 0.004840766399019861,
+          "covarianceFormulaVariance": 0.004840766399019854,
+          "absoluteDifference": 6.938893903907228e-18
+        }
+      ],
+      "covariance": {
+        "mean": 0.009323999999999992,
+        "directFourBlockMean": 0.009324000000000013,
+        "gamma0": 0.13171886302399996,
+        "finiteWindowVariance": 0.00003399330367792124,
+        "longRunVarianceThrough200": 0.03457141582999994,
+        "longRunVarianceThrough400": 0.03457141582999994,
+        "absoluteDifference200vs400": 0,
+        "modelSpecificAbsoluteOmittedTailBoundAfter200": 8.540148013021827e-20,
+        "modelSpecificAbsoluteOmittedTailBoundAfter400": 3.543747714058254e-39,
+        "fullFiniteLagCount": 1021,
+        "maxFourierModulus": {
+          "nonConstantModes": [
+            {
+              "mode": 1,
+              "modulus": 0.6500000000000001
+            },
+            {
+              "mode": 2,
+              "modulus": 0.49244289008980513
+            },
+            {
+              "mode": 3,
+              "modulus": 0.8
+            },
+            {
+              "mode": 4,
+              "modulus": 0.4924428900898055
+            },
+            {
+              "mode": 5,
+              "modulus": 0.6500000000000001
+            }
+          ],
+          "rho": 0.8
+        },
+        "maxObservedCovarianceBoundViolationFromLag4": 2.00014363154434e-35
+      },
+      "monteCarlo": {
+        "records": 2000,
+        "sampleMean": 0.009568560235063637,
+        "sampleVarianceOfRecordMeans": 0.00003682660652474937,
+        "theoreticalFiniteWindowVariance": 0.00003399330367792124,
+        "varianceRatio": 1.0833488522819972,
+        "varianceRatioDeviationInApproximateMonteCarloSds": 2.6350631227994947,
+        "approximateRelativeMonteCarloSdOfSampleVariance": 0.03163068526170532,
+        "meanDifferenceInMonteCarloSe": 1.8758761161868915
+      },
+      "crossCheckAgainstEngine": {
+        "maxLag": 80,
+        "maxCovarianceDifference": 2.7755575615628914e-17
+      },
+      "notes": "One independently seeded model run; finite-window variance uses exact covariance lags 0..M-1 from the independently rebuilt 48-state chain."
+    },
+    {
+      "name": "biased-noise-0.4",
+      "parameters": {
+        "p": 0.65,
+        "q": 0.25,
+        "stay": 0.1,
+        "noise": 0.4
+      },
+      "recordLength": 1024,
+      "windowCount": 1021,
+      "seedRange": [
+        83000000,
+        83001999
+      ],
+      "stationaryCheck": {
+        "augmentedStates": 48,
+        "massSum": 1.0000000000000004,
+        "maxTransitionRowSumError": 0,
+        "stationaryResidualInfinity": 6.938893903907228e-18
+      },
+      "finiteWindowIdentityChecks": [
+        {
+          "windowCount": 1,
+          "wordLength": 4,
+          "exactWordMean": 0.0003453333333333225,
+          "exactWordVariance": 0.12593501407822222,
+          "covarianceFormulaVariance": 0.12593501407822216,
+          "absoluteDifference": 5.551115123125783e-17
+        },
+        {
+          "windowCount": 2,
+          "wordLength": 5,
+          "exactWordMean": 0.0003453333333333364,
+          "exactWordVariance": 0.04744045241155556,
+          "covarianceFormulaVariance": 0.047440452411555534,
+          "absoluteDifference": 2.7755575615628914e-17
+        },
+        {
+          "windowCount": 3,
+          "wordLength": 6,
+          "exactWordMean": 0.0003453333333333306,
+          "exactWordVariance": 0.024627056137481486,
+          "covarianceFormulaVariance": 0.02462705613748147,
+          "absoluteDifference": 1.734723475976807e-17
+        },
+        {
+          "windowCount": 5,
+          "wordLength": 8,
+          "exactWordMean": 0.000345333333333329,
+          "exactWordVariance": 0.011395112116507558,
+          "covarianceFormulaVariance": 0.011395112116507549,
+          "absoluteDifference": 8.673617379884035e-18
+        },
+        {
+          "windowCount": 8,
+          "wordLength": 11,
+          "exactWordMean": 0.00034533333333333573,
+          "exactWordVariance": 0.005930573557213068,
+          "covarianceFormulaVariance": 0.005930573557213055,
+          "absoluteDifference": 1.3010426069826053e-17
+        },
+        {
+          "windowCount": 10,
+          "wordLength": 13,
+          "exactWordMean": 0.00034533333333333605,
+          "exactWordVariance": 0.004427435117971448,
+          "covarianceFormulaVariance": 0.004427435117971444,
+          "absoluteDifference": 4.336808689942018e-18
+        }
+      ],
+      "covariance": {
+        "mean": 0.00034533333333334505,
+        "directFourBlockMean": 0.0003453333333333225,
+        "gamma0": 0.12593501407822216,
+        "finiteWindowVariance": 0.000031062839769111266,
+        "longRunVarianceThrough200": 0.031590915381111126,
+        "longRunVarianceThrough400": 0.031590915381111126,
+        "absoluteDifference200vs400": 0,
+        "modelSpecificAbsoluteOmittedTailBoundAfter200": 8.165145337263059e-20,
+        "modelSpecificAbsoluteOmittedTailBoundAfter400": 3.3881397699149483e-39,
+        "fullFiniteLagCount": 1021,
+        "maxFourierModulus": {
+          "nonConstantModes": [
+            {
+              "mode": 1,
+              "modulus": 0.6500000000000001
+            },
+            {
+              "mode": 2,
+              "modulus": 0.49244289008980513
+            },
+            {
+              "mode": 3,
+              "modulus": 0.8
+            },
+            {
+              "mode": 4,
+              "modulus": 0.4924428900898055
+            },
+            {
+              "mode": 5,
+              "modulus": 0.6500000000000001
+            }
+          ],
+          "rho": 0.8
+        },
+        "maxObservedCovarianceBoundViolationFromLag4": 8.943399793345974e-36
+      },
+      "monteCarlo": {
+        "records": 2000,
+        "sampleMean": 0.00022526934378060723,
+        "sampleVarianceOfRecordMeans": 0.00003350075570765187,
+        "theoreticalFiniteWindowVariance": 0.000031062839769111266,
+        "varianceRatio": 1.0784833568553787,
+        "varianceRatioDeviationInApproximateMonteCarloSds": 2.4812411177950984,
+        "approximateRelativeMonteCarloSdOfSampleVariance": 0.03163068526170532,
+        "meanDifferenceInMonteCarloSe": -0.9634012153157117
+      },
+      "crossCheckAgainstEngine": {
+        "maxLag": 80,
+        "maxCovarianceDifference": 1.8973538018496328e-19
+      },
+      "notes": "One independently seeded model run; finite-window variance uses exact covariance lags 0..M-1 from the independently rebuilt 48-state chain."
+    },
+    {
+      "name": "equilibrium-null-noise-0",
+      "parameters": {
+        "p": 0.45,
+        "q": 0.45,
+        "stay": 0.1,
+        "noise": 0
+      },
+      "recordLength": 1024,
+      "windowCount": 1021,
+      "seedRange": [
+        84000000,
+        84001999
+      ],
+      "stationaryCheck": {
+        "augmentedStates": 48,
+        "massSum": 1,
+        "maxTransitionRowSumError": 0,
+        "stationaryResidualInfinity": 6.938893903907228e-18
+      },
+      "finiteWindowIdentityChecks": [
+        {
+          "windowCount": 1,
+          "wordLength": 4,
+          "exactWordMean": 0,
+          "exactWordVariance": 0.131625,
+          "covarianceFormulaVariance": 0.13162500000000002,
+          "absoluteDifference": 2.7755575615628914e-17
+        },
+        {
+          "windowCount": 2,
+          "wordLength": 5,
+          "exactWordMean": -6.938893903907228e-18,
+          "exactWordVariance": 0.05340937500000001,
+          "covarianceFormulaVariance": 0.05340937500000001,
+          "absoluteDifference": 0
+        },
+        {
+          "windowCount": 3,
+          "wordLength": 6,
+          "exactWordMean": -3.469446951953614e-18,
+          "exactWordVariance": 0.027989999999999998,
+          "covarianceFormulaVariance": 0.027990000000000008,
+          "absoluteDifference": 1.0408340855860843e-17
+        },
+        {
+          "windowCount": 5,
+          "wordLength": 8,
+          "exactWordMean": 4.336808689942018e-19,
+          "exactWordVariance": 0.012673189124999998,
+          "covarianceFormulaVariance": 0.012673189125000001,
+          "absoluteDifference": 3.469446951953614e-18
+        },
+        {
+          "windowCount": 8,
+          "wordLength": 11,
+          "exactWordMean": 7.792703114739563e-18,
+          "exactWordVariance": 0.006344606482415772,
+          "covarianceFormulaVariance": 0.006344606482415773,
+          "absoluteDifference": 8.673617379884035e-19
+        },
+        {
+          "windowCount": 10,
+          "wordLength": 13,
+          "exactWordMean": -1.3506448563738172e-17,
+          "exactWordVariance": 0.004645526246601939,
+          "covarianceFormulaVariance": 0.004645526246601943,
+          "absoluteDifference": 4.336808689942018e-18
+        }
+      ],
+      "covariance": {
+        "mean": -3.469446951953614e-18,
+        "directFourBlockMean": 0,
+        "gamma0": 0.13162500000000002,
+        "finiteWindowVariance": 0.000028615913574485277,
+        "longRunVarianceThrough200": 0.029046093750000015,
+        "longRunVarianceThrough400": 0.029046093750000015,
+        "absoluteDifference200vs400": 0,
+        "modelSpecificAbsoluteOmittedTailBoundAfter200": 8.534062293030733e-20,
+        "modelSpecificAbsoluteOmittedTailBoundAfter400": 3.5412224350731644e-39,
+        "fullFiniteLagCount": 1021,
+        "maxFourierModulus": {
+          "nonConstantModes": [
+            {
+              "mode": 1,
+              "modulus": 0.5500000000000002
+            },
+            {
+              "mode": 2,
+              "modulus": 0.34999999999999976
+            },
+            {
+              "mode": 3,
+              "modulus": 0.8
+            },
+            {
+              "mode": 4,
+              "modulus": 0.3500000000000004
+            },
+            {
+              "mode": 5,
+              "modulus": 0.5500000000000002
+            }
+          ],
+          "rho": 0.8
+        },
+        "maxObservedCovarianceBoundViolationFromLag4": 2.630265947739879e-35
+      },
+      "monteCarlo": {
+        "records": 2000,
+        "sampleMean": -0.0001038197845249755,
+        "sampleVarianceOfRecordMeans": 0.000027010490206362485,
+        "theoreticalFiniteWindowVariance": 0.000028615913574485277,
+        "varianceRatio": 0.9438975322614117,
+        "varianceRatioDeviationInApproximateMonteCarloSds": -1.7736722196945411,
+        "approximateRelativeMonteCarloSdOfSampleVariance": 0.03163068526170532,
+        "meanDifferenceInMonteCarloSe": -0.867943216563899
+      },
+      "crossCheckAgainstEngine": {
+        "maxLag": 80,
+        "maxCovarianceDifference": 2.7755575615628914e-17
+      },
+      "notes": "One independently seeded model run; finite-window variance uses exact covariance lags 0..M-1 from the independently rebuilt 48-state chain."
+    }
+  ],
+  "powerPlanningNormalApproximation": [
+    {
+      "noise": 0,
+      "signalMean": 0.04316666666666666,
+      "nullMean": -1.3877787807814457e-17,
+      "alternativeLongRunVariance": 0.035780954861111144,
+      "nullLongRunVariance": 0.029046093749999974,
+      "approximate80PercentPowerWindows": 131,
+      "approximateOutputBits": 134,
+      "iidLimitVariance": 0.03125,
+      "iidLimitBaseline80PercentPowerWindows": 132,
+      "attenuation": 1,
+      "powerWindowsTimesAttenuationSixth": 130.40104015683286,
+      "approximation": "normal approximation; two-sided 5% null threshold and 80% positive-direction power, using threshold 1.96*sigma_null + 0.84*sigma_alt"
+    },
+    {
+      "noise": 0.2,
+      "signalMean": 0.009324000000000002,
+      "nullMean": 4.336808689942018e-18,
+      "alternativeLongRunVariance": 0.034571415829999966,
+      "nullLongRunVariance": 0.03175042755799995,
+      "approximate80PercentPowerWindows": 2939,
+      "approximateOutputBits": 2942,
+      "iidLimitVariance": 0.03125,
+      "iidLimitBaseline80PercentPowerWindows": 2819,
+      "attenuation": 0.6,
+      "powerWindowsTimesAttenuationSixth": 137.09607560928265,
+      "approximation": "normal approximation; two-sided 5% null threshold and 80% positive-direction power, using threshold 1.96*sigma_null + 0.84*sigma_alt"
+    },
+    {
+      "noise": 0.4,
+      "signalMean": 0.0003453333333333381,
+      "nullMean": 1.3877787807814457e-17,
+      "alternativeLongRunVariance": 0.031590915381111126,
+      "nullLongRunVariance": 0.03142409830199995,
+      "approximate80PercentPowerWindows": 2069152,
+      "approximateOutputBits": 2069155,
+      "iidLimitVariance": 0.03125,
+      "iidLimitBaseline80PercentPowerWindows": 2054420,
+      "attenuation": 0.19999999999999996,
+      "powerWindowsTimesAttenuationSixth": 132.4257115027002,
+      "approximation": "normal approximation; two-sided 5% null threshold and 80% positive-direction power, using threshold 1.96*sigma_null + 0.84*sigma_alt"
+    },
+    {
+      "noise": 0.45,
+      "signalMean": 0.00004316666666666358,
+      "nullMean": -1.734723475976807e-18,
+      "alternativeLongRunVariance": 0.031333526751072094,
+      "nullLongRunVariance": 0.031296700134211,
+      "approximate80PercentPowerWindows": 131725797,
+      "approximateOutputBits": 131725800,
+      "iidLimitVariance": 0.03125,
+      "iidLimitBaseline80PercentPowerWindows": 131482835,
+      "attenuation": 0.09999999999999998,
+      "powerWindowsTimesAttenuationSixth": 131.7257969836599,
+      "approximation": "normal approximation; two-sided 5% null threshold and 80% positive-direction power, using threshold 1.96*sigma_null + 0.84*sigma_alt"
+    },
+    {
+      "noise": 0.49,
+      "signalMean": 3.4533333333024163e-7,
+      "nullMean": 1.0408340855860843e-17,
+      "alternativeLongRunVariance": 0.03125331777305623,
+      "nullLongRunVariance": 0.031251909229387836,
+      "approximate80PercentPowerWindows": 2054572579310,
+      "approximateOutputBits": 2054572579313,
+      "iidLimitVariance": 0.03125,
+      "iidLimitBaseline80PercentPowerWindows": 2054419284186,
+      "attenuation": 0.020000000000000018,
+      "powerWindowsTimesAttenuationSixth": 131.49264507579255,
+      "approximation": "normal approximation; two-sided 5% null threshold and 80% positive-direction power, using threshold 1.96*sigma_null + 0.84*sigma_alt"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "verifiedAt": "2026-11-30T05:20:19.522Z",
+  "testCases": {
+    "passed": 29,
+    "failed": 0,
+    "expected": 29,
+    "execution": "Node test API, isolation none; persistent REPL monitored for all declared synchronous test outcomes"
+  },
+  "browserBundleMatchesSource": true,
+  "jsonFilesParsed": 19,
+  "uiSmoke": "passed; minimal DOM stub, not browser render",
+  "actualBrowserVerified": false,
+  "httpChecks": {
+    "index": 200,
+    "css": 200,
+    "core": 200,
+    "app": 200,
+    "missing": 404,
+    "outsideDocs": 403
+  },
+  "ownPreviewServerStopped": true,
+  "artifactsReviewedAt": "2026-11-30T05:28:22.289Z",
+  "achiralAllLengthCertificates": 56,
+  "closedAt": "2026-11-30T05:31:13.808Z"
+}

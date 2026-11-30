@@ -1,0 +1,728 @@
+{
+  "method": "streaming balanced FKM generation plus exact cyclic factor/reversal counts; this is a structural onset scan, not exhaustive temporal-word enumeration",
+  "scope": {
+    "stateCounts": [
+      26,
+      28,
+      30
+    ],
+    "totalNecklaces": "7161408",
+    "priorExactArithmeticChecks": {
+      "matchCount": 368,
+      "mismatchCount": 0,
+      "monotoneFormulaMatchCount": 368,
+      "monotoneFormulaMismatchCount": 0,
+      "onsetHistogram": {
+        "4": 178,
+        "5": 72,
+        "6": 40,
+        "7": 16,
+        "8": 6,
+        "none-through-exact-maxLength": 56
+      }
+    },
+    "totalNecklacesScannedAtNewStateCounts": 7003488
+  },
+  "generatorAudit": {
+    "method": "streaming FKM with balance pruning compared against all binary words and canonical rotations",
+    "records": [
+      {
+        "states": 4,
+        "count": 2,
+        "matchesBruteForce": true
+      },
+      {
+        "states": 6,
+        "count": 4,
+        "matchesBruteForce": true
+      },
+      {
+        "states": 8,
+        "count": 10,
+        "matchesBruteForce": true
+      },
+      {
+        "states": 10,
+        "count": 26,
+        "matchesBruteForce": true
+      },
+      {
+        "states": 12,
+        "count": 80,
+        "matchesBruteForce": true
+      },
+      {
+        "states": 14,
+        "count": 246,
+        "matchesBruteForce": true
+      }
+    ]
+  },
+  "scans": [
+    {
+      "states": 26,
+      "totalCount": 400024,
+      "achiralCount": 924,
+      "histogram": {
+        "4": 235722,
+        "5": 106892,
+        "6": 41492,
+        "7": 9642,
+        "8": 3424,
+        "9": 1052,
+        "10": 536,
+        "11": 212,
+        "12": 88,
+        "13": 28,
+        "14": 12,
+        "none-through-state-count": 924
+      },
+      "maxFiniteOnset": 14,
+      "extremalWitnesses": [
+        {
+          "labels": "00000001111110000001111111",
+          "onset": 14,
+          "witness": {
+            "word": "00000001111110",
+            "reverse": "01111110000000",
+            "count": 1,
+            "reverseCount": 0
+          }
+        },
+        {
+          "labels": "00000001111111000000111111",
+          "onset": 14,
+          "witness": {
+            "word": "00000001111111",
+            "reverse": "11111110000000",
+            "count": 1,
+            "reverseCount": 0
+          }
+        },
+        {
+          "labels": "00001110001110001111000111",
+          "onset": 14,
+          "witness": {
+            "word": "00001110001110",
+            "reverse": "01110001110000",
+            "count": 1,
+            "reverseCount": 0
+          }
+        },
+        {
+          "labels": "00001110001111000111000111",
+          "onset": 14,
+          "witness": {
+            "word": "00001110001111",
+            "reverse": "11110001110000",
+            "count": 1,
+            "reverseCount": 0
+          }
+        },
+        {
+          "labels": "00011001100110011100110011",
+          "onset": 14,
+          "witness": {
+            "word": "00011001100110",
+            "reverse": "01100110011000",
+            "count": 1,
+            "reverseCount": 0
+          }
+        },
+        {
+          "labels": "00011001100111001100110011",
+          "onset": 14,
+          "witness": {
+            "word": "00011001100111",
+            "reverse": "11100110011000",
+            "count": 1,
+            "reverseCount": 0
+          }
+        },
+        {
+          "labels": "00100100110110010011011011",
+          "onset": 14,
+          "witness": {
+            "word": "00110110010010",
+            "reverse": "01001001101100",
+            "count": 0,
+            "reverseCount": 1
+          }
+        },
+        {
+          "labels": "00100100110110110010011011",
+          "onset": 14,
+          "witness": {
+            "word": "01001001101101",
+            "reverse": "10110110010010",
+            "count": 1,
+            "reverseCount": 0
+          }
+        },
+        {
+          "labels": "00101001011010010110101101",
+          "onset": 14,
+          "witness": {
+            "word": "00101101001010",
+            "reverse": "01010010110100",
+            "count": 0,
+            "reverseCount": 1
+          }
+        },
+        {
+          "labels": "00101001011010110100101101",
+          "onset": 14,
+          "witness": {
+            "word": "01010010110101",
+            "reverse": "10101101001010",
+            "count": 1,
+            "reverseCount": 0
+          }
+        },
+        {
+          "labels": "00101010101010110101010101",
+          "onset": 14,
+          "witness": {
+            "word": "00101010101010",
+            "reverse": "01010101010100",
+            "count": 1,
+            "reverseCount": 0
+          }
+        },
+        {
+          "labels": "00101010101011010101010101",
+          "onset": 14,
+          "witness": {
+            "word": "00101010101011",
+            "reverse": "11010101010100",
+            "count": 1,
+            "reverseCount": 0
+          }
+        }
+      ],
+      "elapsedSeconds": 6.040630599999917
+    },
+    {
+      "states": 28,
+      "totalCount": 1432860,
+      "achiralCount": 3432,
+      "histogram": {
+        "4": 861760,
+        "5": 382288,
+        "6": 141558,
+        "7": 29624,
+        "8": 9314,
+        "9": 2688,
+        "10": 1354,
+        "11": 508,
+        "12": 236,
+        "13": 48,
+        "14": 38,
+        "15": 12,
+        "none-through-state-count": 3432
+      },
+      "maxFiniteOnset": 15,
+      "extremalWitnesses": [
+        {
+          "labels": "0000011011011000011011011011",
+          "onset": 15,
+          "witness": {
+            "word": "000001101101100",
+            "reverse": "001101101100000",
+            "count": 1,
+            "reverseCount": 0
+          }
+        },
+        {
+          "labels": "0000011011011011000011011011",
+          "onset": 15,
+          "witness": {
+            "word": "000001101101101",
+            "reverse": "101101101100000",
+            "count": 1,
+            "reverseCount": 0
+          }
+        },
+        {
+          "labels": "0001100011011000110110011011",
+          "onset": 15,
+          "witness": {
+            "word": "000110110001100",
+            "reverse": "001100011011000",
+            "count": 0,
+            "reverseCount": 1
+          }
+        },
+        {
+          "labels": "0001100011011001101100011011",
+          "onset": 15,
+          "witness": {
+            "word": "001100011011001",
+            "reverse": "100110110001100",
+            "count": 1,
+            "reverseCount": 0
+          }
+        },
+        {
+          "labels": "0001100110011001101100110011",
+          "onset": 15,
+          "witness": {
+            "word": "000110011001100",
+            "reverse": "001100110011000",
+            "count": 1,
+            "reverseCount": 0
+          }
+        },
+        {
+          "labels": "0001100110011011001100110011",
+          "onset": 15,
+          "witness": {
+            "word": "000110011001101",
+            "reverse": "101100110011000",
+            "count": 1,
+            "reverseCount": 0
+          }
+        },
+        {
+          "labels": "0010010010011110010010011111",
+          "onset": 15,
+          "witness": {
+            "word": "010010010011110",
+            "reverse": "011110010010010",
+            "count": 1,
+            "reverseCount": 0
+          }
+        },
+        {
+          "labels": "0010010010011111001001001111",
+          "onset": 15,
+          "witness": {
+            "word": "010010010011111",
+            "reverse": "111110010010010",
+            "count": 1,
+            "reverseCount": 0
+          }
+        },
+        {
+          "labels": "0010011001001110010011100111",
+          "onset": 15,
+          "witness": {
+            "word": "010011100100110",
+            "reverse": "011001001110010",
+            "count": 0,
+            "reverseCount": 1
+          }
+        },
+        {
+          "labels": "0010011001001110011100100111",
+          "onset": 15,
+          "witness": {
+            "word": "011001001110011",
+            "reverse": "110011100100110",
+            "count": 1,
+            "reverseCount": 0
+          }
+        },
+        {
+          "labels": "0010011001100110011100110011",
+          "onset": 15,
+          "witness": {
+            "word": "010011001100110",
+            "reverse": "011001100110010",
+            "count": 1,
+            "reverseCount": 0
+          }
+        },
+        {
+          "labels": "0010011001100111001100110011",
+          "onset": 15,
+          "witness": {
+            "word": "010011001100111",
+            "reverse": "111001100110010",
+            "count": 1,
+            "reverseCount": 0
+          }
+        }
+      ],
+      "elapsedSeconds": 23.24102449999994
+    },
+    {
+      "states": 30,
+      "totalCount": 5170604,
+      "achiralCount": 3432,
+      "histogram": {
+        "4": 3168192,
+        "5": 1375124,
+        "6": 489332,
+        "7": 92220,
+        "8": 28106,
+        "9": 8080,
+        "10": 3720,
+        "11": 1288,
+        "12": 650,
+        "13": 272,
+        "14": 96,
+        "15": 64,
+        "16": 28,
+        "none-through-state-count": 3432
+      },
+      "maxFiniteOnset": 16,
+      "extremalWitnesses": [
+        {
+          "labels": "000000001111111000000011111111",
+          "onset": 16,
+          "witness": {
+            "word": "0000000011111110",
+            "reverse": "0111111100000000",
+            "count": 1,
+            "reverseCount": 0
+          }
+        },
+        {
+          "labels": "000000001111111100000001111111",
+          "onset": 16,
+          "witness": {
+            "word": "0000000011111111",
+            "reverse": "1111111100000000",
+            "count": 1,
+            "reverseCount": 0
+          }
+        },
+        {
+          "labels": "000000111110000011111000011111",
+          "onset": 16,
+          "witness": {
+            "word": "0000001111100000",
+            "reverse": "0000011111000000",
+            "count": 1,
+            "reverseCount": 0
+          }
+        },
+        {
+          "labels": "000000111110000111110000011111",
+          "onset": 16,
+          "witness": {
+            "word": "0000001111100001",
+            "reverse": "1000011111000000",
+            "count": 1,
+            "reverseCount": 0
+          }
+        },
+        {
+          "labels": "000001110011100001110011100111",
+          "onset": 16,
+          "witness": {
+            "word": "0000011100111000",
+            "reverse": "0001110011100000",
+            "count": 1,
+            "reverseCount": 0
+          }
+        },
+        {
+          "labels": "000001110011100111000011100111",
+          "onset": 16,
+          "witness": {
+            "word": "0000011100111001",
+            "reverse": "1001110011100000",
+            "count": 1,
+            "reverseCount": 0
+          }
+        },
+        {
+          "labels": "000001111000001111100000111111",
+          "onset": 16,
+          "witness": {
+            "word": "0111100000111110",
+            "reverse": "0111110000011110",
+            "count": 1,
+            "reverseCount": 0
+          }
+        },
+        {
+          "labels": "000001111000001111110000011111",
+          "onset": 16,
+          "witness": {
+            "word": "0111100000111111",
+            "reverse": "1111110000011110",
+            "count": 1,
+            "reverseCount": 0
+          }
+        },
+        {
+          "labels": "000011100001111000011110001111",
+          "onset": 16,
+          "witness": {
+            "word": "0000111100001110",
+            "reverse": "0111000011110000",
+            "count": 0,
+            "reverseCount": 1
+          }
+        },
+        {
+          "labels": "000011100001111000111100001111",
+          "onset": 16,
+          "witness": {
+            "word": "0111000011110001",
+            "reverse": "1000111100001110",
+            "count": 1,
+            "reverseCount": 0
+          }
+        },
+        {
+          "labels": "000011100011100011100111000111",
+          "onset": 16,
+          "witness": {
+            "word": "0000111000111000",
+            "reverse": "0001110001110000",
+            "count": 1,
+            "reverseCount": 0
+          }
+        },
+        {
+          "labels": "000011100011100111000111000111",
+          "onset": 16,
+          "witness": {
+            "word": "0000111000111001",
+            "reverse": "1001110001110000",
+            "count": 1,
+            "reverseCount": 0
+          }
+        }
+      ],
+      "elapsedSeconds": 72.55773839999992
+    }
+  ],
+  "selectedExactProbabilityCheck": {
+    "labels": "000110001101100011011011",
+    "onset": {
+      "firstPositiveLength": 14,
+      "witness": {
+        "word": "00110001101100",
+        "reverse": "00110110001100",
+        "count": 1,
+        "reverseCount": 0
+      }
+    },
+    "exactForward": {
+      "word": "00110001101100",
+      "numerator": "500547410863053",
+      "denominator": "1966080000000000000"
+    },
+    "exactReverse": {
+      "word": "00110110001100",
+      "numerator": "197673524973925",
+      "denominator": "1966080000000000000"
+    },
+    "exactDifferenceNumerator": "302873885889128",
+    "matchesMonotonePathFormula": true,
+    "interpretation": "The cyclic factor-count theorem certifies zero reversal divergence at every shorter length; this exact single-word calculation confirms the first asymmetric witness without enumerating all words."
+  },
+  "stretchedLongWitnesses": [
+    {
+      "copiesPerSymbol": 10,
+      "states": 60,
+      "predictedFirstPositiveLength": 22,
+      "witness": {
+        "word": "0000000000011111111110",
+        "reverse": "0111111111100000000000"
+      },
+      "forwardProbability": {
+        "word": "0000000000011111111110",
+        "numerator": "16294132287995153825892075",
+        "denominator": "125829120000000000000000000000"
+      },
+      "reverseProbability": {
+        "word": "0111111111100000000000",
+        "numerator": "16047067759398540591390787",
+        "denominator": "125829120000000000000000000000"
+      },
+      "predictedDifferenceNumerator": "247064528596613234501288",
+      "observedDifferenceNumerator": "247064528596613234501288",
+      "matchesExactMonotoneFormula": true,
+      "enumeratedAllLength2kPlus2Words": false
+    },
+    {
+      "copiesPerSymbol": 100,
+      "states": 600,
+      "predictedFirstPositiveLength": 202,
+      "witness": {
+        "word": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000011111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111110",
+        "reverse": "0111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "forwardProbability": {
+        "word": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000011111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111110",
+        "numerator": "35410896000892338805845192165057705703818315649238652762543010639939286345362944859597149670085200859081577692790126034479411461059873662248830643526607050923805627809614436588378699591690602442512864440017208159365179122879684783778329780256144911730075",
+        "denominator": "1928325653110788330650354510809395123026643592539351402361651200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "reverseProbability": {
+        "word": "0111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "numerator": "35410896000892338805845192164977793370116223181868151405382343740676317082590662480470373260601746599134353936924169516776634379739026534177263142343641768260899049768322881619908020219640189294725030484939233554818616592447543631750969145718252084239187",
+        "denominator": "1928325653110788330650354510809395123026643592539351402361651200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "predictedDifferenceNumerator": "79912333702092467370501357160666899262969262772282379126776409483454259947223755865956517702777081320847128071567501182965282662906578041291554968470679372050413147787833955077974604546562530432141152027360634537892827490888",
+      "observedDifferenceNumerator": "79912333702092467370501357160666899262969262772282379126776409483454259947223755865956517702777081320847128071567501182965282662906578041291554968470679372050413147787833955077974604546562530432141152027360634537892827490888",
+      "matchesExactMonotoneFormula": true,
+      "enumeratedAllLength2kPlus2Words": false
+    }
+  ],
+  "nearHalfNoiseLimitCheck": {
+    "deltaAtNoiseZero": 0.043166666666666666,
+    "predictedLimitAsNoiseApproachesHalf": 0.1192551111111111,
+    "records": [
+      {
+        "noise": 0.4,
+        "d4Nats": 0.000007574113120316341,
+        "scaledD4": 0.11834551750494297,
+        "predictedLimit": 0.1192551111111111
+      },
+      {
+        "noise": 0.45,
+        "d4Nats": 1.1901940983402562e-7,
+        "scaledD4": 0.11901940983402577,
+        "predictedLimit": 0.1192551111111111
+      },
+      {
+        "noise": 0.475,
+        "d4Nats": 1.86243218139869e-9,
+        "scaledD4": 0.11919565960951553,
+        "predictedLimit": 0.1192551111111111
+      },
+      {
+        "noise": 0.49,
+        "d4Nats": 7.631716813250897e-12,
+        "scaledD4": 0.11924557520704464,
+        "predictedLimit": 0.1192551111111111
+      },
+      {
+        "noise": 0.495,
+        "d4Nats": 1.1925272631402563e-13,
+        "scaledD4": 0.119252726314025,
+        "predictedLimit": 0.1192551111111111
+      },
+      {
+        "noise": 0.5,
+        "d4Nats": 0,
+        "predictedLimit": 0.1192551111111111
+      }
+    ]
+  },
+  "independentBurnsideAudit": {
+    "formula": "N(2m,m)=(1/(2m))*sum_{d|m} phi(d)*C(2m/d,m/d); achiral A_2m=C(m,m/2) for even m and C(m-1,(m-1)/2) for odd m",
+    "totalUniqueNecklacesThrough30": "7161408",
+    "allMatch": true,
+    "records": [
+      {
+        "states": 4,
+        "generatedNecklaces": 2,
+        "expectedNecklaces": "2",
+        "generatedAchiral": 2,
+        "expectedAchiral": "2",
+        "matches": true
+      },
+      {
+        "states": 6,
+        "generatedNecklaces": 4,
+        "expectedNecklaces": "4",
+        "generatedAchiral": 2,
+        "expectedAchiral": "2",
+        "matches": true
+      },
+      {
+        "states": 8,
+        "generatedNecklaces": 10,
+        "expectedNecklaces": "10",
+        "generatedAchiral": 6,
+        "expectedAchiral": "6",
+        "matches": true
+      },
+      {
+        "states": 10,
+        "generatedNecklaces": 26,
+        "expectedNecklaces": "26",
+        "generatedAchiral": 6,
+        "expectedAchiral": "6",
+        "matches": true
+      },
+      {
+        "states": 12,
+        "generatedNecklaces": 80,
+        "expectedNecklaces": "80",
+        "generatedAchiral": 20,
+        "expectedAchiral": "20",
+        "matches": true
+      },
+      {
+        "states": 14,
+        "generatedNecklaces": 246,
+        "expectedNecklaces": "246",
+        "generatedAchiral": 20,
+        "expectedAchiral": "20",
+        "matches": true
+      },
+      {
+        "states": 16,
+        "generatedNecklaces": 810,
+        "expectedNecklaces": "810",
+        "generatedAchiral": 70,
+        "expectedAchiral": "70",
+        "matches": true
+      },
+      {
+        "states": 18,
+        "generatedNecklaces": 2704,
+        "expectedNecklaces": "2704",
+        "generatedAchiral": 70,
+        "expectedAchiral": "70",
+        "matches": true
+      },
+      {
+        "states": 20,
+        "generatedNecklaces": 9252,
+        "expectedNecklaces": "9252",
+        "generatedAchiral": 252,
+        "expectedAchiral": "252",
+        "matches": true
+      },
+      {
+        "states": 22,
+        "generatedNecklaces": 32066,
+        "expectedNecklaces": "32066",
+        "generatedAchiral": 252,
+        "expectedAchiral": "252",
+        "matches": true
+      },
+      {
+        "states": 24,
+        "generatedNecklaces": 112720,
+        "expectedNecklaces": "112720",
+        "generatedAchiral": 924,
+        "expectedAchiral": "924",
+        "matches": true
+      },
+      {
+        "states": 26,
+        "generatedNecklaces": 400024,
+        "expectedNecklaces": "400024",
+        "generatedAchiral": 924,
+        "expectedAchiral": "924",
+        "matches": true
+      },
+      {
+        "states": 28,
+        "generatedNecklaces": 1432860,
+        "expectedNecklaces": "1432860",
+        "generatedAchiral": 3432,
+        "expectedAchiral": "3432",
+        "matches": true
+      },
+      {
+        "states": 30,
+        "generatedNecklaces": 5170604,
+        "expectedNecklaces": "5170604",
+        "generatedAchiral": 3432,
+        "expectedAchiral": "3432",
+        "matches": true
+      }
+    ]
+  }
+}

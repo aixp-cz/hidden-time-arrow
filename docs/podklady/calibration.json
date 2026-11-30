@@ -1,0 +1,2469 @@
+{
+  "status": "completed",
+  "description": "Finite-record calibration of overlapping four-symbol KL and the signed 0010-vs-0100 witness.",
+  "method": {
+    "wordLength": 4,
+    "overlappingBlockCount": "M=N-3",
+    "rawPlugInKL": "sum_w p_hat(w) log[p_hat(w)/p_hat(reverse(w))]; Infinity if positive mass has zero reverse mass",
+    "smoothedKL": "symmetric pseudocount 0.5 on each of 16 words; denominator M+8",
+    "missingReversePairs": "unordered nonpalindromic pairs with exactly one count zero",
+    "witness": "(count(0010)-count(0100))/M",
+    "threshold": "two-sided absolute witness; empirical rank k=clamp(ceil((1-alpha)*(R+1)),1,R), reject strictly above threshold",
+    "seedSplit": "calibration and held-out ranges are disjoint and recorded per null; alternative ranges are recorded",
+    "interpretation": "FPR and power apply only to the specified models, noise, N, statistic, and seed protocol.",
+    "rng": "createRing/simulate seeded deterministic PRNG"
+  },
+  "models": {
+    "nulls": [
+      "labels=000111, p=.65, q=.25, stay=.10; biased hidden walk, reversible observation",
+      "labels=001011, p=q=.45, stay=.10; equilibrium hidden walk, reversible observation"
+    ],
+    "alternative": "labels=001011, p=.65, q=.25, stay=.10; independent flip noise in {0,.1,.2,.3,.4}"
+  },
+  "iidWitnessVariance": {
+    "method": "exhaustively enumerated fair iid binary windows of length 4+h, h=0..4",
+    "covarianceByLag": [
+      0.125,
+      -0.03125,
+      -0.015625,
+      0,
+      0
+    ],
+    "longRunVarianceOfSum": 0.03125,
+    "asymptoticVarianceOfSampleMeanTimesN": 0.03125,
+    "finiteRecordVariance": [
+      {
+        "blockCount": 2,
+        "exactVarianceOfMean": 0.046875,
+        "formula": 0.046875
+      },
+      {
+        "blockCount": 3,
+        "exactVarianceOfMean": 0.024305555555555556,
+        "formula": 0.024305555555555552
+      },
+      {
+        "blockCount": 4,
+        "exactVarianceOfMean": 0.015625,
+        "formula": 0.015625
+      },
+      {
+        "blockCount": 8,
+        "exactVarianceOfMean": 0.005859375,
+        "formula": 0.005859375
+      }
+    ],
+    "finiteVarianceFormula": "1/(32*M) + 1/(8*M^2) for M >= 2 overlapping blocks",
+    "asymptoticStandardError": "sqrt(1/(32*M)); overlapping windows are dependent"
+  },
+  "lengths": [
+    256,
+    1024,
+    4096,
+    16384
+  ],
+  "repetitionsPerSplit": {
+    "256": 200,
+    "1024": 200,
+    "4096": 200,
+    "16384": 60
+  },
+  "calibration": [
+    {
+      "recordLength": 256,
+      "repetitionsPerSplit": 200,
+      "blockLength": 4,
+      "nullsByNoise": {
+        "0": {
+          "achiralBiased": {
+            "model": {
+              "labels": "000111",
+              "p": 0.65,
+              "q": 0.25,
+              "stay": 0.1,
+              "noise": 0
+            },
+            "trueD4": 0,
+            "seedRanges": {
+              "calibration": [
+                100000,
+                100199
+              ],
+              "heldOut": [
+                200000,
+                200199
+              ]
+            },
+            "alpha": 0.05,
+            "threshold": 0.019762845849802372,
+            "thresholdRankOneBased": 191,
+            "calibrationSummary": {
+              "records": 200,
+              "meanSignedWitness": -0.00003952569169960473,
+              "meanAbsoluteSignedWitness": 0.007826086956521728,
+              "meanRawPlugInDFiniteOnly": 0.013716604243722624,
+              "rawPlugInInfiniteCount": 3,
+              "meanSmoothedDHalf": 0.012363341047716915,
+              "meanMissingReversePairs": 0.015,
+              "medianSmoothedDHalf": 0.006651136371292755
+            },
+            "heldOutSummary": {
+              "records": 200,
+              "meanSignedWitness": 0.00031620553359683773,
+              "meanAbsoluteSignedWitness": 0.006996047430830027,
+              "meanRawPlugInDFiniteOnly": 0.01071395986554855,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.009605723840993308,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.005134110892873559
+            },
+            "heldOutFalsePositiveRate": 0.015
+          },
+          "equilibriumChiralLabels": {
+            "model": {
+              "labels": "001011",
+              "p": 0.45,
+              "q": 0.45,
+              "stay": 0.1,
+              "noise": 0
+            },
+            "trueD4": 0,
+            "seedRanges": {
+              "calibration": [
+                1100000,
+                1100199
+              ],
+              "heldOut": [
+                1200000,
+                1200199
+              ]
+            },
+            "alpha": 0.05,
+            "threshold": 0.023715415019762844,
+            "thresholdRankOneBased": 191,
+            "calibrationSummary": {
+              "records": 200,
+              "meanSignedWitness": 0.0012450592885375495,
+              "meanAbsoluteSignedWitness": 0.00938735177865611,
+              "meanRawPlugInDFiniteOnly": 0.01005303188004937,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.009260678666089449,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.004449495667951998
+            },
+            "heldOutSummary": {
+              "records": 200,
+              "meanSignedWitness": -0.001699604743083004,
+              "meanAbsoluteSignedWitness": 0.008577075098814214,
+              "meanRawPlugInDFiniteOnly": 0.009103838072535784,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.00840677231200261,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.0035599865830026477
+            },
+            "heldOutFalsePositiveRate": 0.03
+          }
+        },
+        "0.1": {
+          "achiralBiased": {
+            "model": {
+              "labels": "000111",
+              "p": 0.65,
+              "q": 0.25,
+              "stay": 0.1,
+              "noise": 0.1
+            },
+            "trueD4": 0,
+            "seedRanges": {
+              "calibration": [
+                10100000,
+                10100199
+              ],
+              "heldOut": [
+                10200000,
+                10200199
+              ]
+            },
+            "alpha": 0.05,
+            "threshold": 0.019762845849802372,
+            "thresholdRankOneBased": 191,
+            "calibrationSummary": {
+              "records": 200,
+              "meanSignedWitness": -0.0009090909090909085,
+              "meanAbsoluteSignedWitness": 0.007944664031620537,
+              "meanRawPlugInDFiniteOnly": 0.010069159167179072,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.009241323815371611,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.004748531968956397
+            },
+            "heldOutSummary": {
+              "records": 200,
+              "meanSignedWitness": -0.00015810276679841868,
+              "meanAbsoluteSignedWitness": 0.00786561264822133,
+              "meanRawPlugInDFiniteOnly": 0.010035057806230853,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.009212609864129428,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.004463621671640006
+            },
+            "heldOutFalsePositiveRate": 0.035
+          },
+          "equilibriumChiralLabels": {
+            "model": {
+              "labels": "001011",
+              "p": 0.45,
+              "q": 0.45,
+              "stay": 0.1,
+              "noise": 0.1
+            },
+            "trueD4": 0,
+            "seedRanges": {
+              "calibration": [
+                11100000,
+                11100199
+              ],
+              "heldOut": [
+                11200000,
+                11200199
+              ]
+            },
+            "alpha": 0.05,
+            "threshold": 0.023715415019762844,
+            "thresholdRankOneBased": 191,
+            "calibrationSummary": {
+              "records": 200,
+              "meanSignedWitness": 0.0006521739130434785,
+              "meanAbsoluteSignedWitness": 0.008913043478260855,
+              "meanRawPlugInDFiniteOnly": 0.008297741569646007,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.007741144289045881,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.0037342395918537915
+            },
+            "heldOutSummary": {
+              "records": 200,
+              "meanSignedWitness": -0.00005928853754940712,
+              "meanAbsoluteSignedWitness": 0.008992094861660065,
+              "meanRawPlugInDFiniteOnly": 0.00870466863611182,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.00812920846282362,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.003879297108706641
+            },
+            "heldOutFalsePositiveRate": 0.035
+          }
+        },
+        "0.2": {
+          "achiralBiased": {
+            "model": {
+              "labels": "000111",
+              "p": 0.65,
+              "q": 0.25,
+              "stay": 0.1,
+              "noise": 0.2
+            },
+            "trueD4": 0,
+            "seedRanges": {
+              "calibration": [
+                20100000,
+                20100199
+              ],
+              "heldOut": [
+                20200000,
+                20200199
+              ]
+            },
+            "alpha": 0.05,
+            "threshold": 0.023715415019762844,
+            "thresholdRankOneBased": 191,
+            "calibrationSummary": {
+              "records": 200,
+              "meanSignedWitness": -0.0007114624505928858,
+              "meanAbsoluteSignedWitness": 0.008379446640316188,
+              "meanRawPlugInDFiniteOnly": 0.009612282156245384,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.008889869689784296,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.004358864880806437
+            },
+            "heldOutSummary": {
+              "records": 200,
+              "meanSignedWitness": -0.00011857707509881404,
+              "meanAbsoluteSignedWitness": 0.007667984189723305,
+              "meanRawPlugInDFiniteOnly": 0.007128149579500757,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.006627335057527204,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.004071555078559561
+            },
+            "heldOutFalsePositiveRate": 0.01
+          },
+          "equilibriumChiralLabels": {
+            "model": {
+              "labels": "001011",
+              "p": 0.45,
+              "q": 0.45,
+              "stay": 0.1,
+              "noise": 0.2
+            },
+            "trueD4": 0,
+            "seedRanges": {
+              "calibration": [
+                21100000,
+                21100199
+              ],
+              "heldOut": [
+                21200000,
+                21200199
+              ]
+            },
+            "alpha": 0.05,
+            "threshold": 0.023715415019762844,
+            "thresholdRankOneBased": 191,
+            "calibrationSummary": {
+              "records": 200,
+              "meanSignedWitness": 0.0026877470355731233,
+              "meanAbsoluteSignedWitness": 0.009920948616600778,
+              "meanRawPlugInDFiniteOnly": 0.010092815525212073,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.009443856341921809,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.004564566398730778
+            },
+            "heldOutSummary": {
+              "records": 200,
+              "meanSignedWitness": 0.001007905138339921,
+              "meanAbsoluteSignedWitness": 0.008873517786561251,
+              "meanRawPlugInDFiniteOnly": 0.008578672652151424,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.008028153728088919,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.0035658670484790154
+            },
+            "heldOutFalsePositiveRate": 0.03
+          }
+        },
+        "0.3": {
+          "achiralBiased": {
+            "model": {
+              "labels": "000111",
+              "p": 0.65,
+              "q": 0.25,
+              "stay": 0.1,
+              "noise": 0.3
+            },
+            "trueD4": 0,
+            "seedRanges": {
+              "calibration": [
+                30100000,
+                30100199
+              ],
+              "heldOut": [
+                30200000,
+                30200199
+              ]
+            },
+            "alpha": 0.05,
+            "threshold": 0.019762845849802372,
+            "thresholdRankOneBased": 191,
+            "calibrationSummary": {
+              "records": 200,
+              "meanSignedWitness": -0.0008498023715415018,
+              "meanAbsoluteSignedWitness": 0.008201581027667972,
+              "meanRawPlugInDFiniteOnly": 0.008148490453994956,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.0076140656092533445,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.004064052675065797
+            },
+            "heldOutSummary": {
+              "records": 200,
+              "meanSignedWitness": 0.000849802371541502,
+              "meanAbsoluteSignedWitness": 0.008596837944664013,
+              "meanRawPlugInDFiniteOnly": 0.008917835475349805,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.00832438477723902,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.0043744547245083264
+            },
+            "heldOutFalsePositiveRate": 0.05
+          },
+          "equilibriumChiralLabels": {
+            "model": {
+              "labels": "001011",
+              "p": 0.45,
+              "q": 0.45,
+              "stay": 0.1,
+              "noise": 0.3
+            },
+            "trueD4": 0,
+            "seedRanges": {
+              "calibration": [
+                31100000,
+                31100199
+              ],
+              "heldOut": [
+                31200000,
+                31200199
+              ]
+            },
+            "alpha": 0.05,
+            "threshold": 0.019762845849802372,
+            "thresholdRankOneBased": 191,
+            "calibrationSummary": {
+              "records": 200,
+              "meanSignedWitness": 0.000217391304347826,
+              "meanAbsoluteSignedWitness": 0.009901185770750977,
+              "meanRawPlugInDFiniteOnly": 0.009550079823517181,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.008951287259066038,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.005355562258463351
+            },
+            "heldOutSummary": {
+              "records": 200,
+              "meanSignedWitness": 0.0005928853754940715,
+              "meanAbsoluteSignedWitness": 0.009446640316205521,
+              "meanRawPlugInDFiniteOnly": 0.009914514228154361,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.009289834683020259,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.004165077877191503
+            },
+            "heldOutFalsePositiveRate": 0.08
+          }
+        },
+        "0.4": {
+          "achiralBiased": {
+            "model": {
+              "labels": "000111",
+              "p": 0.65,
+              "q": 0.25,
+              "stay": 0.1,
+              "noise": 0.4
+            },
+            "trueD4": 0,
+            "seedRanges": {
+              "calibration": [
+                40100000,
+                40100199
+              ],
+              "heldOut": [
+                40200000,
+                40200199
+              ]
+            },
+            "alpha": 0.05,
+            "threshold": 0.023715415019762844,
+            "thresholdRankOneBased": 191,
+            "calibrationSummary": {
+              "records": 200,
+              "meanSignedWitness": 0.0002766798418972333,
+              "meanAbsoluteSignedWitness": 0.009328063241106707,
+              "meanRawPlugInDFiniteOnly": 0.009572868706645954,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.008963611692609261,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.004792146031725733
+            },
+            "heldOutSummary": {
+              "records": 200,
+              "meanSignedWitness": 0.00037549407114624485,
+              "meanAbsoluteSignedWitness": 0.008399209486165992,
+              "meanRawPlugInDFiniteOnly": 0.008563037692547374,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.008008319394355467,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.003922289073071497
+            },
+            "heldOutFalsePositiveRate": 0.025
+          },
+          "equilibriumChiralLabels": {
+            "model": {
+              "labels": "001011",
+              "p": 0.45,
+              "q": 0.45,
+              "stay": 0.1,
+              "noise": 0.4
+            },
+            "trueD4": 0,
+            "seedRanges": {
+              "calibration": [
+                41100000,
+                41100199
+              ],
+              "heldOut": [
+                41200000,
+                41200199
+              ]
+            },
+            "alpha": 0.05,
+            "threshold": 0.019762845849802372,
+            "thresholdRankOneBased": 191,
+            "calibrationSummary": {
+              "records": 200,
+              "meanSignedWitness": -0.00029644268774703554,
+              "meanAbsoluteSignedWitness": 0.008992094861660062,
+              "meanRawPlugInDFiniteOnly": 0.008628967574972685,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.008085247101986189,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.003796217898538963
+            },
+            "heldOutSummary": {
+              "records": 200,
+              "meanSignedWitness": 0.0000790513833992096,
+              "meanAbsoluteSignedWitness": 0.008932806324110658,
+              "meanRawPlugInDFiniteOnly": 0.009039136012437938,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.008465322249115162,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.0034920484514579025
+            },
+            "heldOutFalsePositiveRate": 0.055
+          }
+        }
+      },
+      "alternative": [
+        {
+          "model": {
+            "labels": "001011",
+            "p": 0.65,
+            "q": 0.25,
+            "stay": 0.1,
+            "noise": 0
+          },
+          "theoreticalD4": 0.11988711366283569,
+          "seedRange": [
+            50000000,
+            50000199
+          ],
+          "summary": {
+            "records": 200,
+            "meanSignedWitness": 0.042806324110671944,
+            "meanAbsoluteSignedWitness": 0.04284584980237155,
+            "meanRawPlugInDFiniteOnly": 0.1370965946735047,
+            "rawPlugInInfiniteCount": 0,
+            "meanSmoothedDHalf": 0.12709015122821624,
+            "meanMissingReversePairs": 0,
+            "medianSmoothedDHalf": 0.12060030510712866
+          },
+          "powerByNullCalibration": {
+            "achiralBiased": 0.96,
+            "equilibriumChiralLabels": 0.92
+          }
+        },
+        {
+          "model": {
+            "labels": "001011",
+            "p": 0.65,
+            "q": 0.25,
+            "stay": 0.1,
+            "noise": 0.1
+          },
+          "theoreticalD4": 0.029837450909501226,
+          "seedRange": [
+            51000000,
+            51000199
+          ],
+          "summary": {
+            "records": 200,
+            "meanSignedWitness": 0.02239130434782605,
+            "meanAbsoluteSignedWitness": 0.022628458498023682,
+            "meanRawPlugInDFiniteOnly": 0.0403741519685089,
+            "rawPlugInInfiniteCount": 0,
+            "meanSmoothedDHalf": 0.037757752322351346,
+            "meanMissingReversePairs": 0,
+            "medianSmoothedDHalf": 0.032044429230396076
+          },
+          "powerByNullCalibration": {
+            "achiralBiased": 0.55,
+            "equilibriumChiralLabels": 0.375
+          }
+        },
+        {
+          "model": {
+            "labels": "001011",
+            "p": 0.65,
+            "q": 0.25,
+            "stay": 0.1,
+            "noise": 0.2
+          },
+          "theoreticalD4": 0.005315599603336963,
+          "seedRange": [
+            52000000,
+            52000199
+          ],
+          "summary": {
+            "records": 200,
+            "meanSignedWitness": 0.011086956521739117,
+            "meanAbsoluteSignedWitness": 0.013221343873517756,
+            "meanRawPlugInDFiniteOnly": 0.018564434002922806,
+            "rawPlugInInfiniteCount": 0,
+            "meanSmoothedDHalf": 0.017369130607328684,
+            "meanMissingReversePairs": 0,
+            "medianSmoothedDHalf": 0.010584734187378026
+          },
+          "powerByNullCalibration": {
+            "achiralBiased": 0.125,
+            "equilibriumChiralLabels": 0.125
+          }
+        },
+        {
+          "model": {
+            "labels": "001011",
+            "p": 0.65,
+            "q": 0.25,
+            "stay": 0.1,
+            "noise": 0.3
+          },
+          "theoreticalD4": 0.0004756326284332955,
+          "seedRange": [
+            53000000,
+            53000199
+          ],
+          "summary": {
+            "records": 200,
+            "meanSignedWitness": 0.0026086956521739137,
+            "meanAbsoluteSignedWitness": 0.009525691699604731,
+            "meanRawPlugInDFiniteOnly": 0.010031722295662585,
+            "rawPlugInInfiniteCount": 0,
+            "meanSmoothedDHalf": 0.009398115837571594,
+            "meanMissingReversePairs": 0,
+            "medianSmoothedDHalf": 0.0036694603657944505
+          },
+          "powerByNullCalibration": {
+            "achiralBiased": 0.075,
+            "equilibriumChiralLabels": 0.075
+          }
+        },
+        {
+          "model": {
+            "labels": "001011",
+            "p": 0.65,
+            "q": 0.25,
+            "stay": 0.1,
+            "noise": 0.4
+          },
+          "theoreticalD4": 0.000007574113120316341,
+          "seedRange": [
+            54000000,
+            54000199
+          ],
+          "summary": {
+            "records": 200,
+            "meanSignedWitness": -0.00043478260869565186,
+            "meanAbsoluteSignedWitness": 0.008893280632411054,
+            "meanRawPlugInDFiniteOnly": 0.008853166566956425,
+            "rawPlugInInfiniteCount": 0,
+            "meanSmoothedDHalf": 0.008295368065573435,
+            "meanMissingReversePairs": 0,
+            "medianSmoothedDHalf": 0.003747782659996817
+          },
+          "powerByNullCalibration": {
+            "achiralBiased": 0.04,
+            "equilibriumChiralLabels": 0.055
+          }
+        }
+      ]
+    },
+    {
+      "recordLength": 1024,
+      "repetitionsPerSplit": 200,
+      "blockLength": 4,
+      "nullsByNoise": {
+        "0": {
+          "achiralBiased": {
+            "model": {
+              "labels": "000111",
+              "p": 0.65,
+              "q": 0.25,
+              "stay": 0.1,
+              "noise": 0
+            },
+            "trueD4": 0,
+            "seedRanges": {
+              "calibration": [
+                110000,
+                110199
+              ],
+              "heldOut": [
+                210000,
+                210199
+              ]
+            },
+            "alpha": 0.05,
+            "threshold": 0.00881488736532811,
+            "thresholdRankOneBased": 191,
+            "calibrationSummary": {
+              "records": 200,
+              "meanSignedWitness": 0.00024485798237022517,
+              "meanAbsoluteSignedWitness": 0.0036826640548481924,
+              "meanRawPlugInDFiniteOnly": 0.0026282994003171715,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.0025634460201910863,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.0013038536814858675
+            },
+            "heldOutSummary": {
+              "records": 200,
+              "meanSignedWitness": -0.0001811949069539665,
+              "meanAbsoluteSignedWitness": 0.003374142997061708,
+              "meanRawPlugInDFiniteOnly": 0.0022817897802253203,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.0022258094400156277,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.001063777110310335
+            },
+            "heldOutFalsePositiveRate": 0.025
+          },
+          "equilibriumChiralLabels": {
+            "model": {
+              "labels": "001011",
+              "p": 0.45,
+              "q": 0.45,
+              "stay": 0.1,
+              "noise": 0
+            },
+            "trueD4": 0,
+            "seedRanges": {
+              "calibration": [
+                1110000,
+                1110199
+              ],
+              "heldOut": [
+                1210000,
+                1210199
+              ]
+            },
+            "alpha": 0.05,
+            "threshold": 0.009794319294809012,
+            "thresholdRankOneBased": 191,
+            "calibrationSummary": {
+              "records": 200,
+              "meanSignedWitness": 0.0005484818805093047,
+              "meanAbsoluteSignedWitness": 0.004094025465230169,
+              "meanRawPlugInDFiniteOnly": 0.0018848735813302006,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.001850311610010027,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.000743200191135852
+            },
+            "heldOutSummary": {
+              "records": 200,
+              "meanSignedWitness": -0.0004162585700293827,
+              "meanAbsoluteSignedWitness": 0.00426542605288933,
+              "meanRawPlugInDFiniteOnly": 0.0020161006078101796,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.001978501832440207,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.0008045214038923997
+            },
+            "heldOutFalsePositiveRate": 0.065
+          }
+        },
+        "0.1": {
+          "achiralBiased": {
+            "model": {
+              "labels": "000111",
+              "p": 0.65,
+              "q": 0.25,
+              "stay": 0.1,
+              "noise": 0.1
+            },
+            "trueD4": 0,
+            "seedRanges": {
+              "calibration": [
+                10110000,
+                10110199
+              ],
+              "heldOut": [
+                10210000,
+                10210199
+              ]
+            },
+            "alpha": 0.05,
+            "threshold": 0.009794319294809012,
+            "thresholdRankOneBased": 191,
+            "calibrationSummary": {
+              "records": 200,
+              "meanSignedWitness": 0.00008325171400587684,
+              "meanAbsoluteSignedWitness": 0.0038148873653281127,
+              "meanRawPlugInDFiniteOnly": 0.0022112624653091335,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.002168670117829078,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.0008525169268859704
+            },
+            "heldOutSummary": {
+              "records": 200,
+              "meanSignedWitness": -0.000014691478942213538,
+              "meanAbsoluteSignedWitness": 0.003991185112634677,
+              "meanRawPlugInDFiniteOnly": 0.002397347834526075,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.002351461405823137,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.0009498901625476809
+            },
+            "heldOutFalsePositiveRate": 0.05
+          },
+          "equilibriumChiralLabels": {
+            "model": {
+              "labels": "001011",
+              "p": 0.45,
+              "q": 0.45,
+              "stay": 0.1,
+              "noise": 0.1
+            },
+            "trueD4": 0,
+            "seedRanges": {
+              "calibration": [
+                11110000,
+                11110199
+              ],
+              "heldOut": [
+                11210000,
+                11210199
+              ]
+            },
+            "alpha": 0.05,
+            "threshold": 0.009794319294809012,
+            "thresholdRankOneBased": 191,
+            "calibrationSummary": {
+              "records": 200,
+              "meanSignedWitness": 0.00030852105778648385,
+              "meanAbsoluteSignedWitness": 0.004549461312438788,
+              "meanRawPlugInDFiniteOnly": 0.0020015923937208614,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.0019683307241742808,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.0011333014238023777
+            },
+            "heldOutSummary": {
+              "records": 200,
+              "meanSignedWitness": -0.0003868756121449558,
+              "meanAbsoluteSignedWitness": 0.004412340842311466,
+              "meanRawPlugInDFiniteOnly": 0.001951288436388712,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.0019190034469526206,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.0008811469170438314
+            },
+            "heldOutFalsePositiveRate": 0.065
+          }
+        },
+        "0.2": {
+          "achiralBiased": {
+            "model": {
+              "labels": "000111",
+              "p": 0.65,
+              "q": 0.25,
+              "stay": 0.1,
+              "noise": 0.2
+            },
+            "trueD4": 0,
+            "seedRanges": {
+              "calibration": [
+                20110000,
+                20110199
+              ],
+              "heldOut": [
+                20210000,
+                20210199
+              ]
+            },
+            "alpha": 0.05,
+            "threshold": 0.009794319294809012,
+            "thresholdRankOneBased": 191,
+            "calibrationSummary": {
+              "records": 200,
+              "meanSignedWitness": -0.0003623898139079335,
+              "meanAbsoluteSignedWitness": 0.004094025465230171,
+              "meanRawPlugInDFiniteOnly": 0.0020863149283661983,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.0020504429427518705,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.000815698908830514
+            },
+            "heldOutSummary": {
+              "records": 200,
+              "meanSignedWitness": 0.0004995102840352592,
+              "meanAbsoluteSignedWitness": 0.004142997061704215,
+              "meanRawPlugInDFiniteOnly": 0.0020594013850211133,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.002023865730554171,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.0009115356050605388
+            },
+            "heldOutFalsePositiveRate": 0.035
+          },
+          "equilibriumChiralLabels": {
+            "model": {
+              "labels": "001011",
+              "p": 0.45,
+              "q": 0.45,
+              "stay": 0.1,
+              "noise": 0.2
+            },
+            "trueD4": 0,
+            "seedRanges": {
+              "calibration": [
+                21110000,
+                21110199
+              ],
+              "heldOut": [
+                21210000,
+                21210199
+              ]
+            },
+            "alpha": 0.05,
+            "threshold": 0.011753183153770812,
+            "thresholdRankOneBased": 191,
+            "calibrationSummary": {
+              "records": 200,
+              "meanSignedWitness": -0.00015181194906953952,
+              "meanAbsoluteSignedWitness": 0.004412340842311466,
+              "meanRawPlugInDFiniteOnly": 0.0019848236463458975,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.0019535310786027086,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.0008449501572490261
+            },
+            "heldOutSummary": {
+              "records": 200,
+              "meanSignedWitness": 0.00019588638589618034,
+              "meanAbsoluteSignedWitness": 0.004720861900097948,
+              "meanRawPlugInDFiniteOnly": 0.002240113411990928,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.0022049692891507526,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.0009716832269747603
+            },
+            "heldOutFalsePositiveRate": 0.04
+          }
+        },
+        "0.3": {
+          "achiralBiased": {
+            "model": {
+              "labels": "000111",
+              "p": 0.65,
+              "q": 0.25,
+              "stay": 0.1,
+              "noise": 0.3
+            },
+            "trueD4": 0,
+            "seedRanges": {
+              "calibration": [
+                30110000,
+                30110199
+              ],
+              "heldOut": [
+                30210000,
+                30210199
+              ]
+            },
+            "alpha": 0.05,
+            "threshold": 0.010773751224289911,
+            "thresholdRankOneBased": 191,
+            "calibrationSummary": {
+              "records": 200,
+              "meanSignedWitness": -0.0004505386875612146,
+              "meanAbsoluteSignedWitness": 0.004397649363369253,
+              "meanRawPlugInDFiniteOnly": 0.002197309385287364,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.002161416550866451,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.0010228314967962544
+            },
+            "heldOutSummary": {
+              "records": 200,
+              "meanSignedWitness": 0.00006856023506366315,
+              "meanAbsoluteSignedWitness": 0.0043584720861900164,
+              "meanRawPlugInDFiniteOnly": 0.002147714214187704,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.0021126870559793594,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.0009040028847835662
+            },
+            "heldOutFalsePositiveRate": 0.05
+          },
+          "equilibriumChiralLabels": {
+            "model": {
+              "labels": "001011",
+              "p": 0.45,
+              "q": 0.45,
+              "stay": 0.1,
+              "noise": 0.3
+            },
+            "trueD4": 0,
+            "seedRanges": {
+              "calibration": [
+                31110000,
+                31110199
+              ],
+              "heldOut": [
+                31210000,
+                31210199
+              ]
+            },
+            "alpha": 0.05,
+            "threshold": 0.011753183153770812,
+            "thresholdRankOneBased": 191,
+            "calibrationSummary": {
+              "records": 200,
+              "meanSignedWitness": 0.00004897159647404502,
+              "meanAbsoluteSignedWitness": 0.004740450538687568,
+              "meanRawPlugInDFiniteOnly": 0.0022181222481853905,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.0021835991096136372,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.001119221674161234
+            },
+            "heldOutSummary": {
+              "records": 200,
+              "meanSignedWitness": -0.000024485798237022543,
+              "meanAbsoluteSignedWitness": 0.004745347698334967,
+              "meanRawPlugInDFiniteOnly": 0.0020916604437110874,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.002059119946221682,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.0009763044813277929
+            },
+            "heldOutFalsePositiveRate": 0.015
+          }
+        },
+        "0.4": {
+          "achiralBiased": {
+            "model": {
+              "labels": "000111",
+              "p": 0.65,
+              "q": 0.25,
+              "stay": 0.1,
+              "noise": 0.4
+            },
+            "trueD4": 0,
+            "seedRanges": {
+              "calibration": [
+                40110000,
+                40110199
+              ],
+              "heldOut": [
+                40210000,
+                40210199
+              ]
+            },
+            "alpha": 0.05,
+            "threshold": 0.011753183153770812,
+            "thresholdRankOneBased": 191,
+            "calibrationSummary": {
+              "records": 200,
+              "meanSignedWitness": 0.00030852105778648385,
+              "meanAbsoluteSignedWitness": 0.004598432908912834,
+              "meanRawPlugInDFiniteOnly": 0.0022195583706763654,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.0021844553526720804,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.000941436053639964
+            },
+            "heldOutSummary": {
+              "records": 200,
+              "meanSignedWitness": -0.0004064642507345737,
+              "meanAbsoluteSignedWitness": 0.004559255631733601,
+              "meanRawPlugInDFiniteOnly": 0.0021685792885263303,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.0021342333705413625,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.0010009433987260821
+            },
+            "heldOutFalsePositiveRate": 0.025
+          },
+          "equilibriumChiralLabels": {
+            "model": {
+              "labels": "001011",
+              "p": 0.45,
+              "q": 0.45,
+              "stay": 0.1,
+              "noise": 0.4
+            },
+            "trueD4": 0,
+            "seedRanges": {
+              "calibration": [
+                41110000,
+                41110199
+              ],
+              "heldOut": [
+                41210000,
+                41210199
+              ]
+            },
+            "alpha": 0.05,
+            "threshold": 0.010773751224289911,
+            "thresholdRankOneBased": 191,
+            "calibrationSummary": {
+              "records": 200,
+              "meanSignedWitness": -0.00031341821743388837,
+              "meanAbsoluteSignedWitness": 0.004534769833496577,
+              "meanRawPlugInDFiniteOnly": 0.0020448121213519745,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.002012901797183643,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.0009860132770449727
+            },
+            "heldOutSummary": {
+              "records": 200,
+              "meanSignedWitness": 0.0005190989226248776,
+              "meanAbsoluteSignedWitness": 0.004133202742409403,
+              "meanRawPlugInDFiniteOnly": 0.0016755047252079392,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.0016494134442480396,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.0007700507088113486
+            },
+            "heldOutFalsePositiveRate": 0.03
+          }
+        }
+      },
+      "alternative": [
+        {
+          "model": {
+            "labels": "001011",
+            "p": 0.65,
+            "q": 0.25,
+            "stay": 0.1,
+            "noise": 0
+          },
+          "theoreticalD4": 0.11988711366283569,
+          "seedRange": [
+            50010000,
+            50010199
+          ],
+          "summary": {
+            "records": 200,
+            "meanSignedWitness": 0.043506366307541615,
+            "meanAbsoluteSignedWitness": 0.043506366307541615,
+            "meanRawPlugInDFiniteOnly": 0.1255802853730819,
+            "rawPlugInInfiniteCount": 0,
+            "meanSmoothedDHalf": 0.12336349053190736,
+            "meanMissingReversePairs": 0,
+            "medianSmoothedDHalf": 0.12033207822430217
+          },
+          "powerByNullCalibration": {
+            "achiralBiased": 1,
+            "equilibriumChiralLabels": 1
+          }
+        },
+        {
+          "model": {
+            "labels": "001011",
+            "p": 0.65,
+            "q": 0.25,
+            "stay": 0.1,
+            "noise": 0.1
+          },
+          "theoreticalD4": 0.029837450909501226,
+          "seedRange": [
+            51010000,
+            51010199
+          ],
+          "summary": {
+            "records": 200,
+            "meanSignedWitness": 0.021498530852105766,
+            "meanAbsoluteSignedWitness": 0.021498530852105766,
+            "meanRawPlugInDFiniteOnly": 0.030990244328671278,
+            "rawPlugInInfiniteCount": 0,
+            "meanSmoothedDHalf": 0.030495948145341928,
+            "meanMissingReversePairs": 0,
+            "medianSmoothedDHalf": 0.029964974818539845
+          },
+          "powerByNullCalibration": {
+            "achiralBiased": 0.94,
+            "equilibriumChiralLabels": 0.94
+          }
+        },
+        {
+          "model": {
+            "labels": "001011",
+            "p": 0.65,
+            "q": 0.25,
+            "stay": 0.1,
+            "noise": 0.2
+          },
+          "theoreticalD4": 0.005315599603336963,
+          "seedRange": [
+            52010000,
+            52010199
+          ],
+          "summary": {
+            "records": 200,
+            "meanSignedWitness": 0.00889813907933399,
+            "meanAbsoluteSignedWitness": 0.009231145935357498,
+            "meanRawPlugInDFiniteOnly": 0.006779313370574668,
+            "rawPlugInInfiniteCount": 0,
+            "meanSmoothedDHalf": 0.006674235369627423,
+            "meanMissingReversePairs": 0,
+            "medianSmoothedDHalf": 0.005373260997629385
+          },
+          "powerByNullCalibration": {
+            "achiralBiased": 0.425,
+            "equilibriumChiralLabels": 0.235
+          }
+        },
+        {
+          "model": {
+            "labels": "001011",
+            "p": 0.65,
+            "q": 0.25,
+            "stay": 0.1,
+            "noise": 0.3
+          },
+          "theoreticalD4": 0.0004756326284332955,
+          "seedRange": [
+            53010000,
+            53010199
+          ],
+          "summary": {
+            "records": 200,
+            "meanSignedWitness": 0.0033447600391772773,
+            "meanAbsoluteSignedWitness": 0.0053917727717923665,
+            "meanRawPlugInDFiniteOnly": 0.002800616636445102,
+            "rawPlugInInfiniteCount": 0,
+            "meanSmoothedDHalf": 0.0027571676493405826,
+            "meanMissingReversePairs": 0,
+            "medianSmoothedDHalf": 0.0011958245329916355
+          },
+          "powerByNullCalibration": {
+            "achiralBiased": 0.09,
+            "equilibriumChiralLabels": 0.07
+          }
+        },
+        {
+          "model": {
+            "labels": "001011",
+            "p": 0.65,
+            "q": 0.25,
+            "stay": 0.1,
+            "noise": 0.4
+          },
+          "theoreticalD4": 0.000007574113120316341,
+          "seedRange": [
+            54010000,
+            54010199
+          ],
+          "summary": {
+            "records": 200,
+            "meanSignedWitness": 0.001136141038197845,
+            "meanAbsoluteSignedWitness": 0.004250734573947116,
+            "meanRawPlugInDFiniteOnly": 0.0018673976695388647,
+            "rawPlugInInfiniteCount": 0,
+            "meanSmoothedDHalf": 0.0018382476790909583,
+            "meanMissingReversePairs": 0,
+            "medianSmoothedDHalf": 0.0008787441644264827
+          },
+          "powerByNullCalibration": {
+            "achiralBiased": 0.01,
+            "equilibriumChiralLabels": 0.04
+          }
+        }
+      ]
+    },
+    {
+      "recordLength": 4096,
+      "repetitionsPerSplit": 200,
+      "blockLength": 4,
+      "nullsByNoise": {
+        "0": {
+          "achiralBiased": {
+            "model": {
+              "labels": "000111",
+              "p": 0.65,
+              "q": 0.25,
+              "stay": 0.1,
+              "noise": 0
+            },
+            "trueD4": 0,
+            "seedRanges": {
+              "calibration": [
+                120000,
+                120199
+              ],
+              "heldOut": [
+                220000,
+                220199
+              ]
+            },
+            "alpha": 0.05,
+            "threshold": 0.004642071829953579,
+            "thresholdRankOneBased": 191,
+            "calibrationSummary": {
+              "records": 200,
+              "meanSignedWitness": -0.00003664793549963351,
+              "meanAbsoluteSignedWitness": 0.0018592719276814096,
+              "meanRawPlugInDFiniteOnly": 0.0006955005921133809,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.0006912295954457538,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.00032406329252493
+            },
+            "heldOutSummary": {
+              "records": 200,
+              "meanSignedWitness": -0.000014659174199853384,
+              "meanAbsoluteSignedWitness": 0.0018128512093818722,
+              "meanRawPlugInDFiniteOnly": 0.0006848386737830686,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.0006806071849604635,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.00025893915655620303
+            },
+            "heldOutFalsePositiveRate": 0.04
+          },
+          "equilibriumChiralLabels": {
+            "model": {
+              "labels": "001011",
+              "p": 0.45,
+              "q": 0.45,
+              "stay": 0.1,
+              "noise": 0
+            },
+            "trueD4": 0,
+            "seedRanges": {
+              "calibration": [
+                1120000,
+                1120199
+              ],
+              "heldOut": [
+                1220000,
+                1220199
+              ]
+            },
+            "alpha": 0.05,
+            "threshold": 0.004886391399951136,
+            "thresholdRankOneBased": 191,
+            "calibrationSummary": {
+              "records": 200,
+              "meanSignedWitness": 0.00006474468604935252,
+              "meanAbsoluteSignedWitness": 0.002065721964329345,
+              "meanRawPlugInDFiniteOnly": 0.00046124922437564095,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.00045912964412513015,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.00021624855331158881
+            },
+            "heldOutSummary": {
+              "records": 200,
+              "meanSignedWitness": -0.0001233813828487662,
+              "meanAbsoluteSignedWitness": 0.0020925971170290764,
+              "meanRawPlugInDFiniteOnly": 0.0004714393599462416,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.00046925455254795753,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.00021317620905644875
+            },
+            "heldOutFalsePositiveRate": 0.065
+          }
+        },
+        "0.1": {
+          "achiralBiased": {
+            "model": {
+              "labels": "000111",
+              "p": 0.65,
+              "q": 0.25,
+              "stay": 0.1,
+              "noise": 0.1
+            },
+            "trueD4": 0,
+            "seedRanges": {
+              "calibration": [
+                10120000,
+                10120199
+              ],
+              "heldOut": [
+                10220000,
+                10220199
+              ]
+            },
+            "alpha": 0.05,
+            "threshold": 0.004642071829953579,
+            "thresholdRankOneBased": 191,
+            "calibrationSummary": {
+              "records": 200,
+              "meanSignedWitness": -0.00005497190324945025,
+              "meanAbsoluteSignedWitness": 0.001943562179330567,
+              "meanRawPlugInDFiniteOnly": 0.0005200282390368562,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.0005175287749182892,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.00026215151053934254
+            },
+            "heldOutSummary": {
+              "records": 200,
+              "meanSignedWitness": 0.000002443195699975625,
+              "meanAbsoluteSignedWitness": 0.0019863181040801385,
+              "meanRawPlugInDFiniteOnly": 0.0005486815187871454,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.0005460505415755899,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.0002689623971040236
+            },
+            "heldOutFalsePositiveRate": 0.07
+          },
+          "equilibriumChiralLabels": {
+            "model": {
+              "labels": "001011",
+              "p": 0.45,
+              "q": 0.45,
+              "stay": 0.1,
+              "noise": 0.1
+            },
+            "trueD4": 0,
+            "seedRanges": {
+              "calibration": [
+                11120000,
+                11120199
+              ],
+              "heldOut": [
+                11220000,
+                11220199
+              ]
+            },
+            "alpha": 0.05,
+            "threshold": 0.00610798924993892,
+            "thresholdRankOneBased": 191,
+            "calibrationSummary": {
+              "records": 200,
+              "meanSignedWitness": 0.00010505741509894939,
+              "meanAbsoluteSignedWitness": 0.002372343024676277,
+              "meanRawPlugInDFiniteOnly": 0.0005579729632360626,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.0005556809944723127,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.0002821935133452859
+            },
+            "heldOutSummary": {
+              "records": 200,
+              "meanSignedWitness": 0.0002675299291473247,
+              "meanAbsoluteSignedWitness": 0.002175665770828244,
+              "meanRawPlugInDFiniteOnly": 0.00046838615306136024,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.0004664574191897478,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.00021954028105790932
+            },
+            "heldOutFalsePositiveRate": 0.015
+          }
+        },
+        "0.2": {
+          "achiralBiased": {
+            "model": {
+              "labels": "000111",
+              "p": 0.65,
+              "q": 0.25,
+              "stay": 0.1,
+              "noise": 0.2
+            },
+            "trueD4": 0,
+            "seedRanges": {
+              "calibration": [
+                20120000,
+                20120199
+              ],
+              "heldOut": [
+                20220000,
+                20220199
+              ]
+            },
+            "alpha": 0.05,
+            "threshold": 0.005619350109943806,
+            "thresholdRankOneBased": 191,
+            "calibrationSummary": {
+              "records": 200,
+              "meanSignedWitness": -0.00047031517224529703,
+              "meanAbsoluteSignedWitness": 0.0022049841192279514,
+              "meanRawPlugInDFiniteOnly": 0.000561768859108828,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.000559364798989564,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.0002774692532416614
+            },
+            "heldOutSummary": {
+              "records": 200,
+              "meanSignedWitness": -0.00020889323234791088,
+              "meanAbsoluteSignedWitness": 0.0020535059858294655,
+              "meanRawPlugInDFiniteOnly": 0.000502080351469164,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.0004999272061548715,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.00023929219805520242
+            },
+            "heldOutFalsePositiveRate": 0.03
+          },
+          "equilibriumChiralLabels": {
+            "model": {
+              "labels": "001011",
+              "p": 0.45,
+              "q": 0.45,
+              "stay": 0.1,
+              "noise": 0.2
+            },
+            "trueD4": 0,
+            "seedRanges": {
+              "calibration": [
+                21120000,
+                21120199
+              ],
+              "heldOut": [
+                21220000,
+                21220199
+              ]
+            },
+            "alpha": 0.05,
+            "threshold": 0.005863669679941363,
+            "thresholdRankOneBased": 191,
+            "calibrationSummary": {
+              "records": 200,
+              "meanSignedWitness": -0.0001392621548986073,
+              "meanAbsoluteSignedWitness": 0.0022208648912777937,
+              "meanRawPlugInDFiniteOnly": 0.0004907142975605034,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.0004887866413397791,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.0002172026978488767
+            },
+            "heldOutSummary": {
+              "records": 200,
+              "meanSignedWitness": 0.00011849499144881505,
+              "meanAbsoluteSignedWitness": 0.002011971658929881,
+              "meanRawPlugInDFiniteOnly": 0.0004134454364012311,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.0004118225277609635,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.0002015889499499955
+            },
+            "heldOutFalsePositiveRate": 0.02
+          }
+        },
+        "0.3": {
+          "achiralBiased": {
+            "model": {
+              "labels": "000111",
+              "p": 0.65,
+              "q": 0.25,
+              "stay": 0.1,
+              "noise": 0.3
+            },
+            "trueD4": 0,
+            "seedRanges": {
+              "calibration": [
+                30120000,
+                30120199
+              ],
+              "heldOut": [
+                30220000,
+                30220199
+              ]
+            },
+            "alpha": 0.05,
+            "threshold": 0.004642071829953579,
+            "thresholdRankOneBased": 191,
+            "calibrationSummary": {
+              "records": 200,
+              "meanSignedWitness": -0.00033105301734668945,
+              "meanAbsoluteSignedWitness": 0.002112142682628879,
+              "meanRawPlugInDFiniteOnly": 0.00047784538279254144,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.0004759146751503207,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.00021901471202425676
+            },
+            "heldOutSummary": {
+              "records": 200,
+              "meanSignedWitness": 0.00004275592474957241,
+              "meanAbsoluteSignedWitness": 0.002158563400928416,
+              "meanRawPlugInDFiniteOnly": 0.0005262956185467376,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.0005241667665311698,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.0001927412801499458
+            },
+            "heldOutFalsePositiveRate": 0.105
+          },
+          "equilibriumChiralLabels": {
+            "model": {
+              "labels": "001011",
+              "p": 0.45,
+              "q": 0.45,
+              "stay": 0.1,
+              "noise": 0.3
+            },
+            "trueD4": 0,
+            "seedRanges": {
+              "calibration": [
+                31120000,
+                31120199
+              ],
+              "heldOut": [
+                31220000,
+                31220199
+              ]
+            },
+            "alpha": 0.05,
+            "threshold": 0.005375030539946249,
+            "thresholdRankOneBased": 191,
+            "calibrationSummary": {
+              "records": 200,
+              "meanSignedWitness": -0.0002785243097972146,
+              "meanAbsoluteSignedWitness": 0.0021206938675787934,
+              "meanRawPlugInDFiniteOnly": 0.0004561609590884011,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.0004543928634049543,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.00018385554207175648
+            },
+            "heldOutSummary": {
+              "records": 200,
+              "meanSignedWitness": -0.00009161983874908381,
+              "meanAbsoluteSignedWitness": 0.0022880527730271202,
+              "meanRawPlugInDFiniteOnly": 0.0004973295180411258,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.0004953991270776625,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.00025143076051918774
+            },
+            "heldOutFalsePositiveRate": 0.035
+          }
+        },
+        "0.4": {
+          "achiralBiased": {
+            "model": {
+              "labels": "000111",
+              "p": 0.65,
+              "q": 0.25,
+              "stay": 0.1,
+              "noise": 0.4
+            },
+            "trueD4": 0,
+            "seedRanges": {
+              "calibration": [
+                40120000,
+                40120199
+              ],
+              "heldOut": [
+                40220000,
+                40220199
+              ]
+            },
+            "alpha": 0.05,
+            "threshold": 0.005375030539946249,
+            "thresholdRankOneBased": 191,
+            "calibrationSummary": {
+              "records": 200,
+              "meanSignedWitness": 0.0000867334473491327,
+              "meanAbsoluteSignedWitness": 0.0022074273149279263,
+              "meanRawPlugInDFiniteOnly": 0.0004970807247064009,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.0004951202717305449,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.00024388840493801367
+            },
+            "heldOutSummary": {
+              "records": 200,
+              "meanSignedWitness": 0.00036647935499633524,
+              "meanAbsoluteSignedWitness": 0.0023821158074761816,
+              "meanRawPlugInDFiniteOnly": 0.0005924168936623726,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.0005900830435442671,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.00025418533595894386
+            },
+            "heldOutFalsePositiveRate": 0.065
+          },
+          "equilibriumChiralLabels": {
+            "model": {
+              "labels": "001011",
+              "p": 0.45,
+              "q": 0.45,
+              "stay": 0.1,
+              "noise": 0.4
+            },
+            "trueD4": 0,
+            "seedRanges": {
+              "calibration": [
+                41120000,
+                41120199
+              ],
+              "heldOut": [
+                41220000,
+                41220199
+              ]
+            },
+            "alpha": 0.05,
+            "threshold": 0.00610798924993892,
+            "thresholdRankOneBased": 191,
+            "calibrationSummary": {
+              "records": 200,
+              "meanSignedWitness": 0.000018323967749816573,
+              "meanAbsoluteSignedWitness": 0.002410212558025899,
+              "meanRawPlugInDFiniteOnly": 0.0005820035036406941,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.0005797383078335329,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.00029172150145300986
+            },
+            "heldOutSummary": {
+              "records": 200,
+              "meanSignedWitness": -0.00007085267529929133,
+              "meanAbsoluteSignedWitness": 0.0021817737600781833,
+              "meanRawPlugInDFiniteOnly": 0.0004886199849459123,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.000486713328091623,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.000185163908772662
+            },
+            "heldOutFalsePositiveRate": 0.035
+          }
+        }
+      },
+      "alternative": [
+        {
+          "model": {
+            "labels": "001011",
+            "p": 0.65,
+            "q": 0.25,
+            "stay": 0.1,
+            "noise": 0
+          },
+          "theoreticalD4": 0.11988711366283569,
+          "seedRange": [
+            50020000,
+            50020199
+          ],
+          "summary": {
+            "records": 200,
+            "meanSignedWitness": 0.04319081358416809,
+            "meanAbsoluteSignedWitness": 0.04319081358416809,
+            "meanRawPlugInDFiniteOnly": 0.12128604342810842,
+            "rawPlugInInfiniteCount": 0,
+            "meanSmoothedDHalf": 0.12075534839519587,
+            "meanMissingReversePairs": 0,
+            "medianSmoothedDHalf": 0.1217056040575292
+          },
+          "powerByNullCalibration": {
+            "achiralBiased": 1,
+            "equilibriumChiralLabels": 1
+          }
+        },
+        {
+          "model": {
+            "labels": "001011",
+            "p": 0.65,
+            "q": 0.25,
+            "stay": 0.1,
+            "noise": 0.1
+          },
+          "theoreticalD4": 0.029837450909501226,
+          "seedRange": [
+            51020000,
+            51020199
+          ],
+          "summary": {
+            "records": 200,
+            "meanSignedWitness": 0.022374786220376253,
+            "meanAbsoluteSignedWitness": 0.022374786220376253,
+            "meanRawPlugInDFiniteOnly": 0.03128440886647195,
+            "rawPlugInInfiniteCount": 0,
+            "meanSmoothedDHalf": 0.031160340824728995,
+            "meanMissingReversePairs": 0,
+            "medianSmoothedDHalf": 0.030729512850951265
+          },
+          "powerByNullCalibration": {
+            "achiralBiased": 1,
+            "equilibriumChiralLabels": 1
+          }
+        },
+        {
+          "model": {
+            "labels": "001011",
+            "p": 0.65,
+            "q": 0.25,
+            "stay": 0.1,
+            "noise": 0.2
+          },
+          "theoreticalD4": 0.005315599603336963,
+          "seedRange": [
+            52020000,
+            52020199
+          ],
+          "summary": {
+            "records": 200,
+            "meanSignedWitness": 0.009205961397507938,
+            "meanAbsoluteSignedWitness": 0.009205961397507938,
+            "meanRawPlugInDFiniteOnly": 0.005704365606465439,
+            "rawPlugInInfiniteCount": 0,
+            "meanSmoothedDHalf": 0.005682319359718092,
+            "meanMissingReversePairs": 0,
+            "medianSmoothedDHalf": 0.005250514735883853
+          },
+          "powerByNullCalibration": {
+            "achiralBiased": 0.885,
+            "equilibriumChiralLabels": 0.88
+          }
+        },
+        {
+          "model": {
+            "labels": "001011",
+            "p": 0.65,
+            "q": 0.25,
+            "stay": 0.1,
+            "noise": 0.3
+          },
+          "theoreticalD4": 0.0004756326284332955,
+          "seedRange": [
+            53020000,
+            53020199
+          ],
+          "summary": {
+            "records": 200,
+            "meanSignedWitness": 0.0023075983386269244,
+            "meanAbsoluteSignedWitness": 0.002903738089420964,
+            "meanRawPlugInDFiniteOnly": 0.0008001942614963172,
+            "rawPlugInInfiniteCount": 0,
+            "meanSmoothedDHalf": 0.0007971013558347862,
+            "meanMissingReversePairs": 0,
+            "medianSmoothedDHalf": 0.0003953766683368431
+          },
+          "powerByNullCalibration": {
+            "achiralBiased": 0.185,
+            "equilibriumChiralLabels": 0.115
+          }
+        },
+        {
+          "model": {
+            "labels": "001011",
+            "p": 0.65,
+            "q": 0.25,
+            "stay": 0.1,
+            "noise": 0.4
+          },
+          "theoreticalD4": 0.000007574113120316341,
+          "seedRange": [
+            54020000,
+            54020199
+          ],
+          "summary": {
+            "records": 200,
+            "meanSignedWitness": 0.0005741509894942587,
+            "meanAbsoluteSignedWitness": 0.002291717566577083,
+            "meanRawPlugInDFiniteOnly": 0.00049478832668854,
+            "rawPlugInInfiniteCount": 0,
+            "meanSmoothedDHalf": 0.0004928649513902122,
+            "meanMissingReversePairs": 0,
+            "medianSmoothedDHalf": 0.00023339981133871666
+          },
+          "powerByNullCalibration": {
+            "achiralBiased": 0.03,
+            "equilibriumChiralLabels": 0.02
+          }
+        }
+      ]
+    },
+    {
+      "recordLength": 16384,
+      "repetitionsPerSplit": 60,
+      "blockLength": 4,
+      "nullsByNoise": {
+        "0": {
+          "achiralBiased": {
+            "model": {
+              "labels": "000111",
+              "p": 0.65,
+              "q": 0.25,
+              "stay": 0.1,
+              "noise": 0
+            },
+            "trueD4": 0,
+            "seedRanges": {
+              "calibration": [
+                130000,
+                130059
+              ],
+              "heldOut": [
+                230000,
+                230059
+              ]
+            },
+            "alpha": 0.05,
+            "threshold": 0.0026860387033758623,
+            "thresholdRankOneBased": 58,
+            "calibrationSummary": {
+              "records": 60,
+              "meanSignedWitness": 0.00012005779052967862,
+              "meanAbsoluteSignedWitness": 0.0009055206234865591,
+              "meanRawPlugInDFiniteOnly": 0.00016595532607980104,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.0001657015302598103,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.0000774705879859251
+            },
+            "heldOutSummary": {
+              "records": 60,
+              "meanSignedWitness": -0.00001933133915308382,
+              "meanAbsoluteSignedWitness": 0.0008577009950552464,
+              "meanRawPlugInDFiniteOnly": 0.00013997928806023429,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.00013976645507046557,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.00007206647386255512
+            },
+            "heldOutFalsePositiveRate": 0.016666666666666666
+          },
+          "equilibriumChiralLabels": {
+            "model": {
+              "labels": "001011",
+              "p": 0.45,
+              "q": 0.45,
+              "stay": 0.1,
+              "noise": 0
+            },
+            "trueD4": 0,
+            "seedRanges": {
+              "calibration": [
+                1130000,
+                1130059
+              ],
+              "heldOut": [
+                1230000,
+                1230059
+              ]
+            },
+            "alpha": 0.05,
+            "threshold": 0.0026860387033758623,
+            "thresholdRankOneBased": 58,
+            "calibrationSummary": {
+              "records": 60,
+              "meanSignedWitness": -0.00002034877805587775,
+              "meanAbsoluteSignedWitness": 0.0010479620698777032,
+              "meanRawPlugInDFiniteOnly": 0.00011598483574028905,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.00011585078234839398,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.000054530363505413204
+            },
+            "heldOutSummary": {
+              "records": 60,
+              "meanSignedWitness": 0.00010276132918218263,
+              "meanAbsoluteSignedWitness": 0.0012158394888386946,
+              "meanRawPlugInDFiniteOnly": 0.00014199450245396705,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.0001418301780175643,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.0000989252422635787
+            },
+            "heldOutFalsePositiveRate": 0.03333333333333333
+          }
+        },
+        "0.1": {
+          "achiralBiased": {
+            "model": {
+              "labels": "000111",
+              "p": 0.65,
+              "q": 0.25,
+              "stay": 0.1,
+              "noise": 0.1
+            },
+            "trueD4": 0,
+            "seedRanges": {
+              "calibration": [
+                10130000,
+                10130059
+              ],
+              "heldOut": [
+                10230000,
+                10230059
+              ]
+            },
+            "alpha": 0.05,
+            "threshold": 0.002380807032537696,
+            "thresholdRankOneBased": 58,
+            "calibrationSummary": {
+              "records": 60,
+              "meanSignedWitness": 0.00008444742893189268,
+              "meanAbsoluteSignedWitness": 0.0009228170848340553,
+              "meanRawPlugInDFiniteOnly": 0.00012670809346600683,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.0001265562615968967,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.00004058143942930704
+            },
+            "heldOutSummary": {
+              "records": 60,
+              "meanSignedWitness": 0.0001821215636001058,
+              "meanAbsoluteSignedWitness": 0.0010611887756140235,
+              "meanRawPlugInDFiniteOnly": 0.00013476043042584762,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.00013459891479500856,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.0001024988091576771
+            },
+            "heldOutFalsePositiveRate": 0
+          },
+          "equilibriumChiralLabels": {
+            "model": {
+              "labels": "001011",
+              "p": 0.45,
+              "q": 0.45,
+              "stay": 0.1,
+              "noise": 0.1
+            },
+            "trueD4": 0,
+            "seedRanges": {
+              "calibration": [
+                11130000,
+                11130059
+              ],
+              "heldOut": [
+                11230000,
+                11230059
+              ]
+            },
+            "alpha": 0.05,
+            "threshold": 0.0028081313717111286,
+            "thresholdRankOneBased": 58,
+            "calibrationSummary": {
+              "records": 60,
+              "meanSignedWitness": 0.00008851718454306825,
+              "meanAbsoluteSignedWitness": 0.0011425838878375348,
+              "meanRawPlugInDFiniteOnly": 0.0001323999432910345,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.00013226366231069482,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.00006253597397567231
+            },
+            "heldOutSummary": {
+              "records": 60,
+              "meanSignedWitness": -0.000004069755611175526,
+              "meanAbsoluteSignedWitness": 0.001204647660907962,
+              "meanRawPlugInDFiniteOnly": 0.00014200605085962304,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.00014185961130318994,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.00006069127809791994
+            },
+            "heldOutFalsePositiveRate": 0.08333333333333333
+          }
+        },
+        "0.2": {
+          "achiralBiased": {
+            "model": {
+              "labels": "000111",
+              "p": 0.65,
+              "q": 0.25,
+              "stay": 0.1,
+              "noise": 0.2
+            },
+            "trueD4": 0,
+            "seedRanges": {
+              "calibration": [
+                20130000,
+                20130059
+              ],
+              "heldOut": [
+                20230000,
+                20230059
+              ]
+            },
+            "alpha": 0.05,
+            "threshold": 0.002624992369208229,
+            "thresholdRankOneBased": 58,
+            "calibrationSummary": {
+              "records": 60,
+              "meanSignedWitness": -0.000012209266833526623,
+              "meanAbsoluteSignedWitness": 0.0010825549925726952,
+              "meanRawPlugInDFiniteOnly": 0.00013045067030298472,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.00013031084668053936,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.00009861603800939478
+            },
+            "heldOutSummary": {
+              "records": 60,
+              "meanSignedWitness": 0.00015973790773864035,
+              "meanAbsoluteSignedWitness": 0.0009940378080296275,
+              "meanRawPlugInDFiniteOnly": 0.00011299469158962716,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.00011287336036458862,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.00007073035220565759
+            },
+            "heldOutFalsePositiveRate": 0.03333333333333333
+          },
+          "equilibriumChiralLabels": {
+            "model": {
+              "labels": "001011",
+              "p": 0.45,
+              "q": 0.45,
+              "stay": 0.1,
+              "noise": 0.2
+            },
+            "trueD4": 0,
+            "seedRanges": {
+              "calibration": [
+                21130000,
+                21130059
+              ],
+              "heldOut": [
+                21230000,
+                21230059
+              ]
+            },
+            "alpha": 0.05,
+            "threshold": 0.002441853366705329,
+            "thresholdRankOneBased": 58,
+            "calibrationSummary": {
+              "records": 60,
+              "meanSignedWitness": 0.00010784852369615204,
+              "meanAbsoluteSignedWitness": 0.0011191827930732755,
+              "meanRawPlugInDFiniteOnly": 0.00011795381292490419,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.00011783802221907174,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.000055048443837502984
+            },
+            "heldOutSummary": {
+              "records": 60,
+              "meanSignedWitness": 0.00032151069328286835,
+              "meanAbsoluteSignedWitness": 0.001239240583602954,
+              "meanRawPlugInDFiniteOnly": 0.00013507405184182567,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.00013494182864387546,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.00008982885699905349
+            },
+            "heldOutFalsePositiveRate": 0.08333333333333333
+          }
+        },
+        "0.3": {
+          "achiralBiased": {
+            "model": {
+              "labels": "000111",
+              "p": 0.65,
+              "q": 0.25,
+              "stay": 0.1,
+              "noise": 0.3
+            },
+            "trueD4": 0,
+            "seedRanges": {
+              "calibration": [
+                30130000,
+                30130059
+              ],
+              "heldOut": [
+                30230000,
+                30230059
+              ]
+            },
+            "alpha": 0.05,
+            "threshold": 0.002563946035040596,
+            "thresholdRankOneBased": 58,
+            "calibrationSummary": {
+              "records": 60,
+              "meanSignedWitness": 0.0001821215636001059,
+              "meanAbsoluteSignedWitness": 0.0010062470748631541,
+              "meanRawPlugInDFiniteOnly": 0.00010423461700201253,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.00010412916421630037,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.00006509771410979844
+            },
+            "heldOutSummary": {
+              "records": 60,
+              "meanSignedWitness": -0.0000061046334167632945,
+              "meanAbsoluteSignedWitness": 0.0012229615611582519,
+              "meanRawPlugInDFiniteOnly": 0.00014789324352034933,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.00014774377329520677,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.00008281707815325592
+            },
+            "heldOutFalsePositiveRate": 0.08333333333333333
+          },
+          "equilibriumChiralLabels": {
+            "model": {
+              "labels": "001011",
+              "p": 0.45,
+              "q": 0.45,
+              "stay": 0.1,
+              "noise": 0.3
+            },
+            "trueD4": 0,
+            "seedRanges": {
+              "calibration": [
+                31130000,
+                31130059
+              ],
+              "heldOut": [
+                31230000,
+                31230059
+              ]
+            },
+            "alpha": 0.05,
+            "threshold": 0.0027470850375434955,
+            "thresholdRankOneBased": 58,
+            "calibrationSummary": {
+              "records": 60,
+              "meanSignedWitness": 0.00008342999002909873,
+              "meanAbsoluteSignedWitness": 0.0011232525486844509,
+              "meanRawPlugInDFiniteOnly": 0.00013095181158000868,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.0001308248676542175,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.000039714698917725364
+            },
+            "heldOutSummary": {
+              "records": 60,
+              "meanSignedWitness": 0.0004781962843131268,
+              "meanAbsoluteSignedWitness": 0.0010561015811000542,
+              "meanRawPlugInDFiniteOnly": 0.00010570787679567793,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.00010560533565001095,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.00006251960769355318
+            },
+            "heldOutFalsePositiveRate": 0.05
+          }
+        },
+        "0.4": {
+          "achiralBiased": {
+            "model": {
+              "labels": "000111",
+              "p": 0.65,
+              "q": 0.25,
+              "stay": 0.1,
+              "noise": 0.4
+            },
+            "trueD4": 0,
+            "seedRanges": {
+              "calibration": [
+                40130000,
+                40130059
+              ],
+              "heldOut": [
+                40230000,
+                40230059
+              ]
+            },
+            "alpha": 0.05,
+            "threshold": 0.0029302240400463954,
+            "thresholdRankOneBased": 58,
+            "calibrationSummary": {
+              "records": 60,
+              "meanSignedWitness": -0.00018212156360010578,
+              "meanAbsoluteSignedWitness": 0.0011547931546710612,
+              "meanRawPlugInDFiniteOnly": 0.00014201668896960507,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.0001418771524631965,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.00006161099582810231
+            },
+            "heldOutSummary": {
+              "records": 60,
+              "meanSignedWitness": -0.00010886596259894596,
+              "meanAbsoluteSignedWitness": 0.0013460716683963122,
+              "meanRawPlugInDFiniteOnly": 0.0001664212350544719,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.00016625739175718228,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.00010210076903783127
+            },
+            "heldOutFalsePositiveRate": 0.06666666666666667
+          },
+          "equilibriumChiralLabels": {
+            "model": {
+              "labels": "001011",
+              "p": 0.45,
+              "q": 0.45,
+              "stay": 0.1,
+              "noise": 0.4
+            },
+            "trueD4": 0,
+            "seedRanges": {
+              "calibration": [
+                41130000,
+                41130059
+              ],
+              "heldOut": [
+                41230000,
+                41230059
+              ]
+            },
+            "alpha": 0.05,
+            "threshold": 0.003418594713387461,
+            "thresholdRankOneBased": 58,
+            "calibrationSummary": {
+              "records": 60,
+              "meanSignedWitness": -0.00010581364589056431,
+              "meanAbsoluteSignedWitness": 0.0011720896160185574,
+              "meanRawPlugInDFiniteOnly": 0.00014093008853748607,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.00014079292130547792,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.0000598665350238867
+            },
+            "heldOutSummary": {
+              "records": 60,
+              "meanSignedWitness": -0.00006511608977880877,
+              "meanAbsoluteSignedWitness": 0.000995055246932421,
+              "meanRawPlugInDFiniteOnly": 0.00009684613738592863,
+              "rawPlugInInfiniteCount": 0,
+              "meanSmoothedDHalf": 0.00009675191841219238,
+              "meanMissingReversePairs": 0,
+              "medianSmoothedDHalf": 0.000044398627668448836
+            },
+            "heldOutFalsePositiveRate": 0
+          }
+        }
+      },
+      "alternative": [
+        {
+          "model": {
+            "labels": "001011",
+            "p": 0.65,
+            "q": 0.25,
+            "stay": 0.1,
+            "noise": 0
+          },
+          "theoreticalD4": 0.11988711366283569,
+          "seedRange": [
+            50030000,
+            50030059
+          ],
+          "summary": {
+            "records": 60,
+            "meanSignedWitness": 0.042996968032069656,
+            "meanAbsoluteSignedWitness": 0.042996968032069656,
+            "meanRawPlugInDFiniteOnly": 0.11906896399342601,
+            "rawPlugInInfiniteCount": 0,
+            "meanSmoothedDHalf": 0.11893930643777613,
+            "meanMissingReversePairs": 0,
+            "medianSmoothedDHalf": 0.1180250946996077
+          },
+          "powerByNullCalibration": {
+            "achiralBiased": 1,
+            "equilibriumChiralLabels": 1
+          }
+        },
+        {
+          "model": {
+            "labels": "001011",
+            "p": 0.65,
+            "q": 0.25,
+            "stay": 0.1,
+            "noise": 0.1
+          },
+          "theoreticalD4": 0.029837450909501226,
+          "seedRange": [
+            51030000,
+            51030059
+          ],
+          "summary": {
+            "records": 60,
+            "meanSignedWitness": 0.022148627474920125,
+            "meanAbsoluteSignedWitness": 0.022148627474920125,
+            "meanRawPlugInDFiniteOnly": 0.030106876404448164,
+            "rawPlugInInfiniteCount": 0,
+            "meanSmoothedDHalf": 0.030077064432869054,
+            "meanMissingReversePairs": 0,
+            "medianSmoothedDHalf": 0.030265267383712418
+          },
+          "powerByNullCalibration": {
+            "achiralBiased": 1,
+            "equilibriumChiralLabels": 1
+          }
+        },
+        {
+          "model": {
+            "labels": "001011",
+            "p": 0.65,
+            "q": 0.25,
+            "stay": 0.1,
+            "noise": 0.2
+          },
+          "theoreticalD4": 0.005315599603336963,
+          "seedRange": [
+            52030000,
+            52030059
+          ],
+          "summary": {
+            "records": 60,
+            "meanSignedWitness": 0.009231223165048937,
+            "meanAbsoluteSignedWitness": 0.009231223165048937,
+            "meanRawPlugInDFiniteOnly": 0.005335764832767083,
+            "rawPlugInInfiniteCount": 0,
+            "meanSmoothedDHalf": 0.005330612092190542,
+            "meanMissingReversePairs": 0,
+            "medianSmoothedDHalf": 0.005238254031076081
+          },
+          "powerByNullCalibration": {
+            "achiralBiased": 1,
+            "equilibriumChiralLabels": 1
+          }
+        },
+        {
+          "model": {
+            "labels": "001011",
+            "p": 0.65,
+            "q": 0.25,
+            "stay": 0.1,
+            "noise": 0.3
+          },
+          "theoreticalD4": 0.0004756326284332955,
+          "seedRange": [
+            53030000,
+            53030059
+          ],
+          "summary": {
+            "records": 60,
+            "meanSignedWitness": 0.003014671468978288,
+            "meanAbsoluteSignedWitness": 0.003014671468978288,
+            "meanRawPlugInDFiniteOnly": 0.0006775110140200014,
+            "rawPlugInInfiniteCount": 0,
+            "meanSmoothedDHalf": 0.0006768558244630748,
+            "meanMissingReversePairs": 0,
+            "medianSmoothedDHalf": 0.0006989296386497659
+          },
+          "powerByNullCalibration": {
+            "achiralBiased": 0.65,
+            "equilibriumChiralLabels": 0.6166666666666667
+          }
+        },
+        {
+          "model": {
+            "labels": "001011",
+            "p": 0.65,
+            "q": 0.25,
+            "stay": 0.1,
+            "noise": 0.4
+          },
+          "theoreticalD4": 0.000007574113120316341,
+          "seedRange": [
+            54030000,
+            54030059
+          ],
+          "summary": {
+            "records": 60,
+            "meanSignedWitness": 0.0005260159127444398,
+            "meanAbsoluteSignedWitness": 0.0011120607207537182,
+            "meanRawPlugInDFiniteOnly": 0.0001229337601791914,
+            "rawPlugInInfiniteCount": 0,
+            "meanSmoothedDHalf": 0.00012281423849486644,
+            "meanMissingReversePairs": 0,
+            "medianSmoothedDHalf": 0.000053093001935742516
+          },
+          "powerByNullCalibration": {
+            "achiralBiased": 0.05,
+            "equilibriumChiralLabels": 0
+          }
+        }
+      ]
+    }
+  ]
+}
