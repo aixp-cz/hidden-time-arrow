@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T06:30:48.302Z",
+  "generatedAt": "2026-11-30T06:35:29.946Z",
   "algorithm": "SHA-256",
   "scope": "Generated code, documentation, publication ignore rules and results only; private inputs, internal publication worktree and this manifest excluded.",
   "files": [
@@ -9,59 +9,9 @@
       "sha256": "f771930ba07d3e628faf86b29e74b154dbd9963bf86b252ae3e5a7b41a9a4fa5"
     },
     {
-      "path": "JOURNAL.md",
-      "bytes": 24548,
-      "sha256": "b341f6633da22740a7024816b583a30815a70997ddeb68fa68294a01e73d97c8"
-    },
-    {
-      "path": "PLAN.md",
-      "bytes": 2549,
-      "sha256": "e1fec0354b14cf3c1afdd45850c184e9e6fe17bd63e6e252e27f035ff7a64d44"
-    },
-    {
-      "path": "README.md",
-      "bytes": 4035,
-      "sha256": "fd6ee9687d684027329ae509250ba8d89e8d03f62f30a551145ea60b221ac75b"
-    },
-    {
-      "path": "REPORT.md",
-      "bytes": 9793,
-      "sha256": "c002b4151a0be5f9e67bd61a6693fb081f6cc776ffccb44e47f6c502211c2b25"
-    },
-    {
       "path": "docs/.nojekyll",
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-    },
-    {
-      "path": "docs/FINITE_DATA.md",
-      "bytes": 8461,
-      "sha256": "67df14fb712a51550b343ec1b84ab2ea3bb98c0b02636978254c21f2f065424f"
-    },
-    {
-      "path": "docs/MATHEMATICS.md",
-      "bytes": 11592,
-      "sha256": "46d0b6eb35ebd96f28d0e043195c510c704ec5d1fd85e4e5b1f20a936960f2b6"
-    },
-    {
-      "path": "docs/MODEL_KNOWLEDGE.md",
-      "bytes": 2989,
-      "sha256": "1971b6c432722ac828165a0e39a7e9bb6891045d4b55bea6d72188fe3155c64b"
-    },
-    {
-      "path": "docs/POWER.md",
-      "bytes": 2292,
-      "sha256": "212ea12139b9775765329dd93f665726c02f48aeb2f14583c63808a1c52c5ce9"
-    },
-    {
-      "path": "docs/REVERSAL.md",
-      "bytes": 4339,
-      "sha256": "a3ddd2af41060471e03f35b0fc44a9715a95a116fdc527beb91465d6b748e6ce"
-    },
-    {
-      "path": "docs/SENSOR_MEMORY.md",
-      "bytes": 3765,
-      "sha256": "5543750c2c8c9ff2ceb84e2e4517f5fbaf76a7d839c4770d4e26acb66f15d224"
     },
     {
       "path": "docs/app.js",
@@ -79,6 +29,11 @@
       "sha256": "95b328522297b615411f71176ae2400fa3cf96f3229fb64aaacd37a2071e5a08"
     },
     {
+      "path": "docs/FINITE_DATA.md",
+      "bytes": 8461,
+      "sha256": "67df14fb712a51550b343ec1b84ab2ea3bb98c0b02636978254c21f2f065424f"
+    },
+    {
       "path": "docs/index.html",
       "bytes": 29040,
       "sha256": "7662c703731fb1eadb7aa06b45e266e659420ffc5529779e37a2ba0078f3ad53"
@@ -89,59 +44,14 @@
       "sha256": "0ce146363d8188b7813d0bc4138bc6cd47d1a902b820bbbc6a522d931fbfb438"
     },
     {
-      "path": "docs/podklady/FINITE_DATA.md",
-      "bytes": 8461,
-      "sha256": "67df14fb712a51550b343ec1b84ab2ea3bb98c0b02636978254c21f2f065424f"
+      "path": "docs/MATHEMATICS.md",
+      "bytes": 11592,
+      "sha256": "46d0b6eb35ebd96f28d0e043195c510c704ec5d1fd85e4e5b1f20a936960f2b6"
     },
     {
-      "path": "docs/podklady/ILUSTRACE.md",
-      "bytes": 1728,
-      "sha256": "4b880e7dcb3d0f6f9e9d392c5c728406627bc879c0215360a20aba0f5ba3719d"
-    },
-    {
-      "path": "docs/podklady/JOURNAL.md",
-      "bytes": 24548,
-      "sha256": "b341f6633da22740a7024816b583a30815a70997ddeb68fa68294a01e73d97c8"
-    },
-    {
-      "path": "docs/podklady/MANIFEST-snapshot-2026-11-30.json",
-      "bytes": 9107,
-      "sha256": "d2b15d5f118d4582f7625f5e0be9495a1a255a5ce9b4add69ec06c9e666f5b18"
-    },
-    {
-      "path": "docs/podklady/MATHEMATICS.md",
-      "bytes": 11605,
-      "sha256": "7cbd271cdaf909cb7559d653110aeca6023ef237de1a1541865f03648c83a566"
-    },
-    {
-      "path": "docs/podklady/MODEL_KNOWLEDGE.md",
-      "bytes": 2971,
-      "sha256": "cc1450a9babf60a082249301242d678abc35e7ca3aabca4255993e893e9471c5"
-    },
-    {
-      "path": "docs/podklady/POWER.md",
-      "bytes": 2296,
-      "sha256": "9b1b4214fe56871354ba0e6f18ef61b1710dd3da68c92ac0e4f54edea416ff32"
-    },
-    {
-      "path": "docs/podklady/REPORT.md",
-      "bytes": 9754,
-      "sha256": "a6d0a3fda2ea8e1f099d1d8341d99c62a0e199c802153ff91ecb22e156d1f8dd"
-    },
-    {
-      "path": "docs/podklady/REPRODUKCE.md",
-      "bytes": 1473,
-      "sha256": "0c5d72471703be212f2e5b26e59dd44c9c4d66920b8ac8be563d6da9c4554656"
-    },
-    {
-      "path": "docs/podklady/REVERSAL.md",
-      "bytes": 4339,
-      "sha256": "a3ddd2af41060471e03f35b0fc44a9715a95a116fdc527beb91465d6b748e6ce"
-    },
-    {
-      "path": "docs/podklady/SENSOR_MEMORY.md",
-      "bytes": 3770,
-      "sha256": "9c4ebf64697c05b969302effa03b1681c740a2c0e962945e33b412f6e8ef6a34"
+      "path": "docs/MODEL_KNOWLEDGE.md",
+      "bytes": 2989,
+      "sha256": "1971b6c432722ac828165a0e39a7e9bb6891045d4b55bea6d72188fe3155c64b"
     },
     {
       "path": "docs/podklady/calibration.json",
@@ -184,6 +94,11 @@
       "sha256": "b096a62e1124a3105d6b71dc467fd7f5574894631554408f78ccfe151bccba71"
     },
     {
+      "path": "docs/podklady/FINITE_DATA.md",
+      "bytes": 8461,
+      "sha256": "67df14fb712a51550b343ec1b84ab2ea3bb98c0b02636978254c21f2f065424f"
+    },
+    {
       "path": "docs/podklady/four-run-family.json",
       "bytes": 1943,
       "sha256": "6443f524d90c764af81c6d23933ba6d5ef691108cc8d853f262224a706fcc9c5"
@@ -192,6 +107,16 @@
       "path": "docs/podklady/geometry-scan.json",
       "bytes": 21246,
       "sha256": "1f552845b0b2e3aaf7b89d2f05c6a3c5f0b1b7b00412d76b8da09d58c0255706"
+    },
+    {
+      "path": "docs/podklady/ILUSTRACE.md",
+      "bytes": 1728,
+      "sha256": "4b880e7dcb3d0f6f9e9d392c5c728406627bc879c0215360a20aba0f5ba3719d"
+    },
+    {
+      "path": "docs/podklady/JOURNAL.md",
+      "bytes": 25810,
+      "sha256": "024f9b61cfb9813d0540838e7afa6910337c045c54be4580d878ed84f39e8e87"
     },
     {
       "path": "docs/podklady/lab/core.mjs",
@@ -224,9 +149,24 @@
       "sha256": "af224fbaa410cf98d1a7e92de62bd0de20927f3893e6eef8ebf59662a1ded333"
     },
     {
+      "path": "docs/podklady/MANIFEST-snapshot-2026-11-30.json",
+      "bytes": 9107,
+      "sha256": "d2b15d5f118d4582f7625f5e0be9495a1a255a5ce9b4add69ec06c9e666f5b18"
+    },
+    {
+      "path": "docs/podklady/MATHEMATICS.md",
+      "bytes": 11605,
+      "sha256": "7cbd271cdaf909cb7559d653110aeca6023ef237de1a1541865f03648c83a566"
+    },
+    {
       "path": "docs/podklady/memory.json",
       "bytes": 254182,
       "sha256": "78db03f6eeb8f3bbcb562bee8dbbe38352d18b6614419953859084933ebb6ffb"
+    },
+    {
+      "path": "docs/podklady/MODEL_KNOWLEDGE.md",
+      "bytes": 2971,
+      "sha256": "cc1450a9babf60a082249301242d678abc35e7ca3aabca4255993e893e9471c5"
     },
     {
       "path": "docs/podklady/model-knowledge.json",
@@ -267,6 +207,26 @@
       "path": "docs/podklady/power.json",
       "bytes": 23375,
       "sha256": "d7c5d7ea68eb1744a359cf63a976a0e15e8411db5786c9cbc825b992ad762efd"
+    },
+    {
+      "path": "docs/podklady/POWER.md",
+      "bytes": 2296,
+      "sha256": "9b1b4214fe56871354ba0e6f18ef61b1710dd3da68c92ac0e4f54edea416ff32"
+    },
+    {
+      "path": "docs/podklady/publication.json",
+      "bytes": 1651,
+      "sha256": "205c7366d82e058d51644d4617a6bdfaf8fbbe4c57b576838645f0a76aaf08f2"
+    },
+    {
+      "path": "docs/podklady/REPORT.md",
+      "bytes": 9754,
+      "sha256": "a6d0a3fda2ea8e1f099d1d8341d99c62a0e199c802153ff91ecb22e156d1f8dd"
+    },
+    {
+      "path": "docs/podklady/REPRODUKCE.md",
+      "bytes": 1473,
+      "sha256": "0c5d72471703be212f2e5b26e59dd44c9c4d66920b8ac8be563d6da9c4554656"
     },
     {
       "path": "docs/podklady/results/calibration.json",
@@ -374,6 +334,11 @@
       "sha256": "b850bf85362510df4c8690cd4c624d9a8cf4dcc0f5cf2071290410130855e703"
     },
     {
+      "path": "docs/podklady/REVERSAL.md",
+      "bytes": 4339,
+      "sha256": "a3ddd2af41060471e03f35b0fc44a9715a95a116fdc527beb91465d6b748e6ce"
+    },
+    {
       "path": "docs/podklady/scripts/audit-power.mjs",
       "bytes": 11020,
       "sha256": "8b1efaa1f9c88f7819fd6bbc7612a76eb376dbd11fefcc4c7d565fc6a5814f0c"
@@ -449,6 +414,11 @@
       "sha256": "3ace53bd68cbf9c2f9c8995efdad4a4ebd33f272270dea17dd675ac1efa98b94"
     },
     {
+      "path": "docs/podklady/SENSOR_MEMORY.md",
+      "bytes": 3770,
+      "sha256": "9c4ebf64697c05b969302effa03b1681c740a2c0e962945e33b412f6e8ef6a34"
+    },
+    {
       "path": "docs/podklady/sensor.json",
       "bytes": 56652,
       "sha256": "65005df00a2cee6a249f41b75582edccb517e13da921c16651890c3c47d8bc36"
@@ -489,9 +459,29 @@
       "sha256": "229237d58dd2fbaa5f66723e4658ab0a00bc9f4033a7d2c4ffb40c371fa565a4"
     },
     {
+      "path": "docs/POWER.md",
+      "bytes": 2292,
+      "sha256": "212ea12139b9775765329dd93f665726c02f48aeb2f14583c63808a1c52c5ce9"
+    },
+    {
+      "path": "docs/REVERSAL.md",
+      "bytes": 4339,
+      "sha256": "a3ddd2af41060471e03f35b0fc44a9715a95a116fdc527beb91465d6b748e6ce"
+    },
+    {
+      "path": "docs/SENSOR_MEMORY.md",
+      "bytes": 3765,
+      "sha256": "5543750c2c8c9ff2ceb84e2e4517f5fbaf76a7d839c4770d4e26acb66f15d224"
+    },
+    {
       "path": "docs/style.css",
       "bytes": 10871,
       "sha256": "7e2255fdd464991f9b73b8925fb4d522c74ff0f27314cdda6d81ff70cb5aa818"
+    },
+    {
+      "path": "JOURNAL.md",
+      "bytes": 25810,
+      "sha256": "024f9b61cfb9813d0540838e7afa6910337c045c54be4580d878ed84f39e8e87"
     },
     {
       "path": "lab/core.mjs",
@@ -527,6 +517,21 @@
       "path": "package.json",
       "bytes": 560,
       "sha256": "3227bb462e59481e015b1af327055185f6bed6dd4a940ddc18a030f039cf9844"
+    },
+    {
+      "path": "PLAN.md",
+      "bytes": 2549,
+      "sha256": "e1fec0354b14cf3c1afdd45850c184e9e6fe17bd63e6e252e27f035ff7a64d44"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4035,
+      "sha256": "fd6ee9687d684027329ae509250ba8d89e8d03f62f30a551145ea60b221ac75b"
+    },
+    {
+      "path": "REPORT.md",
+      "bytes": 9793,
+      "sha256": "c002b4151a0be5f9e67bd61a6693fb081f6cc776ffccb44e47f6c502211c2b25"
     },
     {
       "path": "results/calibration.json",
@@ -597,6 +602,11 @@
       "path": "results/power.json",
       "bytes": 23375,
       "sha256": "d7c5d7ea68eb1744a359cf63a976a0e15e8411db5786c9cbc825b992ad762efd"
+    },
+    {
+      "path": "results/publication.json",
+      "bytes": 1651,
+      "sha256": "205c7366d82e058d51644d4617a6bdfaf8fbbe4c57b576838645f0a76aaf08f2"
     },
     {
       "path": "results/reversal-audit.json",

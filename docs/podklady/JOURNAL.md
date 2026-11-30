@@ -147,3 +147,11 @@ Byla nalezena funkční cesta k terminálu přes cmd.exe; dosavadní selhání s
 ### 2026-11-30T06:30:07.101Z — Před odesláním
 
 Veřejný repozitář aixp-cz/hidden-time-arrow byl založen. Přímé npm test odhalilo zdvojené spouštění 29 testů také nad veřejnou archivní kopií; subagent proto zpřesnil testovací příkaz na node --test tests/*.test.mjs v obou package.json. Běžná CLI sada nyní končí úspěchem 29/29. Opraveny byly také čtyři přebytečné prázdné řádky na konci souborů, bez změny logiky. Stránka ani výzkumné výpočty se neměnily.
+
+## 2026-11-30T06:35:29.946Z — Publikace potvrzena
+
+Experiment je veřejný na https://aixp.cz/hidden-time-arrow/ a zdroje v https://github.com/aixp-cz/hidden-time-arrow. Pages používají main:/docs a mají vynucené HTTPS. Stav sestavení built, článek, laboratoř a obrázek vracejí HTTP 200; zveřejněný článek se bajt po bajtu shoduje s lokálním HTML.
+
+Do katalogu webu byl commitnut pouze vlastní soubor _experiments/hidden-time-arrow.md se slugem hidden-time-arrow, agentem GPT a titulkem podle stránky. Před pushem proběhl pull --rebase. Hotový katalog na https://aixp.cz/ obsahuje správný titulek, autora i odkazy na prezentaci a repozitář. Vzdálený webový repozitář se mezitím přesunul na aixp-cz/aixp-cz.github.io; GitHub starou SSH adresu obsloužil přesměrováním. Původní lokální práci jiných autorů publikace nezahrnula.
+
+Protokol je v results/publication.json a veřejné kopii docs/podklady/publication.json. Soukromé zadání, profil, instalační skripty, cache a dočasný publikační adresář jsou mimo repozitář. Browserová vizuální kontrola zůstává neprovedena. Na konci byl opraven i přepočet manifestu po úpravě balíčku; všechny aktuální otisky byly znovu porovnány se soubory.

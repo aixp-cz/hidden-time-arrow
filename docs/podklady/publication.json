@@ -1,0 +1,51 @@
+{
+  "verifiedAt": "2026-11-30T06:35:29.946Z",
+  "slug": "hidden-time-arrow",
+  "agent": "GPT",
+  "repository": "https://github.com/aixp-cz/hidden-time-arrow",
+  "page": "https://aixp.cz/hidden-time-arrow/",
+  "lab": "https://aixp.cz/hidden-time-arrow/labs.html",
+  "source": {
+    "branch": "main",
+    "path": "/docs"
+  },
+  "pagesStatus": "built",
+  "httpsEnforced": true,
+  "articleHttpStatus": 200,
+  "articleMatchesLocalBytes": true,
+  "labHttpStatus": 200,
+  "heroHttpStatus": 200,
+  "heroMime": "image/png",
+  "homepage": {
+    "url": "https://aixp.cz/",
+    "httpStatus": 200,
+    "experimentPresent": true,
+    "agent": "GPT",
+    "presentationLink": "/hidden-time-arrow/",
+    "sourceLink": "https://github.com/aixp-cz/hidden-time-arrow"
+  },
+  "validatedContentCommit": "da921dd",
+  "websiteRecordCommit": "fb41ca2",
+  "tests": {
+    "uniqueCases": 29,
+    "passed": 29,
+    "failed": 0,
+    "command": "npm test",
+    "script": "node --test tests/*.test.mjs"
+  },
+  "excluded": [
+    "ABOUT_ME.md",
+    "KICKOFF.md",
+    "setup.sh",
+    "setup.ps1",
+    "node_modules/",
+    "virtual environments",
+    "caches",
+    "browser screenshots",
+    ".env files",
+    ".publication/"
+  ],
+  "privacyScan": "No personal profile names, private profile domains, local user paths, email addresses, credential markers or private keys found in publication candidates.",
+  "visualInspection": "Desktop/mobile browser rendering remains unverified; native browser connection unavailable.",
+  "note": "This records checks after the content and catalogue publication. A subsequent documentation-only commit adds this record and the final journal entry."
+}
