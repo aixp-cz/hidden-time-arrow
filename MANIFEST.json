@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T06:26:28.501Z",
+  "generatedAt": "2026-11-30T06:30:48.302Z",
   "algorithm": "SHA-256",
   "scope": "Generated code, documentation, publication ignore rules and results only; private inputs, internal publication worktree and this manifest excluded.",
   "files": [
@@ -10,8 +10,8 @@
     },
     {
       "path": "JOURNAL.md",
-      "bytes": 24041,
-      "sha256": "3b19640a0c335333a5c58951948051b471c9fa94ba1e18ea9cc20c06cd0ad45b"
+      "bytes": 24548,
+      "sha256": "b341f6633da22740a7024816b583a30815a70997ddeb68fa68294a01e73d97c8"
     },
     {
       "path": "PLAN.md",
@@ -100,8 +100,8 @@
     },
     {
       "path": "docs/podklady/JOURNAL.md",
-      "bytes": 24041,
-      "sha256": "3b19640a0c335333a5c58951948051b471c9fa94ba1e18ea9cc20c06cd0ad45b"
+      "bytes": 24548,
+      "sha256": "b341f6633da22740a7024816b583a30815a70997ddeb68fa68294a01e73d97c8"
     },
     {
       "path": "docs/podklady/MANIFEST-snapshot-2026-11-30.json",
@@ -215,8 +215,8 @@
     },
     {
       "path": "docs/podklady/lab/statistics.mjs",
-      "bytes": 3430,
-      "sha256": "b8e636be8e272ee8c48571ef2f99716d9b09f5c0417cec8e6dafda616e685ead"
+      "bytes": 3429,
+      "sha256": "641a09b063fd3ab397448abbf88a32018f532a2ab0be4454297ac16d36b40a48"
     },
     {
       "path": "docs/podklady/lab/witness-variance.mjs",
@@ -245,8 +245,8 @@
     },
     {
       "path": "docs/podklady/package.json",
-      "bytes": 504,
-      "sha256": "41751fb8ea25773f63daa791d765b7bf63ee904aa6f02a0a01b966e42f82a60e"
+      "bytes": 521,
+      "sha256": "70d6241c5a29c8f5f1e13ebabe115e34c8ac24f4e9c05329e99b80d17b7d183c"
     },
     {
       "path": "docs/podklady/popularization-check.json",
@@ -395,8 +395,8 @@
     },
     {
       "path": "docs/podklady/scripts/certify.mjs",
-      "bytes": 11749,
-      "sha256": "80ccb30784dbc7cda4461a92db79dcb9248caff4c44928579486d828bb2f29f7"
+      "bytes": 11748,
+      "sha256": "5c3299cc85e60a3d958cc0fe4de3437aa8c07a9cbcc82ff8b99368c310173e1f"
     },
     {
       "path": "docs/podklady/scripts/check-popular.mjs",
@@ -515,8 +515,8 @@
     },
     {
       "path": "lab/statistics.mjs",
-      "bytes": 3430,
-      "sha256": "b8e636be8e272ee8c48571ef2f99716d9b09f5c0417cec8e6dafda616e685ead"
+      "bytes": 3429,
+      "sha256": "641a09b063fd3ab397448abbf88a32018f532a2ab0be4454297ac16d36b40a48"
     },
     {
       "path": "lab/witness-variance.mjs",
@@ -525,8 +525,8 @@
     },
     {
       "path": "package.json",
-      "bytes": 543,
-      "sha256": "8cb6df7ed328ce33baa588fda23a0c6b07e8df3b7855f536a932455dfa76b94f"
+      "bytes": 560,
+      "sha256": "3227bb462e59481e015b1af327055185f6bed6dd4a940ddc18a030f039cf9844"
     },
     {
       "path": "results/calibration.json",
@@ -655,8 +655,8 @@
     },
     {
       "path": "scripts/certify.mjs",
-      "bytes": 11749,
-      "sha256": "80ccb30784dbc7cda4461a92db79dcb9248caff4c44928579486d828bb2f29f7"
+      "bytes": 11748,
+      "sha256": "5c3299cc85e60a3d958cc0fe4de3437aa8c07a9cbcc82ff8b99368c310173e1f"
     },
     {
       "path": "scripts/check-popular.mjs",
